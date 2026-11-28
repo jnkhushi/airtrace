@@ -1,0 +1,4 @@
+cluster,label,n_months,share_pct,z_pm25_mean_ugm3,z_log_fires_total,z_log_fires_upwind,z_temperature_mean_c,z_rh_mean_pct,z_wind_speed_mean_kmh,z_precip_sum_mm,pm25_mean_ugm3,fires_total_mean_per_day,fires_upwind_mean_per_day,temperature_mean_c,rh_mean_pct,wind_speed_mean_kmh,precip_sum_mm
+0,monsoon: low pollution,64,24.71,-0.7535,-1.2814,-1.1373,0.5341,0.9724,0.1602,1.2821,49.2357,6.2316,1.4459,28.0058,77.2561,9.3262,181.9047
+1,"pre-monsoon: warm, dry, high fire",87,33.59,-0.2768,0.387,0.2226,0.7877,-1.1448,0.6823,-0.376,78.0869,198.068,48.6522,29.707,43.441,10.1468,26.9736
+2,"winter: severe pollution, high fire",108,41.7,0.6695,0.4476,0.4947,-0.951,0.346,-0.6446,-0.4569,135.3638,246.4914,107.2252,18.0447,67.2519,8.0614,19.4157

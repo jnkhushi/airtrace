@@ -1,0 +1,22 @@
+{
+  "results/correlation_by_city.csv": {
+    "sha256": "60dcf2f3d7028ba279ba1589b6e75f9dee3abec9849ff02526fc7a4f633eae70",
+    "bytes": 4265
+  },
+  "results/correlation_pooled.csv": {
+    "sha256": "9ecea04c2ca67573a54c679f9dd93109c09aa9200b6fb53e867ee55e77481cbf",
+    "bytes": 717
+  },
+  "results/correlation_summary.csv": {
+    "sha256": "3ae95ac03f1374233db2a04a13434cf423b290f8942b586bd0a7ef1826f70f0e",
+    "bytes": 489
+  },
+  "results/figures/stage4_lag_curves_by_city.png": {
+    "sha256": "fe1cb75c7fc341543081cd216207336400b3d98bf7428c047b74473e3b78b5e5",
+    "bytes": 105414
+  },
+  "results/figures/stage4_lag_curves_pooled.png": {
+    "sha256": "89ad417cfb66d3fa47c4d82bfa70da785d7f54247865e74905bb5373cf033734",
+    "bytes": 41967
+  }
+}

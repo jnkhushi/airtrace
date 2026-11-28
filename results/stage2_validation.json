@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "check": "raw AQI + weather file hashes",
+      "ok": true,
+      "detail": "12 files hashed, mismatches=[]"
+    },
+    {
+      "check": "fire corpus hash",
+      "ok": true,
+      "detail": "439 files, 4a501c24f7ee1e974b3ebf84fb3bf46be6eda035520d6c54bd1d39960863a851"
+    },
+    {
+      "check": "fires row count",
+      "ok": true,
+      "detail": "1,246,402 rows (metrics 1,246,402)"
+    },
+    {
+      "check": "fires partitioning",
+      "ok": true,
+      "detail": "year folders=['year=2015', 'year=2016', 'year=2017', 'year=2018', 'year=2019', 'year=2020', 'year=2021']"
+    },
+    {
+      "check": "aqi row count",
+      "ok": true,
+      "detail": "8,336 rows (metrics 8,336)"
+    },
+    {
+      "check": "aqi per-city counts",
+      "ok": true,
+      "detail": "{'Chandigarh': 304, 'Delhi': 2009, 'Gurugram': 1679, 'Jaipur': 1114, 'Lucknow': 2009, 'Amritsar': 1221}"
+    },
+    {
+      "check": "aqi PM2.5 nulls",
+      "ok": true,
+      "detail": "413 nulls (metrics 413)"
+    },
+    {
+      "check": "aqi index ceiling after cleaning",
+      "ok": true,
+      "detail": "max(AQI)=498.0 (threshold 500)"
+    },
+    {
+      "check": "weather row count",
+      "ok": true,
+      "detail": "315,648 rows (metrics 315,648)"
+    },
+    {
+      "check": "weather null counts",
+      "ok": true,
+      "detail": "{'temperature_2m': 0, 'relative_humidity_2m': 0, 'wind_speed_10m': 0, 'wind_direction_10m': 0, 'precipitation': 0}"
+    }
+  ],
+  "all_passed": true
+}

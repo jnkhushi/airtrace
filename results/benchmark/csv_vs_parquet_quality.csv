@@ -1,0 +1,4 @@
+dataset,rows_csv,rows_parquet,columns_csv,columns_parquet,null_count_mismatches,numeric_max_abs_diff,date_mismatches,string_mismatches,boolean_mismatches,notes
+fires_2019,202466,202466,18,18,0,0.0,0,0,0,CSV read back with an explicit dtype/date schema derived from Parquet
+aqi_all,8336,8336,18,18,0,0.0,0,0,0,CSV read back with an explicit dtype/date schema derived from Parquet
+features_all,13152,13152,45,45,0,0.0,0,0,0,CSV read back with an explicit dtype/date schema derived from Parquet

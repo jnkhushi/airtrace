@@ -1,0 +1,205 @@
+{
+  "all_passed": false,
+  "checks": [
+    {
+      "check": "metrics section stage4_analysis.stage4_prescriptive present",
+      "ok": true,
+      "detail": "sections=['stage4_descriptive', 'stage4_correlation', 'stage4_regression', 'stage4_clustering', 'stage4_prescriptive', 'stage4_forecasting']"
+    },
+    {
+      "check": "all five Stage 4 sections present, no Stage 5 section",
+      "ok": false,
+      "detail": "top-level=['stage2_etl', 'stage3_features', 'stage4_analysis']"
+    },
+    {
+      "check": "Stage 3 verification still all_passed (48 checks)",
+      "ok": true,
+      "detail": "all_passed=True, checks=48"
+    },
+    {
+      "check": "Stage 2 raw tables unchanged since Stage 3",
+      "ok": true,
+      "detail": {
+        "fires": true,
+        "aqi": true,
+        "weather": true
+      }
+    },
+    {
+      "check": "Stage 3 feature Parquet unchanged since checkpoint 1",
+      "ok": true,
+      "detail": "5 tables, changed=[]"
+    },
+    {
+      "check": "checkpoint 1-4 outputs unchanged since the checkpoint-5 snapshot",
+      "ok": true,
+      "detail": "48 files, changed=[]"
+    },
+    {
+      "check": "earlier stage4_analysis metrics sections unchanged",
+      "ok": true,
+      "detail": "4 sections, changed=[]"
+    },
+    {
+      "check": "input table and coverage rule",
+      "ok": true,
+      "detail": "days=13152, city-months=432, analysed=259, excluded=173 (155/18)"
+    },
+    {
+      "check": "analysed set matches checkpoint 4 and includes Chandigarh",
+      "ok": true,
+      "detail": "same_set=True, chandigarh=9 months"
+    },
+    {
+      "check": "PM2.5 means use observed days only and no month is zero-filled",
+      "ok": true,
+      "detail": "min pm25_days=21, max mean diff=4.84e-07"
+    },
+    {
+      "check": "monthly fire and exceedance aggregates recompute",
+      "ok": true,
+      "detail": "diffs={'fire_total': 5e-07, 'fire_upwind': 5e-07, 'exceed_days': 0.0, 'days': 0.0}"
+    },
+    {
+      "check": "P75 thresholds recomputed and equal the published month quantiles",
+      "ok": true,
+      "detail": "pm25=124.4173, total=126.9581, upwind=33.8887"
+    },
+    {
+      "check": "row-level high flags follow the published thresholds",
+      "ok": true,
+      "detail": "flags 65/65/65, row consistency=True"
+    },
+    {
+      "check": "0-100 scores recompute from the published P5/P95 anchors",
+      "ok": true,
+      "detail": "max score diff=9.47e-05, anchors={'pm25_mean_ugm3': [32.8373, 223.23], 'fires_total_mean_per_day': [1.2839, 816.7355], 'fires_upwind_mean_per_day': [0.2226, 360.4478]}"
+    },
+    {
+      "check": "month priority ranks follow the score with deterministic ties",
+      "ok": true,
+      "detail": "ranks 1-259, top city=Delhi 2015-11-01"
+    },
+    {
+      "check": "priority classes follow the fixed rule and partition 259 months",
+      "ok": true,
+      "detail": "counts={'none': 145, 'fire_only': 49, 'pollution_only': 39, 'combined_both': 21, 'combined_total': 3, 'combined_upwind': 2}"
+    },
+    {
+      "check": "all six cities are ranked in the city table",
+      "ok": true,
+      "detail": "cities=['Amritsar', 'Chandigarh', 'Delhi', 'Gurugram', 'Jaipur', 'Lucknow']"
+    },
+    {
+      "check": "city burden and fire exposure recompute from daily observations",
+      "ok": true,
+      "detail": "diffs={'pm25': 4.8e-05, 'share': 4.68e-05, 'fire': 4.42e-05, 'upwind': 4.89e-05, 'all_days': 4.45e-05, 'combined': 8.2e-05}"
+    },
+    {
+      "check": "city rank columns match independently recomputed orders",
+      "ok": true,
+      "detail": "leader=Delhi, combined=80.78"
+    },
+    {
+      "check": "summary city_priority equals the published city CSV",
+      "ok": true,
+      "detail": "max record diff=0.0e+00"
+    },
+    {
+      "check": "high-risk periods recompute exactly and never bridge a gap",
+      "ok": true,
+      "detail": "periods=16, diffs=[], gaps_ok=True"
+    },
+    {
+      "check": "summary high_risk_periods equals the published period CSV",
+      "ok": true,
+      "detail": "16 rows"
+    },
+    {
+      "check": "four condition types and 2x2 co-occurrence recompute (Wilson CI)",
+      "ok": true,
+      "detail": "total combos=24, upwind combos=23"
+    },
+    {
+      "check": "weather quartile profiles recompute (equal-count quarters)",
+      "ok": true,
+      "detail": "16 quarter rows, coldest high-PM share=52.3077%"
+    },
+    {
+      "check": "data-derived peak window recomputes",
+      "ok": true,
+      "detail": "peak=['Jan', 'Feb', 'Oct', 'Nov', 'Dec']"
+    },
+    {
+      "check": "year summary recomputes and shares sum correctly",
+      "ok": true,
+      "detail": "max diff=4.95e-05, high months=65"
+    },
+    {
+      "check": "year-wise city rank stability recomputes",
+      "ok": true,
+      "detail": "years=[2016, 2017, 2018, 2019, 2020], spearman=[0.5, 0.9, 0.5, 0.7714, 0.8857]"
+    },
+    {
+      "check": "sensitivity P90 thresholds, overlaps and period count recompute",
+      "ok": true,
+      "detail": "n90=26, jaccard=0.4, periods=7"
+    },
+    {
+      "check": "sensitivity winsorising keeps the city order similar",
+      "ok": true,
+      "detail": "spearman=0.8857"
+    },
+    {
+      "check": "sensitivity 10-day coverage rule recomputes",
+      "ok": true,
+      "detail": "months=268, high=67, agreement=0.9692, periods=17"
+    },
+    {
+      "check": "sensitivity excluding Chandigarh keeps the leader",
+      "ok": true,
+      "detail": "spearman=0.9"
+    },
+    {
+      "check": "total versus upwind fire indicators stay separate",
+      "ok": true,
+      "detail": "month overlap=55, city rank spearman=0.6571"
+    },
+    {
+      "check": "recommendation rules R1-R6 fire exactly on the published evidence",
+      "ok": true,
+      "detail": "R1=['Delhi', 'Gurugram', 'Lucknow'], R2=['Amritsar', 'Chandigarh', 'Delhi', 'Gurugram'], R4=16, R5=9, R6=['Delhi', 'Gurugram', 'Lucknow'], leader=Delhi"
+    },
+    {
+      "check": "every recommendation is traceable to a measured source row",
+      "ok": true,
+      "detail": "36 rows, problems=[]"
+    },
+    {
+      "check": "recommendation wording makes no causal or effect-size claim",
+      "ok": true,
+      "detail": "banned=[], all_sources_present=True"
+    },
+    {
+      "check": "output manifest matches the four CSVs on disk",
+      "ok": true,
+      "detail": "4 CSVs, rec rows=36"
+    },
+    {
+      "check": "four declared figures exist as valid PNGs with recorded bytes",
+      "ok": true,
+      "detail": "stage4_prescriptive_city_priority.png:(1783, 624), stage4_prescriptive_month_risk.png:(1633, 595), stage4_prescriptive_fire_pm.png:(1783, 776), stage4_prescriptive_heatmap.png:(1914, 653)"
+    },
+    {
+      "check": "metrics stage4_prescriptive payload agrees with summary JSON",
+      "ok": true,
+      "detail": "keys compared=6, in_input={'table': 'city_daily_features_all_types', 'rows': 13152, 'cities': 6, 'city_months': 432, 'analysed_months': 259, 'excluded_months': 173, 'excluded_no_pm25': 155, 'excluded_below_min': 18}"
+    },
+    {
+      "check": "top-ten month list is consistent with the month table",
+      "ok": true,
+      "detail": "top=Delhi 2015-11-01"
+    }
+  ],
+  "n_checks": 39
+}

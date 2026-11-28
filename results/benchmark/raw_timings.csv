@@ -1,0 +1,345 @@
+timestamp,experiment,task,dataset,slice_years,detail,framework,phase,rep,seconds,rows_in,rows_out,notes
+2026-11-27T23:14:14,read,read_all_columns,fires_all,,,pandas,cold,0,0.7922711999999592,1246402.0,1246402.0,pd.read_parquet(fires)
+2026-11-27T23:14:14,read,read_all_columns,fires_all,,,pandas,warmup,0,0.4486744000005274,1246402.0,1246402.0,pd.read_parquet(fires) | warm-up
+2026-11-27T23:14:15,read,read_all_columns,fires_all,,,pandas,timed,0,0.5667917000009766,1246402.0,1246402.0,pd.read_parquet(fires)
+2026-11-27T23:14:15,read,read_all_columns,fires_all,,,pandas,timed,1,0.5490837999986979,1246402.0,1246402.0,pd.read_parquet(fires)
+2026-11-27T23:14:16,read,read_all_columns,fires_all,,,pandas,timed,2,0.6854299000005994,1246402.0,1246402.0,pd.read_parquet(fires)
+2026-11-27T23:14:25,read,read_all_columns,fires_all,,,spark,cold,0,8.17831970000043,1246402.0,1246402.0,read.parquet + count of every column
+2026-11-27T23:14:26,read,read_all_columns,fires_all,,,spark,warmup,0,1.884906499999488,1246402.0,1246402.0,read.parquet + count of every column | warm-up
+2026-11-27T23:14:28,read,read_all_columns,fires_all,,,spark,timed,0,1.9180311999989499,1246402.0,1246402.0,read.parquet + count of every column
+2026-11-27T23:14:30,read,read_all_columns,fires_all,,,spark,timed,1,1.9039746999987983,1246402.0,1246402.0,read.parquet + count of every column
+2026-11-27T23:14:32,read,read_all_columns,fires_all,,,spark,timed,2,1.3783695000001899,1246402.0,1246402.0,read.parquet + count of every column
+2026-11-27T23:14:35,read,read_all_columns,aqi_all,,,pandas,cold,0,0.06059599999935017,8336.0,8336.0,pd.read_parquet(aqi)
+2026-11-27T23:14:35,read,read_all_columns,aqi_all,,,pandas,warmup,0,0.03508539999893401,8336.0,8336.0,pd.read_parquet(aqi) | warm-up
+2026-11-27T23:14:35,read,read_all_columns,aqi_all,,,pandas,timed,0,0.034628999999767984,8336.0,8336.0,pd.read_parquet(aqi)
+2026-11-27T23:14:35,read,read_all_columns,aqi_all,,,pandas,timed,1,0.03358049999951618,8336.0,8336.0,pd.read_parquet(aqi)
+2026-11-27T23:14:35,read,read_all_columns,aqi_all,,,pandas,timed,2,0.0329516000001604,8336.0,8336.0,pd.read_parquet(aqi)
+2026-11-27T23:14:36,read,read_all_columns,aqi_all,,,spark,cold,0,0.44263109999883454,8336.0,8336.0,read.parquet + count of every column
+2026-11-27T23:14:36,read,read_all_columns,aqi_all,,,spark,warmup,0,0.40572980000069947,8336.0,8336.0,read.parquet + count of every column | warm-up
+2026-11-27T23:14:37,read,read_all_columns,aqi_all,,,spark,timed,0,0.4062322999998287,8336.0,8336.0,read.parquet + count of every column
+2026-11-27T23:14:37,read,read_all_columns,aqi_all,,,spark,timed,1,0.3768793999988702,8336.0,8336.0,read.parquet + count of every column
+2026-11-27T23:14:37,read,read_all_columns,aqi_all,,,spark,timed,2,0.3206365000005462,8336.0,8336.0,read.parquet + count of every column
+2026-11-27T23:14:38,read,read_all_columns,weather_all,,,pandas,cold,0,0.1386175000006915,315648.0,315648.0,pd.read_parquet(weather)
+2026-11-27T23:14:38,read,read_all_columns,weather_all,,,pandas,warmup,0,0.12271110000074259,315648.0,315648.0,pd.read_parquet(weather) | warm-up
+2026-11-27T23:14:38,read,read_all_columns,weather_all,,,pandas,timed,0,0.12432909999915864,315648.0,315648.0,pd.read_parquet(weather)
+2026-11-27T23:14:38,read,read_all_columns,weather_all,,,pandas,timed,1,0.13312979999864183,315648.0,315648.0,pd.read_parquet(weather)
+2026-11-27T23:14:38,read,read_all_columns,weather_all,,,pandas,timed,2,0.13985049999973853,315648.0,315648.0,pd.read_parquet(weather)
+2026-11-27T23:14:39,read,read_all_columns,weather_all,,,spark,cold,0,0.7744486999999936,315648.0,315648.0,read.parquet + count of every column
+2026-11-27T23:14:40,read,read_all_columns,weather_all,,,spark,warmup,0,0.6433902000007947,315648.0,315648.0,read.parquet + count of every column | warm-up
+2026-11-27T23:14:40,read,read_all_columns,weather_all,,,spark,timed,0,0.48094090000086,315648.0,315648.0,read.parquet + count of every column
+2026-11-27T23:14:41,read,read_all_columns,weather_all,,,spark,timed,1,0.4878078000001551,315648.0,315648.0,read.parquet + count of every column
+2026-11-27T23:14:41,read,read_all_columns,weather_all,,,spark,timed,2,0.5204499000010401,315648.0,315648.0,read.parquet + count of every column
+2026-11-27T23:14:42,read,read_all_columns,features_all,,,pandas,cold,0,0.130732599998737,13152.0,13152.0,pd.read_parquet(city_daily_features_all_types)
+2026-11-27T23:14:43,read,read_all_columns,features_all,,,pandas,warmup,0,0.10041559999990568,13152.0,13152.0,pd.read_parquet(city_daily_features_all_types) | warm-up
+2026-11-27T23:14:43,read,read_all_columns,features_all,,,pandas,timed,0,0.09608639999896695,13152.0,13152.0,pd.read_parquet(city_daily_features_all_types)
+2026-11-27T23:14:43,read,read_all_columns,features_all,,,pandas,timed,1,0.08892980000018724,13152.0,13152.0,pd.read_parquet(city_daily_features_all_types)
+2026-11-27T23:14:43,read,read_all_columns,features_all,,,pandas,timed,2,0.08704889999899024,13152.0,13152.0,pd.read_parquet(city_daily_features_all_types)
+2026-11-27T23:14:43,read,read_all_columns,features_all,,,spark,cold,0,0.6397496999998111,13152.0,13152.0,read.parquet + count of every column
+2026-11-27T23:14:44,read,read_all_columns,features_all,,,spark,warmup,0,0.6309447999992699,13152.0,13152.0,read.parquet + count of every column | warm-up
+2026-11-27T23:14:45,read,read_all_columns,features_all,,,spark,timed,0,0.5324060999992071,13152.0,13152.0,read.parquet + count of every column
+2026-11-27T23:14:45,read,read_all_columns,features_all,,,spark,timed,1,0.5225953999997728,13152.0,13152.0,read.parquet + count of every column
+2026-11-27T23:14:46,read,read_all_columns,features_all,,,spark,timed,2,0.4955724999999802,13152.0,13152.0,read.parquet + count of every column
+2026-11-27T23:14:46,read,read_all_columns,forecasting_a_operational,,,pandas,cold,0,0.03993609999997716,7819.0,7819.0,pd.read_parquet(scenario_a_operational)
+2026-11-27T23:14:46,read,read_all_columns,forecasting_a_operational,,,pandas,warmup,0,0.01355400000102236,7819.0,7819.0,pd.read_parquet(scenario_a_operational) | warm-up
+2026-11-27T23:14:46,read,read_all_columns,forecasting_a_operational,,,pandas,timed,0,0.010045999999420019,7819.0,7819.0,pd.read_parquet(scenario_a_operational)
+2026-11-27T23:14:46,read,read_all_columns,forecasting_a_operational,,,pandas,timed,1,0.009578199998941272,7819.0,7819.0,pd.read_parquet(scenario_a_operational)
+2026-11-27T23:14:46,read,read_all_columns,forecasting_a_operational,,,pandas,timed,2,0.010148100000151317,7819.0,7819.0,pd.read_parquet(scenario_a_operational)
+2026-11-27T23:14:47,read,read_all_columns,forecasting_a_operational,,,spark,cold,0,0.4278873000002932,7819.0,7819.0,read.parquet + count of every column
+2026-11-27T23:14:47,read,read_all_columns,forecasting_a_operational,,,spark,warmup,0,0.3446934000003239,7819.0,7819.0,read.parquet + count of every column | warm-up
+2026-11-27T23:14:47,read,read_all_columns,forecasting_a_operational,,,spark,timed,0,0.43169269999998505,7819.0,7819.0,read.parquet + count of every column
+2026-11-27T23:14:48,read,read_all_columns,forecasting_a_operational,,,spark,timed,1,0.3079101000002993,7819.0,7819.0,read.parquet + count of every column
+2026-11-27T23:14:48,read,read_all_columns,forecasting_a_operational,,,spark,timed,2,0.33613119999972696,7819.0,7819.0,read.parquet + count of every column
+2026-11-27T23:14:52,aggregate,fires_by_date,fires_all,,,pandas,cold,0,0.10959540000112611,1246402.0,2188.0,"groupBy date_ist: rows, sum(frp), mean(frp)"
+2026-11-27T23:14:52,aggregate,fires_by_date,fires_all,,,pandas,warmup,0,0.04548670000076527,1246402.0,2188.0,"groupBy date_ist: rows, sum(frp), mean(frp) | warm-up"
+2026-11-27T23:14:52,aggregate,fires_by_date,fires_all,,,pandas,timed,0,0.04518439999992552,1246402.0,2188.0,"groupBy date_ist: rows, sum(frp), mean(frp)"
+2026-11-27T23:14:52,aggregate,fires_by_date,fires_all,,,pandas,timed,1,0.04793050000080257,1246402.0,2188.0,"groupBy date_ist: rows, sum(frp), mean(frp)"
+2026-11-27T23:14:52,aggregate,fires_by_date,fires_all,,,pandas,timed,2,0.04400119999991148,1246402.0,2188.0,"groupBy date_ist: rows, sum(frp), mean(frp)"
+2026-11-27T23:14:53,aggregate,fires_by_date,fires_all,,,spark,cold,0,1.4505592999994406,,2188.0,"groupBy date_ist: rows, sum(frp), mean(frp)"
+2026-11-27T23:14:54,aggregate,fires_by_date,fires_all,,,spark,warmup,0,0.38502359999984037,,2188.0,"groupBy date_ist: rows, sum(frp), mean(frp) | warm-up"
+2026-11-27T23:14:54,aggregate,fires_by_date,fires_all,,,spark,timed,0,0.3359146000002511,,2188.0,"groupBy date_ist: rows, sum(frp), mean(frp)"
+2026-11-27T23:14:54,aggregate,fires_by_date,fires_all,,,spark,timed,1,0.37292989999878046,,2188.0,"groupBy date_ist: rows, sum(frp), mean(frp)"
+2026-11-27T23:14:55,aggregate,fires_by_date,fires_all,,,spark,timed,2,0.3934940999988612,,2188.0,"groupBy date_ist: rows, sum(frp), mean(frp)"
+2026-11-27T23:14:55,aggregate,aqi_city_month,aqi_all,,,pandas,cold,0,0.03169789999992645,8336.0,282.0,"groupBy City,year,month; PM2.5 mean/max; days > 60"
+2026-11-27T23:14:55,aggregate,aqi_city_month,aqi_all,,,pandas,warmup,0,0.008752100000492646,8336.0,282.0,"groupBy City,year,month; PM2.5 mean/max; days > 60 | warm-up"
+2026-11-27T23:14:55,aggregate,aqi_city_month,aqi_all,,,pandas,timed,0,0.008616900000561145,8336.0,282.0,"groupBy City,year,month; PM2.5 mean/max; days > 60"
+2026-11-27T23:14:55,aggregate,aqi_city_month,aqi_all,,,pandas,timed,1,0.008225899999160902,8336.0,282.0,"groupBy City,year,month; PM2.5 mean/max; days > 60"
+2026-11-27T23:14:55,aggregate,aqi_city_month,aqi_all,,,pandas,timed,2,0.009867299999314127,8336.0,282.0,"groupBy City,year,month; PM2.5 mean/max; days > 60"
+2026-11-27T23:14:55,aggregate,aqi_city_month,aqi_all,,,spark,cold,0,0.4351838000002317,,282.0,"groupBy City,year,month; PM2.5 mean/max; days > 60"
+2026-11-27T23:14:55,aggregate,aqi_city_month,aqi_all,,,spark,warmup,0,0.18390809999982594,,282.0,"groupBy City,year,month; PM2.5 mean/max; days > 60 | warm-up"
+2026-11-27T23:14:56,aggregate,aqi_city_month,aqi_all,,,spark,timed,0,0.18562740000015765,,282.0,"groupBy City,year,month; PM2.5 mean/max; days > 60"
+2026-11-27T23:14:56,aggregate,aqi_city_month,aqi_all,,,spark,timed,1,0.20607580000068992,,282.0,"groupBy City,year,month; PM2.5 mean/max; days > 60"
+2026-11-27T23:14:56,aggregate,aqi_city_month,aqi_all,,,spark,timed,2,0.17380769999908807,,282.0,"groupBy City,year,month; PM2.5 mean/max; days > 60"
+2026-11-27T23:14:56,aggregate,weather_city_day,weather_all,,,pandas,cold,0,0.05423999999948137,315648.0,13152.0,"groupBy City,date_local; mean T/RH/wind, precip sum"
+2026-11-27T23:14:56,aggregate,weather_city_day,weather_all,,,pandas,warmup,0,0.0511703000011039,315648.0,13152.0,"groupBy City,date_local; mean T/RH/wind, precip sum | warm-up"
+2026-11-27T23:14:56,aggregate,weather_city_day,weather_all,,,pandas,timed,0,0.05059560000154306,315648.0,13152.0,"groupBy City,date_local; mean T/RH/wind, precip sum"
+2026-11-27T23:14:56,aggregate,weather_city_day,weather_all,,,pandas,timed,1,0.053641300000890624,315648.0,13152.0,"groupBy City,date_local; mean T/RH/wind, precip sum"
+2026-11-27T23:14:56,aggregate,weather_city_day,weather_all,,,pandas,timed,2,0.05551740000009886,315648.0,13152.0,"groupBy City,date_local; mean T/RH/wind, precip sum"
+2026-11-27T23:14:57,aggregate,weather_city_day,weather_all,,,spark,cold,0,0.665364700000282,,13152.0,"groupBy City,date_local; mean T/RH/wind, precip sum"
+2026-11-27T23:14:57,aggregate,weather_city_day,weather_all,,,spark,warmup,0,0.3624663000009605,,13152.0,"groupBy City,date_local; mean T/RH/wind, precip sum | warm-up"
+2026-11-27T23:14:58,aggregate,weather_city_day,weather_all,,,spark,timed,0,0.28337029999966035,,13152.0,"groupBy City,date_local; mean T/RH/wind, precip sum"
+2026-11-27T23:14:58,aggregate,weather_city_day,weather_all,,,spark,timed,1,0.24265270000068995,,13152.0,"groupBy City,date_local; mean T/RH/wind, precip sum"
+2026-11-27T23:14:58,aggregate,weather_city_day,weather_all,,,spark,timed,2,0.25603159999991476,,13152.0,"groupBy City,date_local; mean T/RH/wind, precip sum"
+2026-11-27T23:14:58,aggregate,features_city_month,features_all,,,pandas,cold,0,0.015142999998715823,13152.0,432.0,"groupBy City,year,month; PM2.5/fires/FRP"
+2026-11-27T23:14:58,aggregate,features_city_month,features_all,,,pandas,warmup,0,0.009244299999409122,13152.0,432.0,"groupBy City,year,month; PM2.5/fires/FRP | warm-up"
+2026-11-27T23:14:58,aggregate,features_city_month,features_all,,,pandas,timed,0,0.009153900000455906,13152.0,432.0,"groupBy City,year,month; PM2.5/fires/FRP"
+2026-11-27T23:14:58,aggregate,features_city_month,features_all,,,pandas,timed,1,0.00952569999935804,13152.0,432.0,"groupBy City,year,month; PM2.5/fires/FRP"
+2026-11-27T23:14:58,aggregate,features_city_month,features_all,,,pandas,timed,2,0.008931000000302447,13152.0,432.0,"groupBy City,year,month; PM2.5/fires/FRP"
+2026-11-27T23:14:59,aggregate,features_city_month,features_all,,,spark,cold,0,0.2795824000004359,,432.0,"groupBy City,year,month; PM2.5/fires/FRP"
+2026-11-27T23:14:59,aggregate,features_city_month,features_all,,,spark,warmup,0,0.16793019999931857,,432.0,"groupBy City,year,month; PM2.5/fires/FRP | warm-up"
+2026-11-27T23:14:59,aggregate,features_city_month,features_all,,,spark,timed,0,0.1893249000004289,,432.0,"groupBy City,year,month; PM2.5/fires/FRP"
+2026-11-27T23:14:59,aggregate,features_city_month,features_all,,,spark,timed,1,0.26612810000005993,,432.0,"groupBy City,year,month; PM2.5/fires/FRP"
+2026-11-27T23:15:00,aggregate,features_city_month,features_all,,,spark,timed,2,0.46625260000109847,,432.0,"groupBy City,year,month; PM2.5/fires/FRP"
+2026-11-27T23:15:00,filter,fires_2019_frp_ge_1,fires_all,,,pandas,cold,0,0.06403510000018287,1246402.0,184496.0,date_ist year 2019 AND frp >= 1; count/sum/mean + confidence
+2026-11-27T23:15:00,filter,fires_2019_frp_ge_1,fires_all,,,pandas,warmup,0,0.047788199999558856,1246402.0,184496.0,date_ist year 2019 AND frp >= 1; count/sum/mean + confidence | warm-up
+2026-11-27T23:15:00,filter,fires_2019_frp_ge_1,fires_all,,,pandas,timed,0,0.04261899999983143,1246402.0,184496.0,date_ist year 2019 AND frp >= 1; count/sum/mean + confidence
+2026-11-27T23:15:00,filter,fires_2019_frp_ge_1,fires_all,,,pandas,timed,1,0.04131719999895722,1246402.0,184496.0,date_ist year 2019 AND frp >= 1; count/sum/mean + confidence
+2026-11-27T23:15:00,filter,fires_2019_frp_ge_1,fires_all,,,pandas,timed,2,0.043904899999688496,1246402.0,184496.0,date_ist year 2019 AND frp >= 1; count/sum/mean + confidence
+2026-11-27T23:15:01,filter,fires_2019_frp_ge_1,fires_all,,,spark,cold,0,0.41014220000033674,1246402.0,184496.0,date_ist year 2019 AND frp >= 1; count/sum/mean + confidence
+2026-11-27T23:15:01,filter,fires_2019_frp_ge_1,fires_all,,,spark,warmup,0,0.189230600000883,1246402.0,184496.0,date_ist year 2019 AND frp >= 1; count/sum/mean + confidence | warm-up
+2026-11-27T23:15:01,filter,fires_2019_frp_ge_1,fires_all,,,spark,timed,0,0.16068650000124762,1246402.0,184496.0,date_ist year 2019 AND frp >= 1; count/sum/mean + confidence
+2026-11-27T23:15:01,filter,fires_2019_frp_ge_1,fires_all,,,spark,timed,1,0.2000292000011541,1246402.0,184496.0,date_ist year 2019 AND frp >= 1; count/sum/mean + confidence
+2026-11-27T23:15:01,filter,fires_2019_frp_ge_1,fires_all,,,spark,timed,2,0.18487379999896802,1246402.0,184496.0,date_ist year 2019 AND frp >= 1; count/sum/mean + confidence
+2026-11-27T23:15:01,filter,features_winter_exceedance,features_all,,,pandas,cold,0,0.007472100000086357,13152.0,1847.0,Oct-Jan AND PM2.5 > 60 AND wind < 10 km/h
+2026-11-27T23:15:01,filter,features_winter_exceedance,features_all,,,pandas,warmup,0,0.002276400000482681,13152.0,1847.0,Oct-Jan AND PM2.5 > 60 AND wind < 10 km/h | warm-up
+2026-11-27T23:15:01,filter,features_winter_exceedance,features_all,,,pandas,timed,0,0.002045699999143835,13152.0,1847.0,Oct-Jan AND PM2.5 > 60 AND wind < 10 km/h
+2026-11-27T23:15:01,filter,features_winter_exceedance,features_all,,,pandas,timed,1,0.0016876000008778647,13152.0,1847.0,Oct-Jan AND PM2.5 > 60 AND wind < 10 km/h
+2026-11-27T23:15:01,filter,features_winter_exceedance,features_all,,,pandas,timed,2,0.001612399999430636,13152.0,1847.0,Oct-Jan AND PM2.5 > 60 AND wind < 10 km/h
+2026-11-27T23:15:02,filter,features_winter_exceedance,features_all,,,spark,cold,0,0.15465649999896414,13152.0,1847.0,Oct-Jan AND PM2.5 > 60 AND wind < 10 km/h
+2026-11-27T23:15:02,filter,features_winter_exceedance,features_all,,,spark,warmup,0,0.09207550000064657,13152.0,1847.0,Oct-Jan AND PM2.5 > 60 AND wind < 10 km/h | warm-up
+2026-11-27T23:15:02,filter,features_winter_exceedance,features_all,,,spark,timed,0,0.11182689999986906,13152.0,1847.0,Oct-Jan AND PM2.5 > 60 AND wind < 10 km/h
+2026-11-27T23:15:02,filter,features_winter_exceedance,features_all,,,spark,timed,1,0.1499154000011913,13152.0,1847.0,Oct-Jan AND PM2.5 > 60 AND wind < 10 km/h
+2026-11-27T23:15:02,filter,features_winter_exceedance,features_all,,,spark,timed,2,0.12991150000016205,13152.0,1847.0,Oct-Jan AND PM2.5 > 60 AND wind < 10 km/h
+2026-11-27T23:15:03,join,weather_aqi_inner,weather_all+aqi_all,,,pandas,cold,0,0.03571800000099756,21488.0,8336.0,"inner join on City+date; PM2.5/temp means, precip sum"
+2026-11-27T23:15:03,join,weather_aqi_inner,weather_all+aqi_all,,,pandas,warmup,0,0.010072600000057719,21488.0,8336.0,"inner join on City+date; PM2.5/temp means, precip sum | warm-up"
+2026-11-27T23:15:03,join,weather_aqi_inner,weather_all+aqi_all,,,pandas,timed,0,0.00980139999956009,21488.0,8336.0,"inner join on City+date; PM2.5/temp means, precip sum"
+2026-11-27T23:15:03,join,weather_aqi_inner,weather_all+aqi_all,,,pandas,timed,1,0.011397400001442293,21488.0,8336.0,"inner join on City+date; PM2.5/temp means, precip sum"
+2026-11-27T23:15:03,join,weather_aqi_inner,weather_all+aqi_all,,,pandas,timed,2,0.01060939999842958,21488.0,8336.0,"inner join on City+date; PM2.5/temp means, precip sum"
+2026-11-27T23:15:03,join,weather_aqi_inner,weather_all+aqi_all,,,spark,cold,0,0.30182129999957397,,8336.0,"inner join on City+date; PM2.5/temp means, precip sum"
+2026-11-27T23:15:03,join,weather_aqi_inner,weather_all+aqi_all,,,spark,warmup,0,0.1682074999989709,,8336.0,"inner join on City+date; PM2.5/temp means, precip sum | warm-up"
+2026-11-27T23:15:03,join,weather_aqi_inner,weather_all+aqi_all,,,spark,timed,0,0.1559001999994507,,8336.0,"inner join on City+date; PM2.5/temp means, precip sum"
+2026-11-27T23:15:04,join,weather_aqi_inner,weather_all+aqi_all,,,spark,timed,1,0.16109580000011192,,8336.0,"inner join on City+date; PM2.5/temp means, precip sum"
+2026-11-27T23:15:04,join,weather_aqi_inner,weather_all+aqi_all,,,spark,timed,2,0.17668679999951564,,8336.0,"inner join on City+date; PM2.5/temp means, precip sum"
+2026-11-27T23:15:05,scaling,fires_to_city_day,fires_all,1,,pandas,cold,0,0.42585569999937434,166491.0,2002.0,"read 1y slice, 300 km proximity to 6 cities, city-day counts/FRP"
+2026-11-27T23:15:06,scaling,fires_to_city_day,fires_all,1,,pandas,warmup,0,0.41613580000012007,166491.0,2002.0,"read 1y slice, 300 km proximity to 6 cities, city-day counts/FRP | warm-up"
+2026-11-27T23:15:06,scaling,fires_to_city_day,fires_all,1,,pandas,timed,0,0.3403737999997247,166491.0,2002.0,"read 1y slice, 300 km proximity to 6 cities, city-day counts/FRP"
+2026-11-27T23:15:06,scaling,fires_to_city_day,fires_all,1,,pandas,timed,1,0.33461650000026566,166491.0,2002.0,"read 1y slice, 300 km proximity to 6 cities, city-day counts/FRP"
+2026-11-27T23:15:07,scaling,fires_to_city_day,fires_all,1,,pandas,timed,2,0.3011568999991141,166491.0,2002.0,"read 1y slice, 300 km proximity to 6 cities, city-day counts/FRP"
+2026-11-27T23:15:13,scaling,fires_to_city_day,fires_all,1,,spark,cold,0,6.514248400000724,166491.0,2002.0,"read 1y slice, broadcast 6 cities, 300 km filter, city-day counts/FRP"
+2026-11-27T23:15:20,scaling,fires_to_city_day,fires_all,1,,spark,warmup,0,7.429642999999487,166491.0,2002.0,"read 1y slice, broadcast 6 cities, 300 km filter, city-day counts/FRP | warm-up"
+2026-11-27T23:15:26,scaling,fires_to_city_day,fires_all,1,,spark,timed,0,5.8206511000007595,166491.0,2002.0,"read 1y slice, broadcast 6 cities, 300 km filter, city-day counts/FRP"
+2026-11-27T23:15:32,scaling,fires_to_city_day,fires_all,1,,spark,timed,1,5.273369000000457,166491.0,2002.0,"read 1y slice, broadcast 6 cities, 300 km filter, city-day counts/FRP"
+2026-11-27T23:15:37,scaling,fires_to_city_day,fires_all,1,,spark,timed,2,5.231043199999476,166491.0,2002.0,"read 1y slice, broadcast 6 cities, 300 km filter, city-day counts/FRP"
+2026-11-27T23:15:38,scaling,fires_to_city_day,fires_all,3,,pandas,cold,0,0.7160552999994252,638216.0,6056.0,"read 3y slice, 300 km proximity to 6 cities, city-day counts/FRP"
+2026-11-27T23:15:39,scaling,fires_to_city_day,fires_all,3,,pandas,warmup,0,0.6481187999997928,638216.0,6056.0,"read 3y slice, 300 km proximity to 6 cities, city-day counts/FRP | warm-up"
+2026-11-27T23:15:40,scaling,fires_to_city_day,fires_all,3,,pandas,timed,0,0.6275444000002608,638216.0,6056.0,"read 3y slice, 300 km proximity to 6 cities, city-day counts/FRP"
+2026-11-27T23:15:40,scaling,fires_to_city_day,fires_all,3,,pandas,timed,1,0.7547312999995484,638216.0,6056.0,"read 3y slice, 300 km proximity to 6 cities, city-day counts/FRP"
+2026-11-27T23:15:41,scaling,fires_to_city_day,fires_all,3,,pandas,timed,2,0.6489547000001039,638216.0,6056.0,"read 3y slice, 300 km proximity to 6 cities, city-day counts/FRP"
+2026-11-27T23:15:47,scaling,fires_to_city_day,fires_all,3,,spark,cold,0,5.703341899999941,638216.0,6056.0,"read 3y slice, broadcast 6 cities, 300 km filter, city-day counts/FRP"
+2026-11-27T23:15:52,scaling,fires_to_city_day,fires_all,3,,spark,warmup,0,5.341200099999696,638216.0,6056.0,"read 3y slice, broadcast 6 cities, 300 km filter, city-day counts/FRP | warm-up"
+2026-11-27T23:15:57,scaling,fires_to_city_day,fires_all,3,,spark,timed,0,5.318702299999131,638216.0,6056.0,"read 3y slice, broadcast 6 cities, 300 km filter, city-day counts/FRP"
+2026-11-27T23:16:03,scaling,fires_to_city_day,fires_all,3,,spark,timed,1,5.350791399998343,638216.0,6056.0,"read 3y slice, broadcast 6 cities, 300 km filter, city-day counts/FRP"
+2026-11-27T23:16:08,scaling,fires_to_city_day,fires_all,3,,spark,timed,2,5.308824300000197,638216.0,6056.0,"read 3y slice, broadcast 6 cities, 300 km filter, city-day counts/FRP"
+2026-11-27T23:16:10,scaling,fires_to_city_day,fires_all,5,,pandas,cold,0,1.0270247000007657,1057316.0,10038.0,"read 5y slice, 300 km proximity to 6 cities, city-day counts/FRP"
+2026-11-27T23:16:11,scaling,fires_to_city_day,fires_all,5,,pandas,warmup,0,0.950809300000401,1057316.0,10038.0,"read 5y slice, 300 km proximity to 6 cities, city-day counts/FRP | warm-up"
+2026-11-27T23:16:12,scaling,fires_to_city_day,fires_all,5,,pandas,timed,0,1.0199709000007715,1057316.0,10038.0,"read 5y slice, 300 km proximity to 6 cities, city-day counts/FRP"
+2026-11-27T23:16:13,scaling,fires_to_city_day,fires_all,5,,pandas,timed,1,0.9187247000008938,1057316.0,10038.0,"read 5y slice, 300 km proximity to 6 cities, city-day counts/FRP"
+2026-11-27T23:16:14,scaling,fires_to_city_day,fires_all,5,,pandas,timed,2,0.892881199999465,1057316.0,10038.0,"read 5y slice, 300 km proximity to 6 cities, city-day counts/FRP"
+2026-11-27T23:16:19,scaling,fires_to_city_day,fires_all,5,,spark,cold,0,5.842126100000314,1057316.0,10038.0,"read 5y slice, broadcast 6 cities, 300 km filter, city-day counts/FRP"
+2026-11-27T23:16:25,scaling,fires_to_city_day,fires_all,5,,spark,warmup,0,5.490354399998978,1057316.0,10038.0,"read 5y slice, broadcast 6 cities, 300 km filter, city-day counts/FRP | warm-up"
+2026-11-27T23:16:30,scaling,fires_to_city_day,fires_all,5,,spark,timed,0,5.4600766000003205,1057316.0,10038.0,"read 5y slice, broadcast 6 cities, 300 km filter, city-day counts/FRP"
+2026-11-27T23:16:36,scaling,fires_to_city_day,fires_all,5,,spark,timed,1,5.462192400000276,1057316.0,10038.0,"read 5y slice, broadcast 6 cities, 300 km filter, city-day counts/FRP"
+2026-11-27T23:16:42,scaling,fires_to_city_day,fires_all,5,,spark,timed,2,5.885306100000889,1057316.0,10038.0,"read 5y slice, broadcast 6 cities, 300 km filter, city-day counts/FRP"
+2026-11-27T23:16:44,scaling,fires_to_city_day,fires_all,6,,pandas,cold,0,1.472667800000636,1246260.0,12042.0,"read 6y slice, 300 km proximity to 6 cities, city-day counts/FRP"
+2026-11-27T23:16:45,scaling,fires_to_city_day,fires_all,6,,pandas,warmup,0,1.4007136000000173,1246260.0,12042.0,"read 6y slice, 300 km proximity to 6 cities, city-day counts/FRP | warm-up"
+2026-11-27T23:16:46,scaling,fires_to_city_day,fires_all,6,,pandas,timed,0,1.1602440000006027,1246260.0,12042.0,"read 6y slice, 300 km proximity to 6 cities, city-day counts/FRP"
+2026-11-27T23:16:47,scaling,fires_to_city_day,fires_all,6,,pandas,timed,1,1.0417952000007062,1246260.0,12042.0,"read 6y slice, 300 km proximity to 6 cities, city-day counts/FRP"
+2026-11-27T23:16:49,scaling,fires_to_city_day,fires_all,6,,pandas,timed,2,1.140685599999415,1246260.0,12042.0,"read 6y slice, 300 km proximity to 6 cities, city-day counts/FRP"
+2026-11-27T23:16:55,scaling,fires_to_city_day,fires_all,6,,spark,cold,0,5.949618699998609,1246260.0,12042.0,"read 6y slice, broadcast 6 cities, 300 km filter, city-day counts/FRP"
+2026-11-27T23:17:00,scaling,fires_to_city_day,fires_all,6,,spark,warmup,0,5.7180286000002525,1246260.0,12042.0,"read 6y slice, broadcast 6 cities, 300 km filter, city-day counts/FRP | warm-up"
+2026-11-27T23:17:06,scaling,fires_to_city_day,fires_all,6,,spark,timed,0,5.642921399999977,1246260.0,12042.0,"read 6y slice, broadcast 6 cities, 300 km filter, city-day counts/FRP"
+2026-11-27T23:17:11,scaling,fires_to_city_day,fires_all,6,,spark,timed,1,5.525487500000963,1246260.0,12042.0,"read 6y slice, broadcast 6 cities, 300 km filter, city-day counts/FRP"
+2026-11-27T23:17:17,scaling,fires_to_city_day,fires_all,6,,spark,timed,2,5.552382099998795,1246260.0,12042.0,"read 6y slice, broadcast 6 cities, 300 km filter, city-day counts/FRP"
+2026-11-27T23:17:22,csv_vs_parquet,fires_2019_csv_write,fires_2019,,,pandas,cold,0,2.5309674000000086,202466.0,202466.0,pandas to_csv of the real fires_2019 rows
+2026-11-27T23:17:25,csv_vs_parquet,fires_2019_csv_write,fires_2019,,,pandas,warmup,0,2.392268800000238,202466.0,202466.0,pandas to_csv of the real fires_2019 rows | warm-up
+2026-11-27T23:17:27,csv_vs_parquet,fires_2019_csv_write,fires_2019,,,pandas,timed,0,2.433291100000133,202466.0,202466.0,pandas to_csv of the real fires_2019 rows
+2026-11-27T23:17:30,csv_vs_parquet,fires_2019_csv_write,fires_2019,,,pandas,timed,1,2.4576434999999037,202466.0,202466.0,pandas to_csv of the real fires_2019 rows
+2026-11-27T23:17:32,csv_vs_parquet,fires_2019_csv_write,fires_2019,,,pandas,timed,2,2.4246892999999545,202466.0,202466.0,pandas to_csv of the real fires_2019 rows
+2026-11-27T23:17:34,csv_vs_parquet,fires_2019_csv_write,fires_2019,,,spark,cold,0,2.4185484999998152,202466.0,202466.0,Spark coalesce(1) write of the fires_2019 rows
+2026-11-27T23:17:36,csv_vs_parquet,fires_2019_csv_write,fires_2019,,,spark,warmup,0,1.7383978000016214,202466.0,202466.0,Spark coalesce(1) write of the fires_2019 rows | warm-up
+2026-11-27T23:17:38,csv_vs_parquet,fires_2019_csv_write,fires_2019,,,spark,timed,0,1.5327429000008124,202466.0,202466.0,Spark coalesce(1) write of the fires_2019 rows
+2026-11-27T23:17:39,csv_vs_parquet,fires_2019_csv_write,fires_2019,,,spark,timed,1,1.7389568999988114,202466.0,202466.0,Spark coalesce(1) write of the fires_2019 rows
+2026-11-27T23:17:41,csv_vs_parquet,fires_2019_csv_write,fires_2019,,,spark,timed,2,1.3636499000003823,202466.0,202466.0,Spark coalesce(1) write of the fires_2019 rows
+2026-11-27T23:17:41,csv_vs_parquet,fires_2019_parquet_write,fires_2019,,,pandas,cold,0,0.34916270000030636,202466.0,202466.0,pandas to_parquet of the real fires_2019 rows
+2026-11-27T23:17:41,csv_vs_parquet,fires_2019_parquet_write,fires_2019,,,pandas,warmup,0,0.2012460000005376,202466.0,202466.0,pandas to_parquet of the real fires_2019 rows | warm-up
+2026-11-27T23:17:42,csv_vs_parquet,fires_2019_parquet_write,fires_2019,,,pandas,timed,0,0.26061139999910665,202466.0,202466.0,pandas to_parquet of the real fires_2019 rows
+2026-11-27T23:17:42,csv_vs_parquet,fires_2019_parquet_write,fires_2019,,,pandas,timed,1,0.32882690000042203,202466.0,202466.0,pandas to_parquet of the real fires_2019 rows
+2026-11-27T23:17:42,csv_vs_parquet,fires_2019_parquet_write,fires_2019,,,pandas,timed,2,0.2697833999991417,202466.0,202466.0,pandas to_parquet of the real fires_2019 rows
+2026-11-27T23:17:44,csv_vs_parquet,fires_2019_parquet_write,fires_2019,,,spark,cold,0,1.863030799999251,202466.0,202466.0,Spark coalesce(1) write of the fires_2019 rows
+2026-11-27T23:17:45,csv_vs_parquet,fires_2019_parquet_write,fires_2019,,,spark,warmup,0,1.262622199999896,202466.0,202466.0,Spark coalesce(1) write of the fires_2019 rows | warm-up
+2026-11-27T23:17:47,csv_vs_parquet,fires_2019_parquet_write,fires_2019,,,spark,timed,0,1.1087544000001799,202466.0,202466.0,Spark coalesce(1) write of the fires_2019 rows
+2026-11-27T23:17:48,csv_vs_parquet,fires_2019_parquet_write,fires_2019,,,spark,timed,1,1.08367250000083,202466.0,202466.0,Spark coalesce(1) write of the fires_2019 rows
+2026-11-27T23:17:49,csv_vs_parquet,fires_2019_parquet_write,fires_2019,,,spark,timed,2,1.171641200000522,202466.0,202466.0,Spark coalesce(1) write of the fires_2019 rows
+2026-11-27T23:17:49,csv_vs_parquet,fires_2019_csv_read,fires_2019,,,pandas,cold,0,0.3885565000000497,202466.0,202466.0,pd.read_csv with explicit dtype/date schema
+2026-11-27T23:17:49,csv_vs_parquet,fires_2019_csv_read,fires_2019,,,pandas,warmup,0,0.30823159999999916,202466.0,202466.0,pd.read_csv with explicit dtype/date schema | warm-up
+2026-11-27T23:17:50,csv_vs_parquet,fires_2019_csv_read,fires_2019,,,pandas,timed,0,0.30193559999861463,202466.0,202466.0,pd.read_csv with explicit dtype/date schema
+2026-11-27T23:17:50,csv_vs_parquet,fires_2019_csv_read,fires_2019,,,pandas,timed,1,0.3821255000002566,202466.0,202466.0,pd.read_csv with explicit dtype/date schema
+2026-11-27T23:17:50,csv_vs_parquet,fires_2019_csv_read,fires_2019,,,pandas,timed,2,0.29754870000033407,202466.0,202466.0,pd.read_csv with explicit dtype/date schema
+2026-11-27T23:17:51,csv_vs_parquet,fires_2019_parquet_read,fires_2019,,,pandas,cold,0,0.08267089999935706,202466.0,202466.0,pd.read_parquet
+2026-11-27T23:17:51,csv_vs_parquet,fires_2019_parquet_read,fires_2019,,,pandas,warmup,0,0.05889949999982491,202466.0,202466.0,pd.read_parquet | warm-up
+2026-11-27T23:17:51,csv_vs_parquet,fires_2019_parquet_read,fires_2019,,,pandas,timed,0,0.05398510000122769,202466.0,202466.0,pd.read_parquet
+2026-11-27T23:17:51,csv_vs_parquet,fires_2019_parquet_read,fires_2019,,,pandas,timed,1,0.04912349999904109,202466.0,202466.0,pd.read_parquet
+2026-11-27T23:17:51,csv_vs_parquet,fires_2019_parquet_read,fires_2019,,,pandas,timed,2,0.05249560000083875,202466.0,202466.0,pd.read_parquet
+2026-11-27T23:17:52,csv_vs_parquet,fires_2019_csv_read,fires_2019,,,spark,cold,0,1.0896763999990071,202466.0,202466.0,Spark CSV read with the Parquet-derived schema
+2026-11-27T23:17:53,csv_vs_parquet,fires_2019_csv_read,fires_2019,,,spark,warmup,0,0.45808669999860285,202466.0,202466.0,Spark CSV read with the Parquet-derived schema | warm-up
+2026-11-27T23:17:53,csv_vs_parquet,fires_2019_csv_read,fires_2019,,,spark,timed,0,0.3551428999999189,202466.0,202466.0,Spark CSV read with the Parquet-derived schema
+2026-11-27T23:17:53,csv_vs_parquet,fires_2019_csv_read,fires_2019,,,spark,timed,1,0.3476393000000826,202466.0,202466.0,Spark CSV read with the Parquet-derived schema
+2026-11-27T23:17:54,csv_vs_parquet,fires_2019_csv_read,fires_2019,,,spark,timed,2,0.33256450000044424,202466.0,202466.0,Spark CSV read with the Parquet-derived schema
+2026-11-27T23:17:54,csv_vs_parquet,fires_2019_parquet_read,fires_2019,,,spark,cold,0,0.39446870000028866,202466.0,202466.0,Spark Parquet read
+2026-11-27T23:17:54,csv_vs_parquet,fires_2019_parquet_read,fires_2019,,,spark,warmup,0,0.1598902999994607,202466.0,202466.0,Spark Parquet read | warm-up
+2026-11-27T23:17:54,csv_vs_parquet,fires_2019_parquet_read,fires_2019,,,spark,timed,0,0.1573767999998381,202466.0,202466.0,Spark Parquet read
+2026-11-27T23:17:55,csv_vs_parquet,fires_2019_parquet_read,fires_2019,,,spark,timed,1,0.13850110000021232,202466.0,202466.0,Spark Parquet read
+2026-11-27T23:17:55,csv_vs_parquet,fires_2019_parquet_read,fires_2019,,,spark,timed,2,0.17369179999877815,202466.0,202466.0,Spark Parquet read
+2026-11-27T23:17:55,csv_vs_parquet,aqi_all_csv_write,aqi_all,,,pandas,cold,0,0.0964192000010371,8336.0,8336.0,pandas to_csv of the real aqi_all rows
+2026-11-27T23:17:55,csv_vs_parquet,aqi_all_csv_write,aqi_all,,,pandas,warmup,0,0.08368209999935061,8336.0,8336.0,pandas to_csv of the real aqi_all rows | warm-up
+2026-11-27T23:17:55,csv_vs_parquet,aqi_all_csv_write,aqi_all,,,pandas,timed,0,0.07877180000105,8336.0,8336.0,pandas to_csv of the real aqi_all rows
+2026-11-27T23:17:55,csv_vs_parquet,aqi_all_csv_write,aqi_all,,,pandas,timed,1,0.0889580000002752,8336.0,8336.0,pandas to_csv of the real aqi_all rows
+2026-11-27T23:17:55,csv_vs_parquet,aqi_all_csv_write,aqi_all,,,pandas,timed,2,0.08772169999974722,8336.0,8336.0,pandas to_csv of the real aqi_all rows
+2026-11-27T23:17:56,csv_vs_parquet,aqi_all_csv_write,aqi_all,,,spark,cold,0,0.561276700000235,8336.0,8336.0,Spark coalesce(1) write of the aqi_all rows
+2026-11-27T23:17:56,csv_vs_parquet,aqi_all_csv_write,aqi_all,,,spark,warmup,0,0.3719925000004878,8336.0,8336.0,Spark coalesce(1) write of the aqi_all rows | warm-up
+2026-11-27T23:17:57,csv_vs_parquet,aqi_all_csv_write,aqi_all,,,spark,timed,0,0.3482036999994307,8336.0,8336.0,Spark coalesce(1) write of the aqi_all rows
+2026-11-27T23:17:57,csv_vs_parquet,aqi_all_csv_write,aqi_all,,,spark,timed,1,0.3496044000003167,8336.0,8336.0,Spark coalesce(1) write of the aqi_all rows
+2026-11-27T23:17:57,csv_vs_parquet,aqi_all_csv_write,aqi_all,,,spark,timed,2,0.34812240000064776,8336.0,8336.0,Spark coalesce(1) write of the aqi_all rows
+2026-11-27T23:17:57,csv_vs_parquet,aqi_all_parquet_write,aqi_all,,,pandas,cold,0,0.022761000000173226,8336.0,8336.0,pandas to_parquet of the real aqi_all rows
+2026-11-27T23:17:57,csv_vs_parquet,aqi_all_parquet_write,aqi_all,,,pandas,warmup,0,0.017713999999614316,8336.0,8336.0,pandas to_parquet of the real aqi_all rows | warm-up
+2026-11-27T23:17:57,csv_vs_parquet,aqi_all_parquet_write,aqi_all,,,pandas,timed,0,0.017854400000942405,8336.0,8336.0,pandas to_parquet of the real aqi_all rows
+2026-11-27T23:17:57,csv_vs_parquet,aqi_all_parquet_write,aqi_all,,,pandas,timed,1,0.01954939999995986,8336.0,8336.0,pandas to_parquet of the real aqi_all rows
+2026-11-27T23:17:57,csv_vs_parquet,aqi_all_parquet_write,aqi_all,,,pandas,timed,2,0.01829109999926004,8336.0,8336.0,pandas to_parquet of the real aqi_all rows
+2026-11-27T23:17:58,csv_vs_parquet,aqi_all_parquet_write,aqi_all,,,spark,cold,0,0.42593870000018796,8336.0,8336.0,Spark coalesce(1) write of the aqi_all rows
+2026-11-27T23:17:58,csv_vs_parquet,aqi_all_parquet_write,aqi_all,,,spark,warmup,0,0.3859429000003729,8336.0,8336.0,Spark coalesce(1) write of the aqi_all rows | warm-up
+2026-11-27T23:17:59,csv_vs_parquet,aqi_all_parquet_write,aqi_all,,,spark,timed,0,0.3985049999992043,8336.0,8336.0,Spark coalesce(1) write of the aqi_all rows
+2026-11-27T23:17:59,csv_vs_parquet,aqi_all_parquet_write,aqi_all,,,spark,timed,1,0.3540863000016543,8336.0,8336.0,Spark coalesce(1) write of the aqi_all rows
+2026-11-27T23:17:59,csv_vs_parquet,aqi_all_parquet_write,aqi_all,,,spark,timed,2,0.3514728999998624,8336.0,8336.0,Spark coalesce(1) write of the aqi_all rows
+2026-11-27T23:17:59,csv_vs_parquet,aqi_all_csv_read,aqi_all,,,pandas,cold,0,0.015631700000085402,8336.0,8336.0,pd.read_csv with explicit dtype/date schema
+2026-11-27T23:17:59,csv_vs_parquet,aqi_all_csv_read,aqi_all,,,pandas,warmup,0,0.016431800000646035,8336.0,8336.0,pd.read_csv with explicit dtype/date schema | warm-up
+2026-11-27T23:17:59,csv_vs_parquet,aqi_all_csv_read,aqi_all,,,pandas,timed,0,0.014112199998635333,8336.0,8336.0,pd.read_csv with explicit dtype/date schema
+2026-11-27T23:17:59,csv_vs_parquet,aqi_all_csv_read,aqi_all,,,pandas,timed,1,0.014581400000679423,8336.0,8336.0,pd.read_csv with explicit dtype/date schema
+2026-11-27T23:17:59,csv_vs_parquet,aqi_all_csv_read,aqi_all,,,pandas,timed,2,0.012357499999779975,8336.0,8336.0,pd.read_csv with explicit dtype/date schema
+2026-11-27T23:17:59,csv_vs_parquet,aqi_all_parquet_read,aqi_all,,,pandas,cold,0,0.011890699999639764,8336.0,8336.0,pd.read_parquet
+2026-11-27T23:17:59,csv_vs_parquet,aqi_all_parquet_read,aqi_all,,,pandas,warmup,0,0.010865100000955863,8336.0,8336.0,pd.read_parquet | warm-up
+2026-11-27T23:17:59,csv_vs_parquet,aqi_all_parquet_read,aqi_all,,,pandas,timed,0,0.0092183999986446,8336.0,8336.0,pd.read_parquet
+2026-11-27T23:17:59,csv_vs_parquet,aqi_all_parquet_read,aqi_all,,,pandas,timed,1,0.009849300000496441,8336.0,8336.0,pd.read_parquet
+2026-11-27T23:17:59,csv_vs_parquet,aqi_all_parquet_read,aqi_all,,,pandas,timed,2,0.011700200000632321,8336.0,8336.0,pd.read_parquet
+2026-11-27T23:18:00,csv_vs_parquet,aqi_all_csv_read,aqi_all,,,spark,cold,0,0.17999430000054417,8336.0,8336.0,Spark CSV read with the Parquet-derived schema
+2026-11-27T23:18:00,csv_vs_parquet,aqi_all_csv_read,aqi_all,,,spark,warmup,0,0.17006510000101116,8336.0,8336.0,Spark CSV read with the Parquet-derived schema | warm-up
+2026-11-27T23:18:00,csv_vs_parquet,aqi_all_csv_read,aqi_all,,,spark,timed,0,0.09827940000104718,8336.0,8336.0,Spark CSV read with the Parquet-derived schema
+2026-11-27T23:18:00,csv_vs_parquet,aqi_all_csv_read,aqi_all,,,spark,timed,1,0.1116373000004387,8336.0,8336.0,Spark CSV read with the Parquet-derived schema
+2026-11-27T23:18:00,csv_vs_parquet,aqi_all_csv_read,aqi_all,,,spark,timed,2,0.10701289999997243,8336.0,8336.0,Spark CSV read with the Parquet-derived schema
+2026-11-27T23:18:00,csv_vs_parquet,aqi_all_parquet_read,aqi_all,,,spark,cold,0,0.1469305999999051,8336.0,8336.0,Spark Parquet read
+2026-11-27T23:18:01,csv_vs_parquet,aqi_all_parquet_read,aqi_all,,,spark,warmup,0,0.15484450000076322,8336.0,8336.0,Spark Parquet read | warm-up
+2026-11-27T23:18:01,csv_vs_parquet,aqi_all_parquet_read,aqi_all,,,spark,timed,0,0.14420350000000326,8336.0,8336.0,Spark Parquet read
+2026-11-27T23:18:01,csv_vs_parquet,aqi_all_parquet_read,aqi_all,,,spark,timed,1,0.1345698999994056,8336.0,8336.0,Spark Parquet read
+2026-11-27T23:18:01,csv_vs_parquet,aqi_all_parquet_read,aqi_all,,,spark,timed,2,0.14205789999869012,8336.0,8336.0,Spark Parquet read
+2026-11-27T23:18:01,csv_vs_parquet,features_all_csv_write,features_all,,,pandas,cold,0,0.4225539999988541,13152.0,13152.0,pandas to_csv of the real features_all rows
+2026-11-27T23:18:02,csv_vs_parquet,features_all_csv_write,features_all,,,pandas,warmup,0,0.38615260000005946,13152.0,13152.0,pandas to_csv of the real features_all rows | warm-up
+2026-11-27T23:18:02,csv_vs_parquet,features_all_csv_write,features_all,,,pandas,timed,0,0.3393878000006225,13152.0,13152.0,pandas to_csv of the real features_all rows
+2026-11-27T23:18:03,csv_vs_parquet,features_all_csv_write,features_all,,,pandas,timed,1,0.3257114999996702,13152.0,13152.0,pandas to_csv of the real features_all rows
+2026-11-27T23:18:03,csv_vs_parquet,features_all_csv_write,features_all,,,pandas,timed,2,0.3147628999995504,13152.0,13152.0,pandas to_csv of the real features_all rows
+2026-11-27T23:18:03,csv_vs_parquet,features_all_csv_write,features_all,,,spark,cold,0,0.41758130000016536,13152.0,13152.0,Spark coalesce(1) write of the features_all rows
+2026-11-27T23:18:04,csv_vs_parquet,features_all_csv_write,features_all,,,spark,warmup,0,0.398999899998671,13152.0,13152.0,Spark coalesce(1) write of the features_all rows | warm-up
+2026-11-27T23:18:04,csv_vs_parquet,features_all_csv_write,features_all,,,spark,timed,0,0.4380691999995179,13152.0,13152.0,Spark coalesce(1) write of the features_all rows
+2026-11-27T23:18:05,csv_vs_parquet,features_all_csv_write,features_all,,,spark,timed,1,0.447781799999575,13152.0,13152.0,Spark coalesce(1) write of the features_all rows
+2026-11-27T23:18:05,csv_vs_parquet,features_all_csv_write,features_all,,,spark,timed,2,0.44719009999971604,13152.0,13152.0,Spark coalesce(1) write of the features_all rows
+2026-11-27T23:18:05,csv_vs_parquet,features_all_parquet_write,features_all,,,pandas,cold,0,0.05492659999981697,13152.0,13152.0,pandas to_parquet of the real features_all rows
+2026-11-27T23:18:05,csv_vs_parquet,features_all_parquet_write,features_all,,,pandas,warmup,0,0.050788299999112496,13152.0,13152.0,pandas to_parquet of the real features_all rows | warm-up
+2026-11-27T23:18:05,csv_vs_parquet,features_all_parquet_write,features_all,,,pandas,timed,0,0.05604309999944235,13152.0,13152.0,pandas to_parquet of the real features_all rows
+2026-11-27T23:18:05,csv_vs_parquet,features_all_parquet_write,features_all,,,pandas,timed,1,0.05152760000055423,13152.0,13152.0,pandas to_parquet of the real features_all rows
+2026-11-27T23:18:05,csv_vs_parquet,features_all_parquet_write,features_all,,,pandas,timed,2,0.055218399998921086,13152.0,13152.0,pandas to_parquet of the real features_all rows
+2026-11-27T23:18:06,csv_vs_parquet,features_all_parquet_write,features_all,,,spark,cold,0,0.7082726999997249,13152.0,13152.0,Spark coalesce(1) write of the features_all rows
+2026-11-27T23:18:07,csv_vs_parquet,features_all_parquet_write,features_all,,,spark,warmup,0,0.5447134999994887,13152.0,13152.0,Spark coalesce(1) write of the features_all rows | warm-up
+2026-11-27T23:18:07,csv_vs_parquet,features_all_parquet_write,features_all,,,spark,timed,0,0.5017048999998224,13152.0,13152.0,Spark coalesce(1) write of the features_all rows
+2026-11-27T23:18:07,csv_vs_parquet,features_all_parquet_write,features_all,,,spark,timed,1,0.4869352000005165,13152.0,13152.0,Spark coalesce(1) write of the features_all rows
+2026-11-27T23:18:08,csv_vs_parquet,features_all_parquet_write,features_all,,,spark,timed,2,0.4971826000000874,13152.0,13152.0,Spark coalesce(1) write of the features_all rows
+2026-11-27T23:18:08,csv_vs_parquet,features_all_csv_read,features_all,,,pandas,cold,0,0.06275999999888882,13152.0,13152.0,pd.read_csv with explicit dtype/date schema
+2026-11-27T23:18:08,csv_vs_parquet,features_all_csv_read,features_all,,,pandas,warmup,0,0.059720999999626656,13152.0,13152.0,pd.read_csv with explicit dtype/date schema | warm-up
+2026-11-27T23:18:08,csv_vs_parquet,features_all_csv_read,features_all,,,pandas,timed,0,0.05511130000013509,13152.0,13152.0,pd.read_csv with explicit dtype/date schema
+2026-11-27T23:18:08,csv_vs_parquet,features_all_csv_read,features_all,,,pandas,timed,1,0.05438449999928707,13152.0,13152.0,pd.read_csv with explicit dtype/date schema
+2026-11-27T23:18:08,csv_vs_parquet,features_all_csv_read,features_all,,,pandas,timed,2,0.06991800000105286,13152.0,13152.0,pd.read_csv with explicit dtype/date schema
+2026-11-27T23:18:08,csv_vs_parquet,features_all_parquet_read,features_all,,,pandas,cold,0,0.016245400000116206,13152.0,13152.0,pd.read_parquet
+2026-11-27T23:18:08,csv_vs_parquet,features_all_parquet_read,features_all,,,pandas,warmup,0,0.01570950000132143,13152.0,13152.0,pd.read_parquet | warm-up
+2026-11-27T23:18:08,csv_vs_parquet,features_all_parquet_read,features_all,,,pandas,timed,0,0.013301400000273134,13152.0,13152.0,pd.read_parquet
+2026-11-27T23:18:08,csv_vs_parquet,features_all_parquet_read,features_all,,,pandas,timed,1,0.012434899999789195,13152.0,13152.0,pd.read_parquet
+2026-11-27T23:18:08,csv_vs_parquet,features_all_parquet_read,features_all,,,pandas,timed,2,0.012643399999433313,13152.0,13152.0,pd.read_parquet
+2026-11-27T23:18:09,csv_vs_parquet,features_all_csv_read,features_all,,,spark,cold,0,0.12103560000105062,13152.0,13152.0,Spark CSV read with the Parquet-derived schema
+2026-11-27T23:18:09,csv_vs_parquet,features_all_csv_read,features_all,,,spark,warmup,0,0.13686210000014398,13152.0,13152.0,Spark CSV read with the Parquet-derived schema | warm-up
+2026-11-27T23:18:09,csv_vs_parquet,features_all_csv_read,features_all,,,spark,timed,0,0.12579709999954503,13152.0,13152.0,Spark CSV read with the Parquet-derived schema
+2026-11-27T23:18:09,csv_vs_parquet,features_all_csv_read,features_all,,,spark,timed,1,0.14488519999940763,13152.0,13152.0,Spark CSV read with the Parquet-derived schema
+2026-11-27T23:18:09,csv_vs_parquet,features_all_csv_read,features_all,,,spark,timed,2,0.1403710000013234,13152.0,13152.0,Spark CSV read with the Parquet-derived schema
+2026-11-27T23:18:09,csv_vs_parquet,features_all_parquet_read,features_all,,,spark,cold,0,0.15290470000036294,13152.0,13152.0,Spark Parquet read
+2026-11-27T23:18:09,csv_vs_parquet,features_all_parquet_read,features_all,,,spark,warmup,0,0.15624419999949168,13152.0,13152.0,Spark Parquet read | warm-up
+2026-11-27T23:18:10,csv_vs_parquet,features_all_parquet_read,features_all,,,spark,timed,0,0.13607020000017656,13152.0,13152.0,Spark Parquet read
+2026-11-27T23:18:10,csv_vs_parquet,features_all_parquet_read,features_all,,,spark,timed,1,0.14161030000104802,13152.0,13152.0,Spark Parquet read
+2026-11-27T23:18:10,csv_vs_parquet,features_all_parquet_read,features_all,,,spark,timed,2,0.16077189999850816,13152.0,13152.0,Spark Parquet read
+2026-11-27T23:18:12,partitioned,features_write,features_all,,,spark,cold,0,1.6471488000006502,,,partitionBy City (6 partitions)
+2026-11-27T23:18:13,partitioned,features_write,features_all,,,spark,timed,0,1.4014968999999837,,,partitionBy City (6 partitions)
+2026-11-27T23:18:14,partitioned,features_write_unpartitioned,features_all,,,spark,cold,0,0.48304389999975683,,,"coalesce(1), no partition columns"
+2026-11-27T23:18:14,partitioned,features_write_unpartitioned,features_all,,,spark,timed,0,0.44167120000020077,,,"coalesce(1), no partition columns"
+2026-11-27T23:18:14,partitioned,features_read,features_all,,all,pandas,cold,0,0.021514500000193948,13152.0,13152.0,"pd.read_parquet(partitioned, filter=all)"
+2026-11-27T23:18:14,partitioned,features_read,features_all,,all,pandas,warmup,0,0.012905199999295291,13152.0,13152.0,"pd.read_parquet(partitioned, filter=all) | warm-up"
+2026-11-27T23:18:14,partitioned,features_read,features_all,,all,pandas,timed,0,0.012647899999137735,13152.0,13152.0,"pd.read_parquet(partitioned, filter=all)"
+2026-11-27T23:18:14,partitioned,features_read,features_all,,all,pandas,timed,1,0.013165999998818734,13152.0,13152.0,"pd.read_parquet(partitioned, filter=all)"
+2026-11-27T23:18:14,partitioned,features_read,features_all,,all,pandas,timed,2,0.012623499998881016,13152.0,13152.0,"pd.read_parquet(partitioned, filter=all)"
+2026-11-27T23:18:14,partitioned,features_read,features_all,,all,spark,cold,0,0.23281040000074427,13152.0,13152.0,"Spark read partitioned parquet, City filter=all"
+2026-11-27T23:18:15,partitioned,features_read,features_all,,all,spark,warmup,0,0.16628409999975702,13152.0,13152.0,"Spark read partitioned parquet, City filter=all | warm-up"
+2026-11-27T23:18:15,partitioned,features_read,features_all,,all,spark,timed,0,0.16784240000015416,13152.0,13152.0,"Spark read partitioned parquet, City filter=all"
+2026-11-27T23:18:15,partitioned,features_read,features_all,,all,spark,timed,1,0.23007369999868388,13152.0,13152.0,"Spark read partitioned parquet, City filter=all"
+2026-11-27T23:18:15,partitioned,features_read,features_all,,all,spark,timed,2,0.22230550000131188,13152.0,13152.0,"Spark read partitioned parquet, City filter=all"
+2026-11-27T23:18:15,partitioned,features_read_unpartitioned,features_all,,all,pandas,cold,0,0.006733700000040699,13152.0,13152.0,"single-file Parquet, pandas filter after read"
+2026-11-27T23:18:15,partitioned,features_read_unpartitioned,features_all,,all,pandas,warmup,0,0.006157800000437419,13152.0,13152.0,"single-file Parquet, pandas filter after read | warm-up"
+2026-11-27T23:18:15,partitioned,features_read_unpartitioned,features_all,,all,pandas,timed,0,0.005574900000283378,13152.0,13152.0,"single-file Parquet, pandas filter after read"
+2026-11-27T23:18:15,partitioned,features_read_unpartitioned,features_all,,all,pandas,timed,1,0.005285700000968063,13152.0,13152.0,"single-file Parquet, pandas filter after read"
+2026-11-27T23:18:15,partitioned,features_read_unpartitioned,features_all,,all,pandas,timed,2,0.004747599999973318,13152.0,13152.0,"single-file Parquet, pandas filter after read"
+2026-11-27T23:18:15,partitioned,features_read_unpartitioned,features_all,,all,spark,cold,0,0.20994900000005146,13152.0,13152.0,"single-file Parquet, Spark filter after read"
+2026-11-27T23:18:16,partitioned,features_read_unpartitioned,features_all,,all,spark,warmup,0,0.19870970000010857,13152.0,13152.0,"single-file Parquet, Spark filter after read | warm-up"
+2026-11-27T23:18:16,partitioned,features_read_unpartitioned,features_all,,all,spark,timed,0,0.19048429999929795,13152.0,13152.0,"single-file Parquet, Spark filter after read"
+2026-11-27T23:18:16,partitioned,features_read_unpartitioned,features_all,,all,spark,timed,1,0.1986034000001382,13152.0,13152.0,"single-file Parquet, Spark filter after read"
+2026-11-27T23:18:16,partitioned,features_read_unpartitioned,features_all,,all,spark,timed,2,0.1835862999996607,13152.0,13152.0,"single-file Parquet, Spark filter after read"
+2026-11-27T23:18:16,partitioned,features_csv_read,features_all,,all,pandas,cold,0,0.05288999999902444,13152.0,13152.0,CSV cannot prune; filter after full read
+2026-11-27T23:18:16,partitioned,features_csv_read,features_all,,all,pandas,warmup,0,0.05077230000097188,13152.0,13152.0,CSV cannot prune; filter after full read | warm-up
+2026-11-27T23:18:16,partitioned,features_csv_read,features_all,,all,pandas,timed,0,0.04815980000057607,13152.0,13152.0,CSV cannot prune; filter after full read
+2026-11-27T23:18:16,partitioned,features_csv_read,features_all,,all,pandas,timed,1,0.050166900000476744,13152.0,13152.0,CSV cannot prune; filter after full read
+2026-11-27T23:18:17,partitioned,features_csv_read,features_all,,all,pandas,timed,2,0.07569999999941501,13152.0,13152.0,CSV cannot prune; filter after full read
+2026-11-27T23:18:17,partitioned,features_csv_read,features_all,,all,spark,cold,0,0.18274810000002617,13152.0,13152.0,CSV cannot prune; filter after full read
+2026-11-27T23:18:17,partitioned,features_csv_read,features_all,,all,spark,warmup,0,0.1263966000005894,13152.0,13152.0,CSV cannot prune; filter after full read | warm-up
+2026-11-27T23:18:17,partitioned,features_csv_read,features_all,,all,spark,timed,0,0.10980269999890879,13152.0,13152.0,CSV cannot prune; filter after full read
+2026-11-27T23:18:17,partitioned,features_csv_read,features_all,,all,spark,timed,1,0.22476900000037858,13152.0,13152.0,CSV cannot prune; filter after full read
+2026-11-27T23:18:17,partitioned,features_csv_read,features_all,,all,spark,timed,2,0.15553170000021055,13152.0,13152.0,CSV cannot prune; filter after full read
+2026-11-27T23:18:17,partitioned,features_read,features_all,,Delhi,pandas,cold,0,0.014984100000219769,2192.0,2192.0,"pd.read_parquet(partitioned, filter=Delhi)"
+2026-11-27T23:18:17,partitioned,features_read,features_all,,Delhi,pandas,warmup,0,0.008453000000372413,2192.0,2192.0,"pd.read_parquet(partitioned, filter=Delhi) | warm-up"
+2026-11-27T23:18:17,partitioned,features_read,features_all,,Delhi,pandas,timed,0,0.011389200000849087,2192.0,2192.0,"pd.read_parquet(partitioned, filter=Delhi)"
+2026-11-27T23:18:17,partitioned,features_read,features_all,,Delhi,pandas,timed,1,0.00853120000101626,2192.0,2192.0,"pd.read_parquet(partitioned, filter=Delhi)"
+2026-11-27T23:18:17,partitioned,features_read,features_all,,Delhi,pandas,timed,2,0.008166800000253716,2192.0,2192.0,"pd.read_parquet(partitioned, filter=Delhi)"
+2026-11-27T23:18:18,partitioned,features_read,features_all,,Delhi,spark,cold,0,0.23136200000044482,2192.0,2192.0,"Spark read partitioned parquet, City filter=Delhi"
+2026-11-27T23:18:18,partitioned,features_read,features_all,,Delhi,spark,warmup,0,0.2139091000008193,2192.0,2192.0,"Spark read partitioned parquet, City filter=Delhi | warm-up"
+2026-11-27T23:18:18,partitioned,features_read,features_all,,Delhi,spark,timed,0,0.23687840000093274,2192.0,2192.0,"Spark read partitioned parquet, City filter=Delhi"
+2026-11-27T23:18:18,partitioned,features_read,features_all,,Delhi,spark,timed,1,0.20129559999986668,2192.0,2192.0,"Spark read partitioned parquet, City filter=Delhi"
+2026-11-27T23:18:18,partitioned,features_read,features_all,,Delhi,spark,timed,2,0.1577792000007321,2192.0,2192.0,"Spark read partitioned parquet, City filter=Delhi"
+2026-11-27T23:18:18,partitioned,features_read_unpartitioned,features_all,,Delhi,pandas,cold,0,0.006988900000578724,2192.0,2192.0,"single-file Parquet, pandas filter after read"
+2026-11-27T23:18:18,partitioned,features_read_unpartitioned,features_all,,Delhi,pandas,warmup,0,0.006248199999390636,2192.0,2192.0,"single-file Parquet, pandas filter after read | warm-up"
+2026-11-27T23:18:18,partitioned,features_read_unpartitioned,features_all,,Delhi,pandas,timed,0,0.005795099999886588,2192.0,2192.0,"single-file Parquet, pandas filter after read"
+2026-11-27T23:18:18,partitioned,features_read_unpartitioned,features_all,,Delhi,pandas,timed,1,0.005251399999906425,2192.0,2192.0,"single-file Parquet, pandas filter after read"
+2026-11-27T23:18:18,partitioned,features_read_unpartitioned,features_all,,Delhi,pandas,timed,2,0.00617200000124285,2192.0,2192.0,"single-file Parquet, pandas filter after read"
+2026-11-27T23:18:19,partitioned,features_read_unpartitioned,features_all,,Delhi,spark,cold,0,0.18520270000044547,2192.0,2192.0,"single-file Parquet, Spark filter after read"
+2026-11-27T23:18:19,partitioned,features_read_unpartitioned,features_all,,Delhi,spark,warmup,0,0.13664070000049833,2192.0,2192.0,"single-file Parquet, Spark filter after read | warm-up"
+2026-11-27T23:18:19,partitioned,features_read_unpartitioned,features_all,,Delhi,spark,timed,0,0.12636139999995066,2192.0,2192.0,"single-file Parquet, Spark filter after read"
+2026-11-27T23:18:19,partitioned,features_read_unpartitioned,features_all,,Delhi,spark,timed,1,0.12374140000065381,2192.0,2192.0,"single-file Parquet, Spark filter after read"
+2026-11-27T23:18:19,partitioned,features_read_unpartitioned,features_all,,Delhi,spark,timed,2,0.14345110000067507,2192.0,2192.0,"single-file Parquet, Spark filter after read"
+2026-11-27T23:18:19,partitioned,features_csv_read,features_all,,Delhi,pandas,cold,0,0.056689700000788434,2192.0,2192.0,CSV cannot prune; filter after full read
+2026-11-27T23:18:19,partitioned,features_csv_read,features_all,,Delhi,pandas,warmup,0,0.0515759000008984,2192.0,2192.0,CSV cannot prune; filter after full read | warm-up
+2026-11-27T23:18:19,partitioned,features_csv_read,features_all,,Delhi,pandas,timed,0,0.05067779999990307,2192.0,2192.0,CSV cannot prune; filter after full read
+2026-11-27T23:18:19,partitioned,features_csv_read,features_all,,Delhi,pandas,timed,1,0.05259979999937059,2192.0,2192.0,CSV cannot prune; filter after full read
+2026-11-27T23:18:19,partitioned,features_csv_read,features_all,,Delhi,pandas,timed,2,0.0511304999999993,2192.0,2192.0,CSV cannot prune; filter after full read
+2026-11-27T23:18:20,partitioned,features_csv_read,features_all,,Delhi,spark,cold,0,0.2112412000005861,2192.0,2192.0,CSV cannot prune; filter after full read
+2026-11-27T23:18:20,partitioned,features_csv_read,features_all,,Delhi,spark,warmup,0,0.12705650000134483,2192.0,2192.0,CSV cannot prune; filter after full read | warm-up
+2026-11-27T23:18:20,partitioned,features_csv_read,features_all,,Delhi,spark,timed,0,0.13225539999984903,2192.0,2192.0,CSV cannot prune; filter after full read
+2026-11-27T23:18:20,partitioned,features_csv_read,features_all,,Delhi,spark,timed,1,0.143357199998718,2192.0,2192.0,CSV cannot prune; filter after full read
+2026-11-27T23:18:20,partitioned,features_csv_read,features_all,,Delhi,spark,timed,2,0.1462930999987293,2192.0,2192.0,CSV cannot prune; filter after full read

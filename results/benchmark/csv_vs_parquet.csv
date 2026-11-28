@@ -1,0 +1,31 @@
+dataset,layout,format,writer,reader,filter,bytes,files,rows,write_median_s,read_median_s,notes
+fires_2019,single_file,csv,pandas,pandas,,26396763,1,202466,2.433291100000133,0.30193559999861463,canonical pandas-written file also read by Spark
+fires_2019,single_file,csv,pandas,spark,,26396763,1,202466,2.433291100000133,0.3476393000000826,canonical pandas-written file also read by Spark
+fires_2019,single_file,csv,spark,,,26396763,1,202466,1.5327429000008124,,Spark coalesce(1) output; sizes exclude _SUCCESS/.crc
+fires_2019,single_file,parquet,pandas,pandas,,6128974,1,202466,0.2697833999991417,0.05249560000083875,canonical pandas-written file also read by Spark
+fires_2019,single_file,parquet,pandas,spark,,6128974,1,202466,0.2697833999991417,0.1573767999998381,canonical pandas-written file also read by Spark
+fires_2019,single_file,parquet,spark,,,5756338,1,202466,1.1087544000001799,,Spark coalesce(1) output; sizes exclude _SUCCESS/.crc
+aqi_all,single_file,csv,pandas,pandas,,894395,1,8336,0.08772169999974722,0.014112199998635333,canonical pandas-written file also read by Spark
+aqi_all,single_file,csv,pandas,spark,,894395,1,8336,0.08772169999974722,0.10701289999997243,canonical pandas-written file also read by Spark
+aqi_all,single_file,csv,spark,,,894395,1,8336,0.3482036999994307,,Spark coalesce(1) output; sizes exclude _SUCCESS/.crc
+aqi_all,single_file,parquet,pandas,pandas,,355392,1,8336,0.01829109999926004,0.009849300000496441,canonical pandas-written file also read by Spark
+aqi_all,single_file,parquet,pandas,spark,,355392,1,8336,0.01829109999926004,0.14205789999869012,canonical pandas-written file also read by Spark
+aqi_all,single_file,parquet,spark,,,344414,1,8336,0.3540863000016543,,Spark coalesce(1) output; sizes exclude _SUCCESS/.crc
+features_all,single_file,csv,pandas,pandas,,4688941,1,13152,0.3257114999996702,0.05511130000013509,canonical pandas-written file also read by Spark
+features_all,single_file,csv,pandas,spark,,4688941,1,13152,0.3257114999996702,0.1403710000013234,canonical pandas-written file also read by Spark
+features_all,single_file,csv,spark,,,4688934,1,13152,0.44719009999971604,,Spark coalesce(1) output; sizes exclude _SUCCESS/.crc
+features_all,single_file,parquet,pandas,pandas,,1810634,1,13152,0.055218399998921086,0.012643399999433313,canonical pandas-written file also read by Spark
+features_all,single_file,parquet,pandas,spark,,1810634,1,13152,0.055218399998921086,0.14161030000104802,canonical pandas-written file also read by Spark
+features_all,single_file,parquet,spark,,,1652934,1,13152,0.4971826000000874,,Spark coalesce(1) output; sizes exclude _SUCCESS/.crc
+features_all,partitioned_parquet,parquet,spark,pandas,all,2266071,24,13152,,0.012647899999137735,"real features table, subset by City after read"
+features_all,unpartitioned_parquet,parquet,spark,pandas,all,1652934,1,13152,,0.005285700000968063,"real features table, subset by City after read"
+features_all,single_csv,csv,pandas,pandas,all,4688941,1,13152,,0.050166900000476744,"real features table, subset by City after read"
+features_all,partitioned_parquet,parquet,spark,spark,all,2266071,24,13152,,0.22230550000131188,"real features table, subset by City after read"
+features_all,unpartitioned_parquet,parquet,spark,spark,all,1652934,1,13152,,0.19048429999929795,"real features table, subset by City after read"
+features_all,single_csv,csv,pandas,spark,all,4688941,1,13152,,0.15553170000021055,"real features table, subset by City after read"
+features_all,partitioned_parquet,parquet,spark,pandas,Delhi,2266071,24,2192,,0.00853120000101626,partitioned by City; City=Delhi filter prunes to one partition
+features_all,unpartitioned_parquet,parquet,spark,pandas,Delhi,1652934,1,2192,,0.005795099999886588,"real features table, subset by City after read"
+features_all,single_csv,csv,pandas,pandas,Delhi,4688941,1,2192,,0.0511304999999993,"real features table, subset by City after read"
+features_all,partitioned_parquet,parquet,spark,spark,Delhi,2266071,24,2192,,0.20129559999986668,partitioned by City; City=Delhi filter prunes to one partition
+features_all,unpartitioned_parquet,parquet,spark,spark,Delhi,1652934,1,2192,,0.12636139999995066,"real features table, subset by City after read"
+features_all,single_csv,csv,pandas,spark,Delhi,4688941,1,2192,,0.143357199998718,"real features table, subset by City after read"

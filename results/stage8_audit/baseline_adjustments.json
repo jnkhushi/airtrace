@@ -1,0 +1,11 @@
+[
+  {
+    "stage": 8,
+    "adjusted_at": "2026-11-27T21:34:15.311428+00:00",
+    "path": "scripts/stage8_integrity.py",
+    "before_sha256": "dad320a97090f66bc8b2522bdc106a468f24445cc97caae2d0a6b5e0ed714e9f",
+    "after_sha256": "b9dc00194737d9d2295f1b0727bc946a59e8598b1324b7a9cd503f49df52e7a9",
+    "reason": "Correct the Stage 8 audit utility so its own evidence directory is excluded from inventory. This file was created during Stage 8; no pre-existing project file or analytical artifact was rebased.",
+    "pre_existing_files_rebased": 0
+  }
+]

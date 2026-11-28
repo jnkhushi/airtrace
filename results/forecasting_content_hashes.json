@@ -1,0 +1,32 @@
+{
+  "scenario_a_operational": {
+    "rows": 7819,
+    "columns": 31,
+    "content_sha256": "480fa4e7aa3783c64a5b5a39c5b7a72c301bacb69a0eb8ef233fdd0f9dc69547"
+  },
+  "scenario_a_after_publication": {
+    "rows": 7857,
+    "columns": 34,
+    "content_sha256": "0431b150159c62a6d28f0e016219b4e2e529f9d5e10537f6c648f7f60c4d3a5b"
+  },
+  "scenario_b_operational": {
+    "rows": 7819,
+    "columns": 42,
+    "content_sha256": "cb34bcbd9161d5b706ad9914555d59f9a7587a6eaf914d5106af206d9e57117b"
+  },
+  "scenario_b_after_publication": {
+    "rows": 7857,
+    "columns": 45,
+    "content_sha256": "cc7987686a1b655d8bc23d00893421811421936b129155d42847fa9007f2c470"
+  },
+  "scenario_b_operational_type0": {
+    "rows": 7819,
+    "columns": 42,
+    "content_sha256": "ff8dc770267f148ad490ca823cf302242dcaf6fa5eb6ce6210402ae2599d0590"
+  },
+  "scenario_b_after_publication_type0": {
+    "rows": 7857,
+    "columns": 45,
+    "content_sha256": "9e100f61108444f495683d5ed60aa31865b414552d0460551ec612a781337ac9"
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "stage": "stage4_checkpoint1_descriptive",
+  "checks": [
+    {
+      "check": "metrics section stage4_analysis.stage4_descriptive present",
+      "ok": true,
+      "detail": "sections=['stage4_descriptive', 'stage4_correlation']"
+    },
+    {
+      "check": "Stage 3 verification still all_passed",
+      "ok": true,
+      "detail": "all_passed=True, checks=48"
+    },
+    {
+      "check": "Stage 2 tables unchanged since Stage 3",
+      "ok": true,
+      "detail": {
+        "fires": true,
+        "aqi": true,
+        "weather": true
+      }
+    },
+    {
+      "check": "Stage 3 feature tables unchanged since checkpoint start",
+      "ok": true,
+      "detail": "5 tables, changed=[]"
+    },
+    {
+      "check": "feature rows / cities / window",
+      "ok": true,
+      "detail": "13,152 rows, 6 cities, 2015-01-01..2020-12-31"
+    },
+    {
+      "check": "PM2.5 non-null rows reconcile with the Stage 2 AQI table",
+      "ok": true,
+      "detail": "features=7,923, aqi rows=8,336, aqi PM2.5 null=413"
+    },
+    {
+      "check": "monthly_fires.csv matches recomputation",
+      "ok": true,
+      "detail": "72 published vs 72 recomputed rows, key mismatches=0, max abs diff=4.95e-05 (mean_frp_upwind_300km_sum)"
+    },
+    {
+      "check": "monthly mean x days equals the raw detection sum (Delhi, November)",
+      "ok": true,
+      "detail": "959.2722 x 180 = 172669.00 vs 172,669 detections"
+    },
+    {
+      "check": "yearly_fires_pm25.csv matches recomputation",
+      "ok": true,
+      "detail": "36 published vs 36 recomputed rows, key mismatches=0, max abs diff=4.97e-04 (mean_fires_total_300km)"
+    },
+    {
+      "check": "monthly_pm25.csv matches recomputation",
+      "ok": true,
+      "detail": "64 published vs 64 recomputed rows, key mismatches=0, max abs diff=4.90e-04 (pct_days_above_standard)"
+    },
+    {
+      "check": "monthly_pm25.csv holds every city-month with PM2.5 data",
+      "ok": true,
+      "detail": "64 rows; Chandigarh Jan-Aug absent (record starts 2019-09-02); no unexplained gaps"
+    },
+    {
+      "check": "city_pm25_summary.csv matches recomputation",
+      "ok": true,
+      "detail": "12 published vs 12 recomputed rows, key mismatches=0, max abs diff=5.00e-04 (p95_pm25_ugm3)"
+    },
+    {
+      "check": "common window contains all six cities within 2019-09-02..2020-07-01",
+      "ok": true,
+      "detail": "6 rows, days=[304]"
+    },
+    {
+      "check": "60 ug/m3 exceedance uses strict greater-than",
+      "ok": true,
+      "detail": "values exactly 60.0: 2; >= gives 4,574, > gives 4,572; per-city stored totals=4,572"
+    },
+    {
+      "check": "metrics pooled mean equals the mean of the six city means",
+      "ok": true,
+      "detail": "published=70.384, recomputed=70.3840"
+    },
+    {
+      "check": "peak months reproducible (fires Nov, upwind Nov, PM2.5 Nov)",
+      "ok": true,
+      "detail": "max months: fires=11, upwind=11, pm25=11"
+    },
+    {
+      "check": "FIRMS request chunks cover 2015-01-01..2020-12-31 with no gaps",
+      "ok": true,
+      "detail": "439 chunks, 2015-01-01..2020-12-31, status_ok=True, 5-day chunks=True, last chunk 2 day(s), gaps=[]"
+    },
+    {
+      "check": "every downloaded detection is reconciled through Stage 2 and 3",
+      "ok": true,
+      "detail": "manifest=1,427,538, rows_in=1,427,538, low-confidence dropped=181,136, rows_out=1,246,402, stage3 input=1,246,402"
+    },
+    {
+      "check": "all four figures are real PNGs recorded in metrics.json",
+      "ok": true,
+      "detail": "4 figures, problems=[]"
+    },
+    {
+      "check": "expected Stage 4 figure set is present",
+      "ok": true,
+      "detail": "on disk=['stage4_city_month_pm25_heatmap.png', 'stage4_lag_curves_by_city.png', 'stage4_lag_curves_pooled.png', 'stage4_monthly_fires.png', 'stage4_monthly_pm25_by_city.png', 'stage4_pm25_timeseries.png']"
+    },
+    {
+      "check": "metrics input / threshold / command recorded",
+      "ok": true,
+      "detail": "rows=13152, threshold=60.0"
+    },
+    {
+      "check": "metrics output row counts match the CSVs",
+      "ok": true,
+      "detail": {
+        "monthly_fires.csv": 72,
+        "yearly_fires_pm25.csv": 36,
+        "monthly_pm25.csv": 64,
+        "city_pm25_summary.csv": 12
+      }
+    },
+    {
+      "check": "metrics coverage matches the feature table",
+      "ok": true,
+      "detail": [
+        {
+          "City": "Delhi",
+          "pm25_days": 2007
+        },
+        {
+          "City": "Gurugram",
+          "pm25_days": 1525
+        },
+        {
+          "City": "Amritsar",
+          "pm25_days": 1093
+        },
+        {
+          "City": "Chandigarh",
+          "pm25_days": 289
+        },
+        {
+          "City": "Jaipur",
+          "pm25_days": 1102
+        },
+        {
+          "City": "Lucknow",
+          "pm25_days": 1907
+        }
+      ]
+    }
+  ],
+  "passed": 23,
+  "failed": 0,
+  "all_passed": true
+}

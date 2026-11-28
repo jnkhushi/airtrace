@@ -1,0 +1,148 @@
+{
+  "stage": "stage4_checkpoint3_regression",
+  "checks": [
+    {
+      "check": "metrics section stage4_analysis.stage4_regression present",
+      "ok": true,
+      "detail": "sections=['stage4_descriptive', 'stage4_correlation', 'stage4_regression']"
+    },
+    {
+      "check": "Stage 3 verification still all_passed",
+      "ok": true,
+      "detail": "all_passed=True, checks=48"
+    },
+    {
+      "check": "Stage 2 tables unchanged since Stage 3",
+      "ok": true,
+      "detail": {
+        "fires": true,
+        "aqi": true,
+        "weather": true
+      }
+    },
+    {
+      "check": "Stage 3 feature tables unchanged since checkpoint 1",
+      "ok": true,
+      "detail": "5 tables, changed files=[]"
+    },
+    {
+      "check": "checkpoint-2 correlation outputs unchanged",
+      "ok": true,
+      "detail": "5 files, changed=[]"
+    },
+    {
+      "check": "date-joined fire lags 1-3 equal the Stage 3 `_lagN` columns",
+      "ok": true,
+      "detail": {
+        "fires_total_300km_lag1": 0,
+        "fires_total_300km_lag2": 0,
+        "fires_total_300km_lag3": 0,
+        "fires_upwind_300km_lag1": 0,
+        "fires_upwind_300km_lag2": 0,
+        "fires_upwind_300km_lag3": 0
+      }
+    },
+    {
+      "check": "feature grid is one row per city-day",
+      "ok": true,
+      "detail": "13,152 rows, 2015-01-01..2020-12-31"
+    },
+    {
+      "check": "published tables have the expected shape",
+      "ok": true,
+      "detail": "models=21, comparison=7, coefficients=443"
+    },
+    {
+      "check": "pooled model covers exactly the cities with a training period",
+      "ok": true,
+      "detail": "pooled cities=['Delhi', 'Gurugram', 'Amritsar', 'Jaipur', 'Lucknow']"
+    },
+    {
+      "check": "inventory (complete / train / test rows) matches metrics",
+      "ok": true,
+      "detail": "7 scopes, mismatch=no"
+    },
+    {
+      "check": "train/test target-date boundaries and Chandigarh coverage",
+      "ok": true,
+      "detail": "train years 2015-2018, test 2019-2020, no overlap; Chandigarh 0 train rows"
+    },
+    {
+      "check": "fit metrics (R2, adjusted R2, RMSE, MAE) match QR recomputation",
+      "ok": true,
+      "detail": "21 models agree"
+    },
+    {
+      "check": "test metrics match, including published-coefficient test fit",
+      "ok": true,
+      "detail": "5 cities + pooled agree"
+    },
+    {
+      "check": "evaluation-sample and split labels are consistent",
+      "ok": true,
+      "detail": "21 models agree"
+    },
+    {
+      "check": "coefficients, classical/HC1 SEs, 95% CIs, std betas, p-values match",
+      "ok": true,
+      "detail": "all terms agree"
+    },
+    {
+      "check": "VIF matches auxiliary-regression recomputation",
+      "ok": true,
+      "detail": "443 terms agree"
+    },
+    {
+      "check": "p-values match the normal approximation of the HC1 z-value",
+      "ok": true,
+      "detail": "all terms agree"
+    },
+    {
+      "check": "residual diagnostics match (lag-1 AC, |resid| vs fitted)",
+      "ok": true,
+      "detail": "21 models agree"
+    },
+    {
+      "check": "no PM2.5/AQI predictor and only documented fire lags 0-3",
+      "ok": true,
+      "detail": "bad=[], unexpected=[]"
+    },
+    {
+      "check": "comparison table derives from the model metrics",
+      "ok": true,
+      "detail": "7 scopes agree"
+    },
+    {
+      "check": "metrics payload models/comparison/pooled terms/summary match the CSVs",
+      "ok": true,
+      "detail": "20 keys agree"
+    },
+    {
+      "check": "metrics records the method, split, complete-case and leakage policy",
+      "ok": true,
+      "detail": "keys=['city_effects_pooled', 'complete_cases', 'fire_lags', 'leakage', 'min_train_rows', 'model', 'month_effects', 'multicollinearity', 'outcome', 'pooled_cities', 'specs', 'standard_errors', 'test_years', 'train_years']"
+    },
+    {
+      "check": "output row counts match the CSVs",
+      "ok": true,
+      "detail": {
+        "regression_models.csv": 21,
+        "regression_coefficients.csv": 443,
+        "regression_comparison.csv": 7
+      }
+    },
+    {
+      "check": "regression figures are real PNGs with recorded sizes",
+      "ok": true,
+      "detail": "figures=2, problems=[]"
+    },
+    {
+      "check": "metrics input matches the feature table",
+      "ok": true,
+      "detail": "rows=13152, pm25=7923"
+    }
+  ],
+  "passed": 25,
+  "failed": 0,
+  "all_passed": true
+}

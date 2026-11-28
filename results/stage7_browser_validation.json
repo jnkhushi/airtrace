@@ -1,0 +1,300 @@
+{
+  "captured_at": "2026-11-27T20:54:50.079191+00:00",
+  "url": "http://127.0.0.1:8501/",
+  "debug_port": 9223,
+  "browser": {
+    "protocolVersion": "1.3",
+    "product": "Chrome/158.0.8127.37",
+    "revision": "@b8c2be851f62f6a394ec57955d7f31335d7cb6d4",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "jsVersion": "15.8.62.31"
+  },
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "pages": [
+    {
+      "page": "1. Project Overview",
+      "hero": "Stubble burning, wind and the air over North India",
+      "state": {
+        "title": "Airtrace | Stubble burning and air quality",
+        "hero": "Stubble burning, wind and the air over North India",
+        "heroRenderId": 1,
+        "finalSourceRenderId": 1,
+        "finalSourceText": "Sources: NASA FIRMS VIIRS_SNPP_SP (N+H); Kaggle CPCB city_day; Open-Meteo archive. Counts from results/metrics.json, Stage 2-5.",
+        "viewport": [
+          1440,
+          1000
+        ],
+        "visibility": "visible",
+        "sidebar": true,
+        "radios": 8,
+        "kpiCards": 5,
+        "escapedMarkdown": 0,
+        "exceptions": 0,
+        "plotlyCharts": 2,
+        "plotlyReady": true,
+        "clippedChartLabels": [],
+        "tables": 0,
+        "textLength": 3828,
+        "running": false
+      },
+      "screenshot": {
+        "file": "01_overview.png",
+        "bytes": 211750
+      }
+    },
+    {
+      "page": "2. Fire Activity Explorer",
+      "hero": "Where and when the archive detected burning",
+      "state": {
+        "title": "Airtrace | Stubble burning and air quality",
+        "hero": "Where and when the archive detected burning",
+        "heroRenderId": 2,
+        "finalSourceRenderId": 2,
+        "finalSourceText": "Source: data/processed/fires (Stage 2, VIIRS_SNPP_SP, N+H).",
+        "viewport": [
+          1440,
+          1000
+        ],
+        "visibility": "visible",
+        "sidebar": true,
+        "radios": 8,
+        "kpiCards": 5,
+        "escapedMarkdown": 0,
+        "exceptions": 0,
+        "plotlyCharts": 4,
+        "plotlyReady": true,
+        "clippedChartLabels": [],
+        "tables": 0,
+        "textLength": 2388,
+        "running": false
+      },
+      "screenshot": {
+        "file": "02_fire_activity.png",
+        "bytes": 249836
+      }
+    },
+    {
+      "page": "3. Air Quality Analysis",
+      "hero": "Observed PM2.5, with the gaps left visible",
+      "state": {
+        "title": "Airtrace | Stubble burning and air quality",
+        "hero": "Observed PM2.5, with the gaps left visible",
+        "heroRenderId": 3,
+        "finalSourceRenderId": 3,
+        "finalSourceText": "Source: Kaggle CPCB city_day, via data/processed/aqi and the Stage 3 feature grid.",
+        "viewport": [
+          1440,
+          1000
+        ],
+        "visibility": "visible",
+        "sidebar": true,
+        "radios": 8,
+        "kpiCards": 5,
+        "escapedMarkdown": 0,
+        "exceptions": 0,
+        "plotlyCharts": 6,
+        "plotlyReady": true,
+        "clippedChartLabels": [],
+        "tables": 1,
+        "textLength": 3540,
+        "running": false
+      },
+      "screenshot": {
+        "file": "03_air_quality.png",
+        "bytes": 230837
+      }
+    },
+    {
+      "page": "4. Upwind Fire Explorer",
+      "hero": "Which detections sat inside the wind's upwind cone?",
+      "state": {
+        "title": "Airtrace | Stubble burning and air quality",
+        "hero": "Which detections sat inside the wind's upwind cone?",
+        "heroRenderId": 4,
+        "finalSourceRenderId": 4,
+        "finalSourceText": "Sources: data/processed/fires, data/processed/weather/weather_hourly, and data/processed/features/city_daily_features_all_types. Classification tolerance: +/-45 degrees; radius: 300 km.",
+        "viewport": [
+          1440,
+          1000
+        ],
+        "visibility": "visible",
+        "sidebar": true,
+        "radios": 8,
+        "kpiCards": 5,
+        "escapedMarkdown": 0,
+        "exceptions": 0,
+        "plotlyCharts": 2,
+        "plotlyReady": true,
+        "clippedChartLabels": [],
+        "tables": 1,
+        "textLength": 2131,
+        "running": false
+      },
+      "screenshot": {
+        "file": "04_upwind.png",
+        "bytes": 202713
+      }
+    },
+    {
+      "page": "5. Clustering and Seasonal Patterns",
+      "hero": "Three recurring city-month regimes",
+      "state": {
+        "title": "Airtrace | Stubble burning and air quality",
+        "hero": "Three recurring city-month regimes",
+        "heroRenderId": 5,
+        "finalSourceRenderId": 5,
+        "finalSourceText": "Source: results/cluster_profiles.csv, cluster_by_city.csv, cluster_by_month.csv, cluster_k_selection.csv, cluster_sensitivity.csv and city_month_clusters.csv.",
+        "viewport": [
+          1440,
+          1000
+        ],
+        "visibility": "visible",
+        "sidebar": true,
+        "radios": 8,
+        "kpiCards": 4,
+        "escapedMarkdown": 0,
+        "exceptions": 0,
+        "plotlyCharts": 6,
+        "plotlyReady": true,
+        "clippedChartLabels": [],
+        "tables": 1,
+        "textLength": 3388,
+        "running": false
+      },
+      "screenshot": {
+        "file": "05_clusters.png",
+        "bytes": 134775
+      }
+    },
+    {
+      "page": "6. Prescriptive Insights",
+      "hero": "Where monitoring and preparedness deserve attention",
+      "state": {
+        "title": "Airtrace | Stubble burning and air quality",
+        "hero": "Where monitoring and preparedness deserve attention",
+        "heroRenderId": 6,
+        "finalSourceRenderId": 6,
+        "finalSourceText": "Source: results/prescriptive_summary.json and the four prescriptive CSV outputs from Stage 4.",
+        "viewport": [
+          1440,
+          1000
+        ],
+        "visibility": "visible",
+        "sidebar": true,
+        "radios": 8,
+        "kpiCards": 4,
+        "escapedMarkdown": 0,
+        "exceptions": 0,
+        "plotlyCharts": 2,
+        "plotlyReady": true,
+        "clippedChartLabels": [],
+        "tables": 19,
+        "textLength": 3421,
+        "running": false
+      },
+      "screenshot": {
+        "file": "06_prescriptive.png",
+        "bytes": 118063
+      }
+    },
+    {
+      "page": "7. Next-Day PM2.5 Prediction",
+      "hero": "Next-day PM2.5, without hiding when inputs become available",
+      "state": {
+        "title": "Airtrace | Stubble burning and air quality",
+        "hero": "Next-day PM2.5, without hiding when inputs become available",
+        "heroRenderId": 7,
+        "finalSourceRenderId": 7,
+        "finalSourceText": "Sources: results/forecasting/predictions_*.csv, per_city_metrics.csv, model_comparison.csv, feature_importance.csv, linear_coefficients.csv, issue_time_by_city.csv and fire_scenario_by_city.csv.",
+        "viewport": [
+          1440,
+          1000
+        ],
+        "visibility": "visible",
+        "sidebar": true,
+        "radios": 8,
+        "kpiCards": 5,
+        "escapedMarkdown": 0,
+        "exceptions": 0,
+        "plotlyCharts": 4,
+        "plotlyReady": true,
+        "clippedChartLabels": [],
+        "tables": 2,
+        "textLength": 3427,
+        "running": false
+      },
+      "screenshot": {
+        "file": "07_prediction.png",
+        "bytes": 161560
+      }
+    },
+    {
+      "page": "8. Spark vs Pandas Benchmark",
+      "hero": "Spark versus pandas, measured rather than assumed",
+      "state": {
+        "title": "Airtrace | Stubble burning and air quality",
+        "hero": "Spark versus pandas, measured rather than assumed",
+        "heroRenderId": 8,
+        "finalSourceRenderId": 8,
+        "finalSourceText": "Source: results/benchmark/benchmark_scaling.csv, aggregated.csv, csv_vs_parquet.csv, memory.csv, summary.json and environment.json.",
+        "viewport": [
+          1440,
+          1000
+        ],
+        "visibility": "visible",
+        "sidebar": true,
+        "radios": 8,
+        "kpiCards": 4,
+        "escapedMarkdown": 0,
+        "exceptions": 0,
+        "plotlyCharts": 4,
+        "plotlyReady": true,
+        "clippedChartLabels": [],
+        "tables": 4,
+        "textLength": 2875,
+        "running": false
+      },
+      "screenshot": {
+        "file": "08_benchmark.png",
+        "bytes": 137433
+      }
+    }
+  ],
+  "interactions": [
+    {
+      "page": "2. Fire Activity Explorer",
+      "filter": "Area",
+      "value": "Within 300 km of Delhi",
+      "before_text_length": 2259,
+      "after_text_length": 2237,
+      "screenshot": {
+        "file": "09_fire_activity_delhi.png",
+        "bytes": 219986
+      }
+    },
+    {
+      "page": "7. Next-Day PM2.5 Prediction",
+      "filter": "Prediction table",
+      "value": "B / operational (no day-t PM2.5)",
+      "screenshot": {
+        "file": "10_prediction_scenario_b_operational.png",
+        "bytes": 162250
+      }
+    },
+    {
+      "page": "8. Spark vs Pandas Benchmark",
+      "filter": "Task",
+      "value": "aqi_city_month",
+      "screenshot": {
+        "file": "11_benchmark_selected_task.png",
+        "bytes": 106102
+      }
+    }
+  ],
+  "console_errors": [],
+  "status": "PASS",
+  "finished_at": "2026-11-27T20:55:13.799368+00:00"
+}

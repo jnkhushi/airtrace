@@ -1,0 +1,162 @@
+{
+  "stage": "stage4_checkpoint4_clustering",
+  "checks": [
+    {
+      "check": "metrics section stage4_analysis.stage4_clustering present",
+      "ok": true,
+      "detail": "sections=['stage4_descriptive', 'stage4_correlation', 'stage4_regression', 'stage4_clustering']"
+    },
+    {
+      "check": "no Stage 5 / forecasting section was created",
+      "ok": true,
+      "detail": "top-level=['stage2_etl', 'stage3_features', 'stage4_analysis']"
+    },
+    {
+      "check": "Stage 3 verification still all_passed",
+      "ok": true,
+      "detail": "all_passed=True, checks=48"
+    },
+    {
+      "check": "Stage 2 tables unchanged since Stage 3",
+      "ok": true,
+      "detail": {
+        "fires": true,
+        "aqi": true,
+        "weather": true
+      }
+    },
+    {
+      "check": "Stage 3 feature tables unchanged since checkpoint 1",
+      "ok": true,
+      "detail": "5 tables, changed=[]"
+    },
+    {
+      "check": "checkpoint 1-3 outputs unchanged since the checkpoint-4 snapshot",
+      "ok": true,
+      "detail": "21 files, changed=[]"
+    },
+    {
+      "check": "earlier stage4_analysis metrics sections unchanged",
+      "ok": true,
+      "detail": "3 sections, changed=[]"
+    },
+    {
+      "check": "city-month inventory (432 = analysed + excluded)",
+      "ok": true,
+      "detail": "total=432, analysed=259, excluded=173"
+    },
+    {
+      "check": "coverage rule and exclusion reasons",
+      "ok": true,
+      "detail": "analysed min pm25_days=21, excluded no_pm25=155, below_min=18"
+    },
+    {
+      "check": "city-month aggregates recompute from the Parquet table",
+      "ok": true,
+      "detail": "259 rows, feature diffs=[]"
+    },
+    {
+      "check": "PM2.5 monthly means use observed days only (no zero fill)",
+      "ok": true,
+      "detail": "max |published mean - observed-only mean|=4.84e-07, observed days equal pm25_days for all 259 months"
+    },
+    {
+      "check": "excluded city-month rows reproduce",
+      "ok": true,
+      "detail": "173 rows"
+    },
+    {
+      "check": "all six cities appear in the analysed city-months",
+      "ok": true,
+      "detail": "cities=['Amritsar', 'Chandigarh', 'Delhi', 'Gurugram', 'Jaipur', 'Lucknow'], Chandigarh months=9, nulls=0"
+    },
+    {
+      "check": "recorded scaler stats equal the feature mean and MLlib sample std",
+      "ok": true,
+      "detail": "max diff=2.97e-08"
+    },
+    {
+      "check": "published z-scores equal (x - mean) / std",
+      "ok": true,
+      "detail": "max z diff=7.70e-07, |mean|max=3.1e-08, |sample sd-1|max=3.6e-08"
+    },
+    {
+      "check": "K scan (WSS, silhouette, sizes) reproduces with a fresh MLlib pipeline",
+      "ok": true,
+      "detail": "7 K values, diffs=[]"
+    },
+    {
+      "check": "chosen K follows the documented rule (max silhouette among feasible K)",
+      "ok": true,
+      "detail": "rule K=3, published K=3, best silhouette=0.4958"
+    },
+    {
+      "check": "model reproducible with seed 42: two refits give identical centres and labels",
+      "ok": true,
+      "detail": "max centre diff=0.0e+00, label mismatches=0"
+    },
+    {
+      "check": "refit assignments equal the published clusters",
+      "ok": true,
+      "detail": "0 mismatches out of 259"
+    },
+    {
+      "check": "every city-month is assigned to its nearest published centre",
+      "ok": true,
+      "detail": "0 rows differ"
+    },
+    {
+      "check": "silhouette and WSS recompute in numpy from the published values",
+      "ok": true,
+      "detail": "silhouette 0.495761 vs 0.495761; WSS 876.8692 vs 876.8692"
+    },
+    {
+      "check": "cluster profiles (sizes, z centres, raw means) recompute",
+      "ok": true,
+      "detail": "3 clusters, diffs=[]"
+    },
+    {
+      "check": "labels follow the measured pollution order and the signature guard",
+      "ok": true,
+      "detail": "low=0:monsoon: low pollution, high=2:winter: severe pollution, high fire"
+    },
+    {
+      "check": "cluster composition by city, month and year derives from the assignments",
+      "ok": true,
+      "detail": "city diffs=[], month diffs=[], year diffs=[]"
+    },
+    {
+      "check": "every sensitivity variant reproduces (scan, silhouette, ARI, centre shift)",
+      "ok": true,
+      "detail": "4 variants, diffs=[]"
+    },
+    {
+      "check": "season-free anomaly profiles reproduce from a fresh refit",
+      "ok": true,
+      "detail": "3 clusters, diffs=[]"
+    },
+    {
+      "check": "metrics records the documented method and seed",
+      "ok": true,
+      "detail": "seed=42, features=7"
+    },
+    {
+      "check": "all 10 result files exist with the recorded row counts and sizes",
+      "ok": true,
+      "detail": "rows=[259, 7, 7, 3, 3, 3, 3, 5, 3, 173]"
+    },
+    {
+      "check": "four clustering figures are real PNGs with recorded sizes",
+      "ok": true,
+      "detail": "sizes=[(1632, 624), (1421, 524), (1333, 734), (1783, 654)]"
+    },
+    {
+      "check": "metrics payload matches the published tables",
+      "ok": true,
+      "detail": "diffs=[]"
+    }
+  ],
+  "passed": 30,
+  "failed": 0,
+  "all_passed": true
+}

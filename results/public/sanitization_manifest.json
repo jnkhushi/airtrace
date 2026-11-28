@@ -1,0 +1,181 @@
+{
+  "note": "Canonical originals are unchanged. Public copies differ only by path-placeholder substitution.",
+  "files": [
+    {
+      "source": "results/metrics.json",
+      "public_copy": "results/public/metrics.json",
+      "source_bytes": 390114,
+      "public_copy_bytes": 386020,
+      "source_sha256": "6a4b3d120f6e64b370c2d2df337d40844964a1c86470dc8a76155967815604e7",
+      "public_copy_sha256": "869b18ee6179c1504db760450d8f41de0e502a576cc4b0f48e2d9de021456fbc",
+      "replacements": [
+        {
+          "category": "project_root",
+          "to": "<PROJECT_ROOT>"
+        },
+        {
+          "category": "java_home",
+          "to": "<JAVA_HOME>"
+        },
+        {
+          "category": "hadoop_home",
+          "to": "<HADOOP_HOME>"
+        }
+      ]
+    },
+    {
+      "source": "results/prescriptive_summary.json",
+      "public_copy": "results/public/prescriptive_summary.json",
+      "source_bytes": 57007,
+      "public_copy_bytes": 56823,
+      "source_sha256": "a01b81ccffbb1276b83df1b4eb98bc90bf066a5640027398484b16470ea6d6db",
+      "public_copy_sha256": "9a805e413360ee3f594e55f645b4dc0c5c9e84644ab14f9e3c5c68649e14dd35",
+      "replacements": [
+        {
+          "category": "project_root",
+          "to": "<PROJECT_ROOT>"
+        },
+        {
+          "category": "java_home",
+          "to": "<JAVA_HOME>"
+        },
+        {
+          "category": "hadoop_home",
+          "to": "<HADOOP_HOME>"
+        }
+      ]
+    },
+    {
+      "source": "results/benchmark/config.json",
+      "public_copy": "results/public/benchmark_config.json",
+      "source_bytes": 3151,
+      "public_copy_bytes": 2852,
+      "source_sha256": "3ee8513d8558e90dbdac5af7930d0a69f192a003814b13ce9adfc8e95cad4663",
+      "public_copy_sha256": "7ab8c12ccba20d9a0de5ca625ddb9520854b4b94551e4e9d94f511e7336b65b3",
+      "replacements": [
+        {
+          "category": "project_root",
+          "to": "<PROJECT_ROOT>"
+        },
+        {
+          "category": "java_home",
+          "to": "<JAVA_HOME>"
+        },
+        {
+          "category": "hadoop_home",
+          "to": "<HADOOP_HOME>"
+        }
+      ]
+    },
+    {
+      "source": "results/benchmark/environment.json",
+      "public_copy": "results/public/benchmark_environment.json",
+      "source_bytes": 3834,
+      "public_copy_bytes": 3829,
+      "source_sha256": "7844a0ce4d2ef5eeed9a5ab8574f92f7c6c08709f8df0b9f7e85c1e63c3486af",
+      "public_copy_sha256": "8af291e8d6554efbd326349dac4eedaad4a4264a93b2971a7a5928c735d82a96",
+      "replacements": [
+        {
+          "category": "project_root",
+          "to": "<PROJECT_ROOT>"
+        },
+        {
+          "category": "java_home",
+          "to": "<JAVA_HOME>"
+        },
+        {
+          "category": "hadoop_home",
+          "to": "<HADOOP_HOME>"
+        }
+      ]
+    },
+    {
+      "source": "results/benchmark/summary.json",
+      "public_copy": "results/public/benchmark_summary.json",
+      "source_bytes": 19209,
+      "public_copy_bytes": 19094,
+      "source_sha256": "a453fdeaf0c56eef28c35671abab170162d19188db15c89d8bcb63e33d152906",
+      "public_copy_sha256": "34b31f2f1074794fa66864964e703cfe02d9c73a161100beb2f319b687d7fb1b",
+      "replacements": [
+        {
+          "category": "project_root",
+          "to": "<PROJECT_ROOT>"
+        },
+        {
+          "category": "java_home",
+          "to": "<JAVA_HOME>"
+        },
+        {
+          "category": "hadoop_home",
+          "to": "<HADOOP_HOME>"
+        }
+      ]
+    },
+    {
+      "source": "results/benchmark/verification.json",
+      "public_copy": "results/public/benchmark_verification.json",
+      "source_bytes": 25038,
+      "public_copy_bytes": 24900,
+      "source_sha256": "16543b801a21f4322d559a225a6ee5c3d9ca212291dcc9339f955a17e178f41d",
+      "public_copy_sha256": "1425dd54199eb5d9fcc8a2eae55221141d2e517b892f75d2ac48097a9cabf7e9",
+      "replacements": [
+        {
+          "category": "project_root",
+          "to": "<PROJECT_ROOT>"
+        },
+        {
+          "category": "java_home",
+          "to": "<JAVA_HOME>"
+        },
+        {
+          "category": "hadoop_home",
+          "to": "<HADOOP_HOME>"
+        }
+      ]
+    },
+    {
+      "source": "results/forecasting/evaluation_summary.json",
+      "public_copy": "results/public/forecasting_evaluation_summary.json",
+      "source_bytes": 273228,
+      "public_copy_bytes": 271043,
+      "source_sha256": "b82dfd8f1292a80f8c8a77eafe2e4fc1efd31bb611a403611081b6bc4260e31b",
+      "public_copy_sha256": "23d8fde2b7886905b33a423e6a6619d593e4ef5817055274a36a638de6695cf6",
+      "replacements": [
+        {
+          "category": "project_root",
+          "to": "<PROJECT_ROOT>"
+        },
+        {
+          "category": "java_home",
+          "to": "<JAVA_HOME>"
+        },
+        {
+          "category": "hadoop_home",
+          "to": "<HADOOP_HOME>"
+        }
+      ]
+    },
+    {
+      "source": "results/stage8_audit/final_quality_checks.json",
+      "public_copy": "results/public/stage8_final_quality_checks.json",
+      "source_bytes": 3718,
+      "public_copy_bytes": 3797,
+      "source_sha256": "b99cddbeedcbf6996fd746c3c3141f0d011b7e4823bfb2e0bf5c1a2a8e15d108",
+      "public_copy_sha256": "6ff04b0060a79c7ff1c9bba80b6017fe05cb4d8d05e6be8aeab45eec3812a97b",
+      "replacements": [
+        {
+          "category": "project_root",
+          "to": "<PROJECT_ROOT>"
+        },
+        {
+          "category": "java_home",
+          "to": "<JAVA_HOME>"
+        },
+        {
+          "category": "hadoop_home",
+          "to": "<HADOOP_HOME>"
+        }
+      ]
+    }
+  ]
+}

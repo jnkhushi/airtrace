@@ -1,0 +1,59 @@
+{
+  "all_identical": true,
+  "reports": {
+    "data/processed/forecasting/feature_dictionary.csv": {
+      "sha256": "6ddeb845b849ef0fb1aac251cefe4e2a56cb9bf885652c4871ef5e830c7c0e15",
+      "identical": true
+    },
+    "data/processed/forecasting/forecasting_missingness.csv": {
+      "sha256": "4ad3798e210e7d1cf5d87d3b3ebc70cdf5f0eaa8a85645603e9496c4cc9dbaf8",
+      "identical": true
+    },
+    "data/processed/forecasting/forecasting_data_quality.json": {
+      "sha256": "9598365536af32aeb0fddb55b50798e73d1ddde4d527d8e8a71329527c00eac6",
+      "identical": true
+    },
+    "data/processed/forecasting/forecasting_summary.json": {
+      "sha256": "edce87aa1cfba3f4635e38e3db7dd59e8803051c63c88731a91cbd3b89cca054",
+      "identical": true
+    },
+    "results/stage4_forecasting_input_snapshot.json": {
+      "sha256": "31be2da20acc692667430fe4cbdf46fbe08605e29b7036c5816750705f5188ad",
+      "identical": true
+    }
+  },
+  "tables": {
+    "scenario_a_operational": {
+      "rows": 7819,
+      "content_sha256": "480fa4e7aa3783c64a5b5a39c5b7a72c301bacb69a0eb8ef233fdd0f9dc69547",
+      "identical": true
+    },
+    "scenario_a_after_publication": {
+      "rows": 7857,
+      "content_sha256": "0431b150159c62a6d28f0e016219b4e2e529f9d5e10537f6c648f7f60c4d3a5b",
+      "identical": true
+    },
+    "scenario_b_operational": {
+      "rows": 7819,
+      "content_sha256": "cb34bcbd9161d5b706ad9914555d59f9a7587a6eaf914d5106af206d9e57117b",
+      "identical": true
+    },
+    "scenario_b_after_publication": {
+      "rows": 7857,
+      "content_sha256": "cc7987686a1b655d8bc23d00893421811421936b129155d42847fa9007f2c470",
+      "identical": true
+    },
+    "scenario_b_operational_type0": {
+      "rows": 7819,
+      "content_sha256": "ff8dc770267f148ad490ca823cf302242dcaf6fa5eb6ce6210402ae2599d0590",
+      "identical": true
+    },
+    "scenario_b_after_publication_type0": {
+      "rows": 7857,
+      "content_sha256": "9e100f61108444f495683d5ed60aa31865b414552d0460551ec612a781337ac9",
+      "identical": true
+    }
+  },
+  "parquet_file_bytes_identical": true,
+  "command": "two consecutive runs of python -B src/forecasting.py after the final code state; SHA-256 over published files, table contents and parquet files"
+}

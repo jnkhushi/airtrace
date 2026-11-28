@@ -1,0 +1,25 @@
+dataset,framework,metric,bytes,rows,notes
+fires_all,pandas,deep_bytes,266730472,1246402,DataFrame.memory_usage(deep=True) after the timed reads
+fires_all,pandas,process_working_set_bytes,841895936,1246402,whole Python process after the timed reads
+fires_all,spark,jvm_heap_used_bytes,187265416,1246402,JVM heap after persist+count; heap max 4294967296
+fires_all,spark,jvm_working_set_bytes,1186238464,1246402,java.exe working set after persist; peak 1354952704
+aqi_all,pandas,deep_bytes,1605385,8336,DataFrame.memory_usage(deep=True) after the timed reads
+aqi_all,pandas,process_working_set_bytes,159776768,8336,whole Python process after the timed reads
+aqi_all,spark,jvm_heap_used_bytes,353784504,8336,JVM heap after persist+count; heap max 4294967296
+aqi_all,spark,jvm_working_set_bytes,1217773568,8336,java.exe working set after persist; peak 1354952704
+weather_all,pandas,deep_bytes,50924984,315648,DataFrame.memory_usage(deep=True) after the timed reads
+weather_all,pandas,process_working_set_bytes,298758144,315648,whole Python process after the timed reads
+weather_all,spark,jvm_heap_used_bytes,596257392,315648,JVM heap after persist+count; heap max 4294967296
+weather_all,spark,jvm_working_set_bytes,1187278848,315648,java.exe working set after persist; peak 1354952704
+features_all,pandas,deep_bytes,5632810,13152,DataFrame.memory_usage(deep=True) after the timed reads
+features_all,pandas,process_working_set_bytes,189911040,13152,whole Python process after the timed reads
+features_all,spark,jvm_heap_used_bytes,347990952,13152,JVM heap after persist+count; heap max 4294967296
+features_all,spark,jvm_working_set_bytes,1288081408,13152,java.exe working set after persist; peak 1354952704
+forecasting_a_operational,pandas,deep_bytes,2491474,7819,DataFrame.memory_usage(deep=True) after the timed reads
+forecasting_a_operational,pandas,process_working_set_bytes,172269568,7819,whole Python process after the timed reads
+forecasting_a_operational,spark,jvm_heap_used_bytes,351554680,7819,JVM heap after persist+count; heap max 4294967296
+forecasting_a_operational,spark,jvm_working_set_bytes,908201984,7819,java.exe working set after persist; peak 1431130112
+fires_compute_subset,spark,jvm_heap_used_bytes,187376328,1246402,JVM heap after caching the columns used by compute tasks
+aqi_compute_subset,spark,jvm_heap_used_bytes,153847888,8336,JVM heap after caching the columns used by compute tasks
+weather_compute_subset,spark,jvm_heap_used_bytes,380003632,315648,JVM heap after caching the columns used by compute tasks
+features_compute_subset,spark,jvm_heap_used_bytes,178568784,13152,JVM heap after caching the columns used by compute tasks

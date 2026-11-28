@@ -1,0 +1,15 @@
+{
+  "stage": 8,
+  "compared_at": "2026-11-27T21:42:24.499492+00:00",
+  "baseline": "pre_audit_hashes.json",
+  "baseline_file_count": 5688,
+  "current_file_count": 5688,
+  "status": "PASS",
+  "protected_ok": true,
+  "documentation_changes_allowed": [],
+  "documentation_missing": [],
+  "documentation_additions_allowed": [],
+  "protected_changes": [],
+  "protected_missing": [],
+  "unexpected_additions": []
+}

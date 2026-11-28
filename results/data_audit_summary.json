@@ -1,0 +1,1667 @@
+{
+  "generated": "2026-11-26T20:50:55",
+  "files": {
+    "data\\raw\\aqi\\kaggle_air_quality_india.zip": {
+      "bytes": 76469579,
+      "mb": 76.47,
+      "modified": "2026-11-26T12:29:15",
+      "sha256": "4ce4e048e6698b277b6d8f14d830c1f7434769416302dcdbab4f0826ee750ff9"
+    },
+    "data\\raw\\aqi\\city_day.csv": {
+      "bytes": 2574056,
+      "mb": 2.574,
+      "modified": "2026-11-26T12:29:35",
+      "sha256": "0d84b21c3e4878bbad8df362f2ab05f61ad959538dddf5918e714077ed3c1847"
+    },
+    "data\\raw\\aqi\\city_hour.csv": {
+      "bytes": 65648581,
+      "mb": 65.649,
+      "modified": "2026-11-26T12:29:35",
+      "sha256": "fae474062ec6b10af7c5b2ac4e32f5c240a0ef80835ee3a50332fec06e2190a4"
+    },
+    "data\\raw\\aqi\\station_day.csv": {
+      "bytes": 8634105,
+      "mb": 8.634,
+      "modified": "2026-11-26T12:29:35",
+      "sha256": "f07787eb4c36c53b07763f591ee29fa01fbaa4d18df1a470447d04def79677b9"
+    },
+    "data\\raw\\aqi\\station_hour.csv": {
+      "bytes": 219675434,
+      "mb": 219.675,
+      "modified": "2026-11-26T12:29:43",
+      "sha256": "26a423c66fe9763064d580ffb007150375cfa2056e62b29d52b1b7857af54fde"
+    },
+    "data\\raw\\aqi\\stations.csv": {
+      "bytes": 14467,
+      "mb": 0.014,
+      "modified": "2026-11-26T12:29:43",
+      "sha256": "ce2b7081c3e3c89145613eb724d7d2149ef79c6e16f36bb8a835747a673ed410"
+    },
+    "data\\raw\\weather\\Amritsar.json": {
+      "bytes": 2356728,
+      "mb": 2.357,
+      "modified": "2026-11-26T12:36:19",
+      "sha256": "a0fe28d1576f74b89cd0a28447be790ca081e55112c44807dbdc41de32a720b5"
+    },
+    "data\\raw\\weather\\Chandigarh.json": {
+      "bytes": 2367792,
+      "mb": 2.368,
+      "modified": "2026-11-26T12:36:27",
+      "sha256": "7470eda1816bc569ba03d2d8238e12ea3aff223ab7e7369673a86822e933da2b"
+    },
+    "data\\raw\\weather\\Delhi.json": {
+      "bytes": 2374302,
+      "mb": 2.374,
+      "modified": "2026-11-26T12:35:53",
+      "sha256": "52d50bb23af8351b44c61b04757e9e4e6a171589686ebd035cf15ba6745ab9db"
+    },
+    "data\\raw\\weather\\Gurugram.json": {
+      "bytes": 2371017,
+      "mb": 2.371,
+      "modified": "2026-11-26T12:36:08",
+      "sha256": "b80be5e916447d35f605ab4b6d90d19f278e22169f34f551b90e3c76cb585e76"
+    },
+    "data\\raw\\weather\\Jaipur.json": {
+      "bytes": 2367925,
+      "mb": 2.368,
+      "modified": "2026-11-26T12:36:35",
+      "sha256": "fca189c470211fa7ee6910a4a6cfbe2c1a9c8d1026ae6222483b9977855db3c8"
+    },
+    "data\\raw\\weather\\Lucknow.json": {
+      "bytes": 2368829,
+      "mb": 2.369,
+      "modified": "2026-11-26T12:36:42",
+      "sha256": "c84f921974e92aba797dd711125e1eb0937e8df28bc6e158ec5138ea876ae384"
+    }
+  },
+  "aqi": {
+    "zip": {
+      "integrity": "OK",
+      "members": {
+        "city_day.csv": {
+          "uncompressed": 2574056,
+          "compressed": 763958,
+          "timestamp": "2020-7-28-12-33"
+        },
+        "city_hour.csv": {
+          "uncompressed": 65648581,
+          "compressed": 16731668,
+          "timestamp": "2020-7-28-12-33"
+        },
+        "station_day.csv": {
+          "uncompressed": 8634105,
+          "compressed": 2638249,
+          "timestamp": "2020-7-28-12-34"
+        },
+        "station_hour.csv": {
+          "uncompressed": 219675434,
+          "compressed": 56330914,
+          "timestamp": "2020-7-28-12-34"
+        },
+        "stations.csv": {
+          "uncompressed": 14467,
+          "compressed": 4052,
+          "timestamp": "2020-7-28-12-34"
+        }
+      }
+    },
+    "tables": {
+      "city_day.csv": {
+        "rows": 29531,
+        "columns": 16,
+        "column_names": [
+          "City",
+          "Date",
+          "PM2.5",
+          "PM10",
+          "NO",
+          "NO2",
+          "NOx",
+          "NH3",
+          "CO",
+          "SO2",
+          "O3",
+          "Benzene",
+          "Toluene",
+          "Xylene",
+          "AQI",
+          "AQI_Bucket"
+        ],
+        "first": "2015-01-01 00:00:00",
+        "last": "2020-07-01 00:00:00",
+        "duplicate_keys": 0
+      },
+      "city_hour.csv": {
+        "rows": 707875,
+        "columns": 16,
+        "column_names": [
+          "City",
+          "Datetime",
+          "PM2.5",
+          "PM10",
+          "NO",
+          "NO2",
+          "NOx",
+          "NH3",
+          "CO",
+          "SO2",
+          "O3",
+          "Benzene",
+          "Toluene",
+          "Xylene",
+          "AQI",
+          "AQI_Bucket"
+        ],
+        "first": "2015-01-01 01:00:00",
+        "last": "2020-07-01 00:00:00",
+        "duplicate_keys": 0
+      },
+      "station_day.csv": {
+        "rows": 108035,
+        "columns": 16,
+        "column_names": [
+          "StationId",
+          "Date",
+          "PM2.5",
+          "PM10",
+          "NO",
+          "NO2",
+          "NOx",
+          "NH3",
+          "CO",
+          "SO2",
+          "O3",
+          "Benzene",
+          "Toluene",
+          "Xylene",
+          "AQI",
+          "AQI_Bucket"
+        ],
+        "first": "2015-01-01 00:00:00",
+        "last": "2020-07-01 00:00:00",
+        "duplicate_keys": 0
+      },
+      "station_hour.csv": {
+        "rows": 2589083,
+        "columns": 16,
+        "column_names": [
+          "StationId",
+          "Datetime",
+          "PM2.5",
+          "PM10",
+          "NO",
+          "NO2",
+          "NOx",
+          "NH3",
+          "CO",
+          "SO2",
+          "O3",
+          "Benzene",
+          "Toluene",
+          "Xylene",
+          "AQI",
+          "AQI_Bucket"
+        ],
+        "first": "2015-01-01 01:00:00",
+        "last": "2020-07-01 00:00:00",
+        "duplicate_keys": 0
+      }
+    },
+    "stations": {
+      "rows": 230,
+      "unique_ids": 230,
+      "cities": 127,
+      "states": 21
+    },
+    "city_day_schema": {
+      "City": {
+        "dtype": "str",
+        "null_pct": 0.0
+      },
+      "Date": {
+        "dtype": "datetime64[us]",
+        "null_pct": 0.0
+      },
+      "PM2.5": {
+        "dtype": "float64",
+        "null_pct": 15.57,
+        "min": 0.04,
+        "max": 949.99
+      },
+      "PM10": {
+        "dtype": "float64",
+        "null_pct": 37.723,
+        "min": 0.01,
+        "max": 1000.0
+      },
+      "NO": {
+        "dtype": "float64",
+        "null_pct": 12.13,
+        "min": 0.02,
+        "max": 390.68
+      },
+      "NO2": {
+        "dtype": "float64",
+        "null_pct": 12.14,
+        "min": 0.01,
+        "max": 362.21
+      },
+      "NOx": {
+        "dtype": "float64",
+        "null_pct": 14.172,
+        "min": 0.0,
+        "max": 467.63
+      },
+      "NH3": {
+        "dtype": "float64",
+        "null_pct": 34.973,
+        "min": 0.01,
+        "max": 352.89
+      },
+      "CO": {
+        "dtype": "float64",
+        "null_pct": 6.972,
+        "min": 0.0,
+        "max": 175.81
+      },
+      "SO2": {
+        "dtype": "float64",
+        "null_pct": 13.051,
+        "min": 0.01,
+        "max": 193.86
+      },
+      "O3": {
+        "dtype": "float64",
+        "null_pct": 13.62,
+        "min": 0.01,
+        "max": 257.73
+      },
+      "Benzene": {
+        "dtype": "float64",
+        "null_pct": 19.041,
+        "min": 0.0,
+        "max": 455.03
+      },
+      "Toluene": {
+        "dtype": "float64",
+        "null_pct": 27.229,
+        "min": 0.0,
+        "max": 454.85
+      },
+      "Xylene": {
+        "dtype": "float64",
+        "null_pct": 61.322,
+        "min": 0.0,
+        "max": 170.37
+      },
+      "AQI": {
+        "dtype": "float64",
+        "null_pct": 15.851,
+        "min": 13.0,
+        "max": 2049.0
+      },
+      "AQI_Bucket": {
+        "dtype": "str",
+        "null_pct": 15.851
+      }
+    },
+    "invalid": {
+      "PM2.5": {
+        "negative": 0,
+        "zero": 0,
+        "gt500_le1000": 37,
+        "gt1000": 0
+      },
+      "PM10": {
+        "negative": 0,
+        "zero": 0,
+        "gt500_le1000": 90,
+        "gt1000": 0
+      },
+      "NO": {
+        "negative": 0,
+        "zero": 0,
+        "gt500_le1000": 0,
+        "gt1000": 0
+      },
+      "NO2": {
+        "negative": 0,
+        "zero": 0,
+        "gt500_le1000": 0,
+        "gt1000": 0
+      },
+      "NOx": {
+        "negative": 0,
+        "zero": 740,
+        "gt500_le1000": 0,
+        "gt1000": 0
+      },
+      "NH3": {
+        "negative": 0,
+        "zero": 0,
+        "gt500_le1000": 0,
+        "gt1000": 0
+      },
+      "CO": {
+        "negative": 0,
+        "zero": 2328,
+        "gt500_le1000": 0,
+        "gt1000": 0
+      },
+      "SO2": {
+        "negative": 0,
+        "zero": 0,
+        "gt500_le1000": 0,
+        "gt1000": 0
+      },
+      "O3": {
+        "negative": 0,
+        "zero": 0,
+        "gt500_le1000": 0,
+        "gt1000": 0
+      },
+      "Benzene": {
+        "negative": 0,
+        "zero": 3802,
+        "gt500_le1000": 0,
+        "gt1000": 0
+      },
+      "Toluene": {
+        "negative": 0,
+        "zero": 2861,
+        "gt500_le1000": 0,
+        "gt1000": 0
+      },
+      "Xylene": {
+        "negative": 0,
+        "zero": 1747,
+        "gt500_le1000": 0,
+        "gt1000": 0
+      },
+      "AQI": {
+        "negative": 0,
+        "zero": 0,
+        "gt500_le1000": 450,
+        "gt1000": 93
+      }
+    },
+    "aqi_buckets": {
+      "Moderate": 8829,
+      "Satisfactory": 8224,
+      "Poor": 2781,
+      "Very Poor": 2337,
+      "Good": 1341,
+      "Severe": 1338
+    },
+    "city_coverage_all": {
+      "Ahmedabad": {
+        "first": "2015-01-01",
+        "last": "2020-07-01",
+        "rows": 2009,
+        "span_days": 2009,
+        "missing_days": 0,
+        "pm25_missing_pct": 31.26,
+        "pm10_missing_pct": 79.74,
+        "no2_missing_pct": 30.26,
+        "aqi_missing_pct": 33.6
+      },
+      "Bengaluru": {
+        "first": "2015-01-01",
+        "last": "2020-07-01",
+        "rows": 2009,
+        "span_days": 2009,
+        "missing_days": 0,
+        "pm25_missing_pct": 7.27,
+        "pm10_missing_pct": 17.92,
+        "no2_missing_pct": 0.3,
+        "aqi_missing_pct": 4.93
+      },
+      "Chennai": {
+        "first": "2015-01-01",
+        "last": "2020-07-01",
+        "rows": 2009,
+        "span_days": 2009,
+        "missing_days": 0,
+        "pm25_missing_pct": 5.82,
+        "pm10_missing_pct": 84.97,
+        "no2_missing_pct": 1.79,
+        "aqi_missing_pct": 6.22
+      },
+      "Mumbai": {
+        "first": "2015-01-01",
+        "last": "2020-07-01",
+        "rows": 2009,
+        "span_days": 2009,
+        "missing_days": 0,
+        "pm25_missing_pct": 60.98,
+        "pm10_missing_pct": 62.02,
+        "no2_missing_pct": 62.37,
+        "aqi_missing_pct": 61.42
+      },
+      "Lucknow": {
+        "first": "2015-01-01",
+        "last": "2020-07-01",
+        "rows": 2009,
+        "span_days": 2009,
+        "missing_days": 0,
+        "pm25_missing_pct": 5.08,
+        "pm10_missing_pct": 100.0,
+        "no2_missing_pct": 1.19,
+        "aqi_missing_pct": 5.77
+      },
+      "Delhi": {
+        "first": "2015-01-01",
+        "last": "2020-07-01",
+        "rows": 2009,
+        "span_days": 2009,
+        "missing_days": 0,
+        "pm25_missing_pct": 0.1,
+        "pm10_missing_pct": 3.83,
+        "no2_missing_pct": 0.1,
+        "aqi_missing_pct": 0.5
+      },
+      "Hyderabad": {
+        "first": "2015-01-04",
+        "last": "2020-07-01",
+        "rows": 2006,
+        "span_days": 2006,
+        "missing_days": 0,
+        "pm25_missing_pct": 5.73,
+        "pm10_missing_pct": 17.7,
+        "no2_missing_pct": 1.4,
+        "aqi_missing_pct": 6.28
+      },
+      "Patna": {
+        "first": "2015-06-01",
+        "last": "2020-07-01",
+        "rows": 1858,
+        "span_days": 1858,
+        "missing_days": 0,
+        "pm25_missing_pct": 17.28,
+        "pm10_missing_pct": 89.72,
+        "no2_missing_pct": 10.98,
+        "aqi_missing_pct": 21.47
+      },
+      "Gurugram": {
+        "first": "2015-11-27",
+        "last": "2020-07-01",
+        "rows": 1679,
+        "span_days": 1679,
+        "missing_days": 0,
+        "pm25_missing_pct": 9.17,
+        "pm10_missing_pct": 55.93,
+        "no2_missing_pct": 8.1,
+        "aqi_missing_pct": 13.46
+      },
+      "Visakhapatnam": {
+        "first": "2016-07-01",
+        "last": "2020-07-01",
+        "rows": 1462,
+        "span_days": 1462,
+        "missing_days": 0,
+        "pm25_missing_pct": 15.73,
+        "pm10_missing_pct": 16.14,
+        "no2_missing_pct": 16.96,
+        "aqi_missing_pct": 19.9
+      },
+      "Amritsar": {
+        "first": "2017-02-27",
+        "last": "2020-07-01",
+        "rows": 1221,
+        "span_days": 1221,
+        "missing_days": 0,
+        "pm25_missing_pct": 10.48,
+        "pm10_missing_pct": 5.16,
+        "no2_missing_pct": 3.6,
+        "aqi_missing_pct": 7.78
+      },
+      "Jorapokhar": {
+        "first": "2017-04-20",
+        "last": "2020-07-01",
+        "rows": 1169,
+        "span_days": 1169,
+        "missing_days": 0,
+        "pm25_missing_pct": 67.58,
+        "pm10_missing_pct": 23.52,
+        "no2_missing_pct": 23.1,
+        "aqi_missing_pct": 34.05
+      },
+      "Jaipur": {
+        "first": "2017-06-14",
+        "last": "2020-07-01",
+        "rows": 1114,
+        "span_days": 1114,
+        "missing_days": 0,
+        "pm25_missing_pct": 1.08,
+        "pm10_missing_pct": 1.26,
+        "no2_missing_pct": 1.26,
+        "aqi_missing_pct": 1.8
+      },
+      "Thiruvananthapuram": {
+        "first": "2017-06-16",
+        "last": "2020-07-01",
+        "rows": 1112,
+        "span_days": 1112,
+        "missing_days": 0,
+        "pm25_missing_pct": 3.78,
+        "pm10_missing_pct": 3.42,
+        "no2_missing_pct": 2.79,
+        "aqi_missing_pct": 5.4
+      },
+      "Amaravati": {
+        "first": "2017-11-24",
+        "last": "2020-07-01",
+        "rows": 951,
+        "span_days": 951,
+        "missing_days": 0,
+        "pm25_missing_pct": 6.2,
+        "pm10_missing_pct": 5.78,
+        "no2_missing_pct": 5.78,
+        "aqi_missing_pct": 11.57
+      },
+      "Brajrajnagar": {
+        "first": "2017-12-07",
+        "last": "2020-07-01",
+        "rows": 938,
+        "span_days": 938,
+        "missing_days": 0,
+        "pm25_missing_pct": 19.72,
+        "pm10_missing_pct": 18.44,
+        "no2_missing_pct": 24.95,
+        "aqi_missing_pct": 23.99
+      },
+      "Talcher": {
+        "first": "2017-12-20",
+        "last": "2020-07-01",
+        "rows": 925,
+        "span_days": 925,
+        "missing_days": 0,
+        "pm25_missing_pct": 19.89,
+        "pm10_missing_pct": 19.35,
+        "no2_missing_pct": 24.0,
+        "aqi_missing_pct": 24.54
+      },
+      "Kolkata": {
+        "first": "2018-04-10",
+        "last": "2020-07-01",
+        "rows": 814,
+        "span_days": 814,
+        "missing_days": 0,
+        "pm25_missing_pct": 6.76,
+        "pm10_missing_pct": 6.76,
+        "no2_missing_pct": 3.07,
+        "aqi_missing_pct": 7.37
+      },
+      "Guwahati": {
+        "first": "2019-02-16",
+        "last": "2020-07-01",
+        "rows": 502,
+        "span_days": 502,
+        "missing_days": 0,
+        "pm25_missing_pct": 0.2,
+        "pm10_missing_pct": 0.0,
+        "no2_missing_pct": 0.2,
+        "aqi_missing_pct": 1.39
+      },
+      "Coimbatore": {
+        "first": "2019-06-12",
+        "last": "2020-07-01",
+        "rows": 386,
+        "span_days": 386,
+        "missing_days": 0,
+        "pm25_missing_pct": 2.07,
+        "pm10_missing_pct": 1.81,
+        "no2_missing_pct": 2.85,
+        "aqi_missing_pct": 10.88
+      },
+      "Shillong": {
+        "first": "2019-08-27",
+        "last": "2020-07-01",
+        "rows": 310,
+        "span_days": 310,
+        "missing_days": 0,
+        "pm25_missing_pct": 20.65,
+        "pm10_missing_pct": 22.26,
+        "no2_missing_pct": 19.03,
+        "aqi_missing_pct": 33.87
+      },
+      "Chandigarh": {
+        "first": "2019-09-02",
+        "last": "2020-07-01",
+        "rows": 304,
+        "span_days": 304,
+        "missing_days": 0,
+        "pm25_missing_pct": 4.93,
+        "pm10_missing_pct": 0.0,
+        "no2_missing_pct": 1.32,
+        "aqi_missing_pct": 1.64
+      },
+      "Bhopal": {
+        "first": "2019-09-17",
+        "last": "2020-07-01",
+        "rows": 289,
+        "span_days": 289,
+        "missing_days": 0,
+        "pm25_missing_pct": 3.11,
+        "pm10_missing_pct": 3.11,
+        "no2_missing_pct": 3.11,
+        "aqi_missing_pct": 3.81
+      },
+      "Kochi": {
+        "first": "2020-01-22",
+        "last": "2020-07-01",
+        "rows": 162,
+        "span_days": 162,
+        "missing_days": 0,
+        "pm25_missing_pct": 0.0,
+        "pm10_missing_pct": 0.0,
+        "no2_missing_pct": 3.7,
+        "aqi_missing_pct": 2.47
+      },
+      "Ernakulam": {
+        "first": "2020-01-22",
+        "last": "2020-07-01",
+        "rows": 162,
+        "span_days": 162,
+        "missing_days": 0,
+        "pm25_missing_pct": 2.47,
+        "pm10_missing_pct": 2.47,
+        "no2_missing_pct": 33.95,
+        "aqi_missing_pct": 5.56
+      },
+      "Aizawl": {
+        "first": "2020-03-11",
+        "last": "2020-07-01",
+        "rows": 113,
+        "span_days": 113,
+        "missing_days": 0,
+        "pm25_missing_pct": 1.77,
+        "pm10_missing_pct": 0.88,
+        "no2_missing_pct": 0.0,
+        "aqi_missing_pct": 1.77
+      }
+    },
+    "six_city_year": {
+      "Delhi": {
+        "2015": {
+          "rows": 365,
+          "pm25": 365,
+          "pm25_missing_pct": 0.0
+        },
+        "2016": {
+          "rows": 366,
+          "pm25": 366,
+          "pm25_missing_pct": 0.0
+        },
+        "2017": {
+          "rows": 365,
+          "pm25": 363,
+          "pm25_missing_pct": 0.55
+        },
+        "2018": {
+          "rows": 365,
+          "pm25": 365,
+          "pm25_missing_pct": 0.0
+        },
+        "2019": {
+          "rows": 365,
+          "pm25": 365,
+          "pm25_missing_pct": 0.0
+        },
+        "2020": {
+          "rows": 183,
+          "pm25": 183,
+          "pm25_missing_pct": 0.0
+        }
+      },
+      "Gurugram": {
+        "2015": {
+          "rows": 35,
+          "pm25": 0,
+          "pm25_missing_pct": 100.0
+        },
+        "2016": {
+          "rows": 366,
+          "pm25": 269,
+          "pm25_missing_pct": 26.5
+        },
+        "2017": {
+          "rows": 365,
+          "pm25": 359,
+          "pm25_missing_pct": 1.64
+        },
+        "2018": {
+          "rows": 365,
+          "pm25": 349,
+          "pm25_missing_pct": 4.38
+        },
+        "2019": {
+          "rows": 365,
+          "pm25": 365,
+          "pm25_missing_pct": 0.0
+        },
+        "2020": {
+          "rows": 183,
+          "pm25": 183,
+          "pm25_missing_pct": 0.0
+        }
+      },
+      "Amritsar": {
+        "2015": {
+          "rows": 0,
+          "pm25": 0,
+          "pm25_missing_pct": 100.0
+        },
+        "2016": {
+          "rows": 0,
+          "pm25": 0,
+          "pm25_missing_pct": 100.0
+        },
+        "2017": {
+          "rows": 308,
+          "pm25": 283,
+          "pm25_missing_pct": 8.12
+        },
+        "2018": {
+          "rows": 365,
+          "pm25": 270,
+          "pm25_missing_pct": 26.03
+        },
+        "2019": {
+          "rows": 365,
+          "pm25": 364,
+          "pm25_missing_pct": 0.27
+        },
+        "2020": {
+          "rows": 183,
+          "pm25": 176,
+          "pm25_missing_pct": 3.83
+        }
+      },
+      "Chandigarh": {
+        "2015": {
+          "rows": 0,
+          "pm25": 0,
+          "pm25_missing_pct": 100.0
+        },
+        "2016": {
+          "rows": 0,
+          "pm25": 0,
+          "pm25_missing_pct": 100.0
+        },
+        "2017": {
+          "rows": 0,
+          "pm25": 0,
+          "pm25_missing_pct": 100.0
+        },
+        "2018": {
+          "rows": 0,
+          "pm25": 0,
+          "pm25_missing_pct": 100.0
+        },
+        "2019": {
+          "rows": 121,
+          "pm25": 106,
+          "pm25_missing_pct": 12.4
+        },
+        "2020": {
+          "rows": 183,
+          "pm25": 183,
+          "pm25_missing_pct": 0.0
+        }
+      },
+      "Jaipur": {
+        "2015": {
+          "rows": 0,
+          "pm25": 0,
+          "pm25_missing_pct": 100.0
+        },
+        "2016": {
+          "rows": 0,
+          "pm25": 0,
+          "pm25_missing_pct": 100.0
+        },
+        "2017": {
+          "rows": 201,
+          "pm25": 189,
+          "pm25_missing_pct": 5.97
+        },
+        "2018": {
+          "rows": 365,
+          "pm25": 365,
+          "pm25_missing_pct": 0.0
+        },
+        "2019": {
+          "rows": 365,
+          "pm25": 365,
+          "pm25_missing_pct": 0.0
+        },
+        "2020": {
+          "rows": 183,
+          "pm25": 183,
+          "pm25_missing_pct": 0.0
+        }
+      },
+      "Lucknow": {
+        "2015": {
+          "rows": 365,
+          "pm25": 286,
+          "pm25_missing_pct": 21.64
+        },
+        "2016": {
+          "rows": 366,
+          "pm25": 345,
+          "pm25_missing_pct": 5.74
+        },
+        "2017": {
+          "rows": 365,
+          "pm25": 363,
+          "pm25_missing_pct": 0.55
+        },
+        "2018": {
+          "rows": 365,
+          "pm25": 365,
+          "pm25_missing_pct": 0.0
+        },
+        "2019": {
+          "rows": 365,
+          "pm25": 365,
+          "pm25_missing_pct": 0.0
+        },
+        "2020": {
+          "rows": 183,
+          "pm25": 183,
+          "pm25_missing_pct": 0.0
+        }
+      }
+    },
+    "six_city_eligibility": {
+      "Delhi": {
+        "train_rows": 1461,
+        "train_pm25": 1459,
+        "test_rows": 548,
+        "test_pm25": 548,
+        "usable_for_training": true
+      },
+      "Gurugram": {
+        "train_rows": 1131,
+        "train_pm25": 977,
+        "test_rows": 548,
+        "test_pm25": 548,
+        "usable_for_training": true
+      },
+      "Amritsar": {
+        "train_rows": 673,
+        "train_pm25": 553,
+        "test_rows": 548,
+        "test_pm25": 540,
+        "usable_for_training": true
+      },
+      "Chandigarh": {
+        "train_rows": 0,
+        "train_pm25": 0,
+        "test_rows": 304,
+        "test_pm25": 289,
+        "usable_for_training": false
+      },
+      "Jaipur": {
+        "train_rows": 566,
+        "train_pm25": 554,
+        "test_rows": 548,
+        "test_pm25": 548,
+        "usable_for_training": true
+      },
+      "Lucknow": {
+        "train_rows": 1461,
+        "train_pm25": 1359,
+        "test_rows": 548,
+        "test_pm25": 548,
+        "usable_for_training": true
+      }
+    },
+    "six_city_stations": {
+      "Delhi": {
+        "stations_csv": 38,
+        "station_day_rows": 45360,
+        "station_day_pm25": 36744
+      },
+      "Gurugram": {
+        "stations_csv": 4,
+        "station_day_rows": 2831,
+        "station_day_pm25": 2450
+      },
+      "Amritsar": {
+        "stations_csv": 1,
+        "station_day_rows": 1221,
+        "station_day_pm25": 1093
+      },
+      "Chandigarh": {
+        "stations_csv": 1,
+        "station_day_rows": 304,
+        "station_day_pm25": 289
+      },
+      "Jaipur": {
+        "stations_csv": 3,
+        "station_day_rows": 3089,
+        "station_day_pm25": 3057
+      },
+      "Lucknow": {
+        "stations_csv": 5,
+        "station_day_rows": 6099,
+        "station_day_pm25": 5404
+      }
+    },
+    "null_pct_other_tables": {
+      "station_day": {
+        "StationId": 0.0,
+        "Date": 0.0,
+        "PM2.5": 20.02,
+        "PM10": 39.53,
+        "NO": 15.83,
+        "NO2": 15.32,
+        "NOx": 14.35,
+        "NH3": 44.53,
+        "CO": 12.03,
+        "SO2": 23.33,
+        "O3": 23.67,
+        "Benzene": 29.12,
+        "Toluene": 35.82,
+        "Xylene": 78.81,
+        "AQI": 19.45,
+        "AQI_Bucket": 19.45
+      },
+      "city_hour": {
+        "City": 0.0,
+        "Datetime": 0.0,
+        "PM2.5": 20.5,
+        "PM10": 41.92,
+        "NO": 16.48,
+        "NO2": 16.55,
+        "NOx": 17.41,
+        "NH3": 38.5,
+        "CO": 12.22,
+        "SO2": 18.42,
+        "O3": 18.25,
+        "Benzene": 23.12,
+        "Toluene": 31.16,
+        "Xylene": 64.39,
+        "AQI": 18.23,
+        "AQI_Bucket": 18.23
+      },
+      "station_hour": {
+        "StationId": 0.0,
+        "Datetime": 0.0,
+        "PM2.5": 25.02,
+        "PM10": 43.23,
+        "NO": 21.39,
+        "NO2": 20.43,
+        "NOx": 18.96,
+        "NH3": 47.76,
+        "CO": 19.28,
+        "SO2": 28.69,
+        "O3": 28.04,
+        "Benzene": 33.28,
+        "Toluene": 40.26,
+        "Xylene": 80.15,
+        "AQI": 22.02,
+        "AQI_Bucket": 22.02
+      }
+    }
+  },
+  "weather": {
+    "cities": {
+      "Amritsar": {
+        "requested": [
+          31.634,
+          74.8723
+        ],
+        "returned": [
+          31.669594,
+          74.89208
+        ],
+        "elevation_m": 234.0,
+        "rows": 52608,
+        "first": "2015-01-01T00:00",
+        "last": "2020-12-31T23:00",
+        "timezone": "Asia/Kolkata",
+        "timezone_abbreviation": "GMT+5:30",
+        "utc_offset_seconds": 19800,
+        "units": {
+          "time": "iso8601",
+          "temperature_2m": "\u00b0C",
+          "relative_humidity_2m": "%",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "\u00b0",
+          "precipitation": "mm"
+        },
+        "request": {
+          "city": "Amritsar",
+          "latitude": 31.634,
+          "longitude": 74.8723,
+          "start": "2015-01-01",
+          "end": "2020-12-31",
+          "hourly": [
+            "temperature_2m",
+            "relative_humidity_2m",
+            "wind_speed_10m",
+            "wind_direction_10m",
+            "precipitation"
+          ],
+          "timezone": "Asia/Kolkata"
+        },
+        "duplicate_timestamps": 0,
+        "variables": {
+          "temperature_2m": {
+            "nulls": 0,
+            "min": 1.6,
+            "max": 45.2,
+            "mean": 22.977,
+            "unit": "\u00b0C"
+          },
+          "relative_humidity_2m": {
+            "nulls": 0,
+            "min": 6.0,
+            "max": 100.0,
+            "mean": 67.386,
+            "unit": "%"
+          },
+          "wind_speed_10m": {
+            "nulls": 0,
+            "min": 0.0,
+            "max": 32.7,
+            "mean": 7.012,
+            "unit": "km/h"
+          },
+          "wind_direction_10m": {
+            "nulls": 0,
+            "min": 1.0,
+            "max": 360.0,
+            "mean": 191.477,
+            "unit": "\u00b0"
+          },
+          "precipitation": {
+            "nulls": 0,
+            "min": 0.0,
+            "max": 19.8,
+            "mean": 0.084,
+            "unit": "mm"
+          }
+        }
+      },
+      "Chandigarh": {
+        "requested": [
+          30.7333,
+          76.7794
+        ],
+        "returned": [
+          30.75571,
+          76.82408
+        ],
+        "elevation_m": 343.0,
+        "rows": 52608,
+        "first": "2015-01-01T00:00",
+        "last": "2020-12-31T23:00",
+        "timezone": "Asia/Kolkata",
+        "timezone_abbreviation": "GMT+5:30",
+        "utc_offset_seconds": 19800,
+        "units": {
+          "time": "iso8601",
+          "temperature_2m": "\u00b0C",
+          "relative_humidity_2m": "%",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "\u00b0",
+          "precipitation": "mm"
+        },
+        "request": {
+          "city": "Chandigarh",
+          "latitude": 30.7333,
+          "longitude": 76.7794,
+          "start": "2015-01-01",
+          "end": "2020-12-31",
+          "hourly": [
+            "temperature_2m",
+            "relative_humidity_2m",
+            "wind_speed_10m",
+            "wind_direction_10m",
+            "precipitation"
+          ],
+          "timezone": "Asia/Kolkata"
+        },
+        "duplicate_timestamps": 0,
+        "variables": {
+          "temperature_2m": {
+            "nulls": 0,
+            "min": 3.3,
+            "max": 43.9,
+            "mean": 23.3,
+            "unit": "\u00b0C"
+          },
+          "relative_humidity_2m": {
+            "nulls": 0,
+            "min": 5.0,
+            "max": 100.0,
+            "mean": 61.289,
+            "unit": "%"
+          },
+          "wind_speed_10m": {
+            "nulls": 0,
+            "min": 0.0,
+            "max": 48.9,
+            "mean": 8.971,
+            "unit": "km/h"
+          },
+          "wind_direction_10m": {
+            "nulls": 0,
+            "min": 1.0,
+            "max": 360.0,
+            "mean": 201.448,
+            "unit": "\u00b0"
+          },
+          "precipitation": {
+            "nulls": 0,
+            "min": 0.0,
+            "max": 41.6,
+            "mean": 0.094,
+            "unit": "mm"
+          }
+        }
+      },
+      "Delhi": {
+        "requested": [
+          28.6139,
+          77.209
+        ],
+        "returned": [
+          28.576448,
+          77.18678
+        ],
+        "elevation_m": 214.0,
+        "rows": 52608,
+        "first": "2015-01-01T00:00",
+        "last": "2020-12-31T23:00",
+        "timezone": "Asia/Kolkata",
+        "timezone_abbreviation": "GMT+5:30",
+        "utc_offset_seconds": 19800,
+        "units": {
+          "time": "iso8601",
+          "temperature_2m": "\u00b0C",
+          "relative_humidity_2m": "%",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "\u00b0",
+          "precipitation": "mm"
+        },
+        "request": {
+          "city": "Delhi",
+          "latitude": 28.6139,
+          "longitude": 77.209,
+          "start": "2015-01-01",
+          "end": "2020-12-31",
+          "hourly": [
+            "temperature_2m",
+            "relative_humidity_2m",
+            "wind_speed_10m",
+            "wind_direction_10m",
+            "precipitation"
+          ],
+          "timezone": "Asia/Kolkata"
+        },
+        "duplicate_timestamps": 0,
+        "variables": {
+          "temperature_2m": {
+            "nulls": 0,
+            "min": 2.0,
+            "max": 44.2,
+            "mean": 24.546,
+            "unit": "\u00b0C"
+          },
+          "relative_humidity_2m": {
+            "nulls": 0,
+            "min": 7.0,
+            "max": 100.0,
+            "mean": 62.445,
+            "unit": "%"
+          },
+          "wind_speed_10m": {
+            "nulls": 0,
+            "min": 0.0,
+            "max": 34.1,
+            "mean": 9.354,
+            "unit": "km/h"
+          },
+          "wind_direction_10m": {
+            "nulls": 0,
+            "min": 1.0,
+            "max": 360.0,
+            "mean": 211.515,
+            "unit": "\u00b0"
+          },
+          "precipitation": {
+            "nulls": 0,
+            "min": 0.0,
+            "max": 26.6,
+            "mean": 0.078,
+            "unit": "mm"
+          }
+        }
+      },
+      "Gurugram": {
+        "requested": [
+          28.4595,
+          77.0266
+        ],
+        "returned": [
+          28.435852,
+          77.01136
+        ],
+        "elevation_m": 228.0,
+        "rows": 52608,
+        "first": "2015-01-01T00:00",
+        "last": "2020-12-31T23:00",
+        "timezone": "Asia/Kolkata",
+        "timezone_abbreviation": "GMT+5:30",
+        "utc_offset_seconds": 19800,
+        "units": {
+          "time": "iso8601",
+          "temperature_2m": "\u00b0C",
+          "relative_humidity_2m": "%",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "\u00b0",
+          "precipitation": "mm"
+        },
+        "request": {
+          "city": "Gurugram",
+          "latitude": 28.4595,
+          "longitude": 77.0266,
+          "start": "2015-01-01",
+          "end": "2020-12-31",
+          "hourly": [
+            "temperature_2m",
+            "relative_humidity_2m",
+            "wind_speed_10m",
+            "wind_direction_10m",
+            "precipitation"
+          ],
+          "timezone": "Asia/Kolkata"
+        },
+        "duplicate_timestamps": 0,
+        "variables": {
+          "temperature_2m": {
+            "nulls": 0,
+            "min": 1.2,
+            "max": 44.4,
+            "mean": 24.436,
+            "unit": "\u00b0C"
+          },
+          "relative_humidity_2m": {
+            "nulls": 0,
+            "min": 6.0,
+            "max": 100.0,
+            "mean": 61.931,
+            "unit": "%"
+          },
+          "wind_speed_10m": {
+            "nulls": 0,
+            "min": 0.0,
+            "max": 36.8,
+            "mean": 8.996,
+            "unit": "km/h"
+          },
+          "wind_direction_10m": {
+            "nulls": 0,
+            "min": 1.0,
+            "max": 360.0,
+            "mean": 205.229,
+            "unit": "\u00b0"
+          },
+          "precipitation": {
+            "nulls": 0,
+            "min": 0.0,
+            "max": 19.9,
+            "mean": 0.071,
+            "unit": "mm"
+          }
+        }
+      },
+      "Jaipur": {
+        "requested": [
+          26.9124,
+          75.7873
+        ],
+        "returned": [
+          26.889278,
+          75.83149
+        ],
+        "elevation_m": 431.0,
+        "rows": 52608,
+        "first": "2015-01-01T00:00",
+        "last": "2020-12-31T23:00",
+        "timezone": "Asia/Kolkata",
+        "timezone_abbreviation": "GMT+5:30",
+        "utc_offset_seconds": 19800,
+        "units": {
+          "time": "iso8601",
+          "temperature_2m": "\u00b0C",
+          "relative_humidity_2m": "%",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "\u00b0",
+          "precipitation": "mm"
+        },
+        "request": {
+          "city": "Jaipur",
+          "latitude": 26.9124,
+          "longitude": 75.7873,
+          "start": "2015-01-01",
+          "end": "2020-12-31",
+          "hourly": [
+            "temperature_2m",
+            "relative_humidity_2m",
+            "wind_speed_10m",
+            "wind_direction_10m",
+            "precipitation"
+          ],
+          "timezone": "Asia/Kolkata"
+        },
+        "duplicate_timestamps": 0,
+        "variables": {
+          "temperature_2m": {
+            "nulls": 0,
+            "min": 2.4,
+            "max": 46.0,
+            "mean": 25.206,
+            "unit": "\u00b0C"
+          },
+          "relative_humidity_2m": {
+            "nulls": 0,
+            "min": 4.0,
+            "max": 100.0,
+            "mean": 51.851,
+            "unit": "%"
+          },
+          "wind_speed_10m": {
+            "nulls": 0,
+            "min": 0.0,
+            "max": 42.0,
+            "mean": 9.534,
+            "unit": "km/h"
+          },
+          "wind_direction_10m": {
+            "nulls": 0,
+            "min": 1.0,
+            "max": 360.0,
+            "mean": 187.516,
+            "unit": "\u00b0"
+          },
+          "precipitation": {
+            "nulls": 0,
+            "min": 0.0,
+            "max": 24.1,
+            "mean": 0.067,
+            "unit": "mm"
+          }
+        }
+      },
+      "Lucknow": {
+        "requested": [
+          26.8467,
+          80.9462
+        ],
+        "returned": [
+          26.81898,
+          80.93023
+        ],
+        "elevation_m": 117.0,
+        "rows": 52608,
+        "first": "2015-01-01T00:00",
+        "last": "2020-12-31T23:00",
+        "timezone": "Asia/Kolkata",
+        "timezone_abbreviation": "GMT+5:30",
+        "utc_offset_seconds": 19800,
+        "units": {
+          "time": "iso8601",
+          "temperature_2m": "\u00b0C",
+          "relative_humidity_2m": "%",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "\u00b0",
+          "precipitation": "mm"
+        },
+        "request": {
+          "city": "Lucknow",
+          "latitude": 26.8467,
+          "longitude": 80.9462,
+          "start": "2015-01-01",
+          "end": "2020-12-31",
+          "hourly": [
+            "temperature_2m",
+            "relative_humidity_2m",
+            "wind_speed_10m",
+            "wind_direction_10m",
+            "precipitation"
+          ],
+          "timezone": "Asia/Kolkata"
+        },
+        "duplicate_timestamps": 0,
+        "variables": {
+          "temperature_2m": {
+            "nulls": 0,
+            "min": 1.7,
+            "max": 44.8,
+            "mean": 25.072,
+            "unit": "\u00b0C"
+          },
+          "relative_humidity_2m": {
+            "nulls": 0,
+            "min": 7.0,
+            "max": 100.0,
+            "mean": 65.661,
+            "unit": "%"
+          },
+          "wind_speed_10m": {
+            "nulls": 0,
+            "min": 0.0,
+            "max": 39.9,
+            "mean": 9.236,
+            "unit": "km/h"
+          },
+          "wind_direction_10m": {
+            "nulls": 0,
+            "min": 1.0,
+            "max": 360.0,
+            "mean": 200.435,
+            "unit": "\u00b0"
+          },
+          "precipitation": {
+            "nulls": 0,
+            "min": 0.0,
+            "max": 46.6,
+            "mean": 0.125,
+            "unit": "mm"
+          }
+        }
+      }
+    }
+  },
+  "fires": {
+    "status": "OK",
+    "files": 439,
+    "rows": 1427538,
+    "first": "2015-01-01",
+    "last": "2020-12-31",
+    "columns": [
+      "latitude",
+      "longitude",
+      "bright_ti4",
+      "scan",
+      "track",
+      "acq_date",
+      "acq_time",
+      "satellite",
+      "instrument",
+      "confidence",
+      "version",
+      "bright_ti5",
+      "frp",
+      "daynight",
+      "type"
+    ],
+    "distinct_headers": 1,
+    "per_year": {
+      "2015": 189732,
+      "2016": 312051,
+      "2017": 223191,
+      "2018": 246966,
+      "2019": 237512,
+      "2020": 218086
+    },
+    "per_month": {
+      "1": 37999,
+      "2": 55893,
+      "3": 58255,
+      "4": 213227,
+      "5": 330002,
+      "6": 38896,
+      "7": 7065,
+      "8": 3309,
+      "9": 11337,
+      "10": 238822,
+      "11": 368866,
+      "12": 63867
+    },
+    "oct_nov": {
+      "total": 607688,
+      "pct": 42.57,
+      "per_year": {
+        "2015": 94257,
+        "2016": 134345,
+        "2017": 97552,
+        "2018": 92971,
+        "2019": 71471,
+        "2020": 117092
+      },
+      "top_days": {
+        "2016-11-07": 9887,
+        "2016-11-06": 7314,
+        "2020-11-07": 7308,
+        "2019-11-05": 6830,
+        "2016-11-01": 6327
+      }
+    },
+    "confidence": {
+      "N": 1203708,
+      "L": 181136,
+      "H": 42694
+    },
+    "confidence_raw": {
+      "n": 1203708,
+      "l": 181136,
+      "h": 42694
+    },
+    "daynight": {
+      "D": 1166040,
+      "N": 261498
+    },
+    "type": {
+      "0": 1388616,
+      "2": 38643,
+      "3": 279
+    },
+    "field_values": {
+      "satellite": {
+        "N": 1427538
+      },
+      "instrument": {
+        "VIIRS": 1427538
+      },
+      "version": {
+        "2": 1427538
+      }
+    },
+    "pixel_size": {
+      "scan": {
+        "min": 0.32,
+        "median": 0.43,
+        "max": 0.8
+      },
+      "track": {
+        "min": 0.36,
+        "median": 0.44,
+        "max": 0.78
+      }
+    },
+    "frp": {
+      "non_null": 1427538,
+      "min": 0.04,
+      "p25": 2.36,
+      "median": 4.02,
+      "mean": 5.727883341809465,
+      "p75": 6.8,
+      "p95": 15.76,
+      "p99": 31.44,
+      "max": 569.58,
+      "sum": 8176771.13,
+      "zero": 0,
+      "negative": 0
+    },
+    "exact_duplicates": 0,
+    "key_duplicates": 0,
+    "lat_range": [
+      24.0,
+      34.49998
+    ],
+    "lon_range": [
+      70.00001,
+      83.99997
+    ],
+    "outside_bbox": 0,
+    "invalid_dates": 0,
+    "distinct_dates": 2190,
+    "missing_dates": [
+      "2019-07-27",
+      "2019-08-01"
+    ],
+    "invalid_times": 0,
+    "off_chunk_rows": 0,
+    "missing_chunks": [],
+    "missing_days": 0,
+    "overlap_days": 0,
+    "recognised_chunks": 439,
+    "city_300km": {
+      "Delhi": 495434,
+      "Gurugram": 471068,
+      "Amritsar": 800043,
+      "Chandigarh": 766689,
+      "Jaipur": 114571,
+      "Lucknow": 263594
+    },
+    "lat_bands": {
+      "24-26": 175244,
+      "26-28": 118821,
+      "28-30": 352671,
+      "30-32": 654333,
+      "32-34": 118340,
+      "34-34.5": 8129
+    },
+    "total_bytes": 110596331,
+    "corpus_sha256": "4a501c24f7ee1e974b3ebf84fb3bf46be6eda035520d6c54bd1d39960863a851",
+    "hashes_csv": "results/fire_file_hashes.csv",
+    "zero_row_chunks": 0,
+    "unparseable": [],
+    "manifest": {
+      "present": true,
+      "attempts": 439,
+      "non_ok_attempts": 0,
+      "non_ok_chunks": 0,
+      "status_counts": {
+        "ok": 439
+      }
+    }
+  },
+  "totals": {
+    "aqi_rows_all_tables": 3434524,
+    "aqi_csv_bytes": 296546643,
+    "aqi_zip_bytes": 76469579,
+    "weather_bytes": 14206593,
+    "fires_bytes": 110596331,
+    "fire_chunk_files": 439,
+    "raw_bytes_excluding_zip": 421349567
+  }
+}

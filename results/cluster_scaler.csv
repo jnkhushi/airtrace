@@ -1,0 +1,8 @@
+feature,mean,std
+pm25_mean_ugm3,94.84143669,60.52321077
+log_fires_total,3.8212875,1.78101882
+log_fires_upwind,2.62055831,1.70677817
+temperature_mean_c,24.42360245,6.70753848
+rh_mean_pct,61.72572556,15.97149172
+wind_speed_mean_kmh,9.07441464,1.57166498
+precip_sum_mm,62.10617761,93.44112871

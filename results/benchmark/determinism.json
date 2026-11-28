@@ -1,0 +1,495 @@
+{
+  "snapshot": "results\\benchmark\\determinism\\run_2026-11-27_231225",
+  "checked_at": "2026-11-27T23:28:07",
+  "checks": [
+    {
+      "check": "equivalence_all_pass",
+      "ok": true,
+      "detail": "run A 18/18, run B 18/18"
+    },
+    {
+      "check": "equivalence_same_tasks",
+      "ok": true,
+      "detail": "task set differs"
+    },
+    {
+      "check": "equivalence_same_counts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "checkpoint_files",
+      "ok": true,
+      "detail": "36 vs 36 files"
+    },
+    {
+      "check": "checkpoint_values_reproduced",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "format_quality_reproduced",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "format_rows_matched",
+      "ok": true,
+      "detail": "30 matched rows"
+    },
+    {
+      "check": "format_bytes_and_rows_reproduced",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "benchmark_structure_reproduced",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "same_measured_faster_direction",
+      "ok": true,
+      "detail": "A=['pandas', 'pandas', 'pandas', 'pandas'] B=['pandas', 'pandas', 'pandas', 'pandas']"
+    },
+    {
+      "check": "input_rows_reproduced",
+      "ok": true,
+      "detail": "{'fires_all': 1246402, 'aqi_all': 8336, 'weather_all': 315648, 'features_all': 13152, 'forecasting_a_operational': 7819} vs {'fires_all': 1246402, 'aqi_all': 8336, 'weather_all': 315648, 'features_all': 13152, 'forecasting_a_operational': 7819}"
+    },
+    {
+      "check": "earlier_artifacts_unchanged_both",
+      "ok": true,
+      "detail": "A={'files_hashed': 3140, 'changed_files': [], 'unchanged': True} B={'files_hashed': 3140, 'changed_files': [], 'unchanged': True}"
+    },
+    {
+      "check": "config_protocol_reproduced",
+      "ok": true,
+      "detail": "protocol differs"
+    },
+    {
+      "check": "config_slices_reproduced",
+      "ok": true,
+      "detail": "slices differs"
+    },
+    {
+      "check": "config_datasets_reproduced",
+      "ok": true,
+      "detail": "datasets differs"
+    },
+    {
+      "check": "config_format_datasets_reproduced",
+      "ok": true,
+      "detail": "format_datasets differs"
+    },
+    {
+      "check": "timing_table_present",
+      "ok": true,
+      "detail": "50 groups"
+    }
+  ],
+  "failures": [],
+  "timings_run_a_vs_b": [
+    {
+      "experiment": "aggregate",
+      "task": "aqi_city_month",
+      "framework": "pandas",
+      "run_a_median_s": 0.030138000000079046,
+      "run_b_median_s": 0.008616900000561145,
+      "run_b_over_run_a": 0.2859147919748671
+    },
+    {
+      "experiment": "aggregate",
+      "task": "aqi_city_month",
+      "framework": "spark",
+      "run_a_median_s": 0.3823893999997381,
+      "run_b_median_s": 0.18562740000015765,
+      "run_b_over_run_a": 0.48544075751128246
+    },
+    {
+      "experiment": "aggregate",
+      "task": "features_city_month",
+      "framework": "pandas",
+      "run_a_median_s": 0.02032869999857212,
+      "run_b_median_s": 0.009153900000455906,
+      "run_b_over_run_a": 0.45029441140352666
+    },
+    {
+      "experiment": "aggregate",
+      "task": "features_city_month",
+      "framework": "spark",
+      "run_a_median_s": 0.3112230999995518,
+      "run_b_median_s": 0.26612810000005993,
+      "run_b_over_run_a": 0.8551039431213274
+    },
+    {
+      "experiment": "aggregate",
+      "task": "fires_by_date",
+      "framework": "pandas",
+      "run_a_median_s": 0.08517370000117808,
+      "run_b_median_s": 0.04518439999992552,
+      "run_b_over_run_a": 0.5304970900559745
+    },
+    {
+      "experiment": "aggregate",
+      "task": "fires_by_date",
+      "framework": "spark",
+      "run_a_median_s": 0.724139699999796,
+      "run_b_median_s": 0.37292989999878046,
+      "run_b_over_run_a": 0.5149971752672662
+    },
+    {
+      "experiment": "aggregate",
+      "task": "weather_city_day",
+      "framework": "pandas",
+      "run_a_median_s": 0.13335270000061428,
+      "run_b_median_s": 0.053641300000890624,
+      "run_b_over_run_a": 0.4022513230001607
+    },
+    {
+      "experiment": "aggregate",
+      "task": "weather_city_day",
+      "framework": "spark",
+      "run_a_median_s": 0.8428344000003563,
+      "run_b_median_s": 0.25603159999991476,
+      "run_b_over_run_a": 0.3037745018473457
+    },
+    {
+      "experiment": "csv_vs_parquet",
+      "task": "aqi_all_csv_read",
+      "framework": "pandas",
+      "run_a_median_s": 0.020972599999367958,
+      "run_b_median_s": 0.014112199998635333,
+      "run_b_over_run_a": 0.6728874817171274
+    },
+    {
+      "experiment": "csv_vs_parquet",
+      "task": "aqi_all_csv_read",
+      "framework": "spark",
+      "run_a_median_s": 0.15200050000021292,
+      "run_b_median_s": 0.10701289999997243,
+      "run_b_over_run_a": 0.7040299209530398
+    },
+    {
+      "experiment": "csv_vs_parquet",
+      "task": "aqi_all_csv_write",
+      "framework": "pandas",
+      "run_a_median_s": 0.09756840000045486,
+      "run_b_median_s": 0.08772169999974722,
+      "run_b_over_run_a": 0.8990790050809305
+    },
+    {
+      "experiment": "csv_vs_parquet",
+      "task": "aqi_all_csv_write",
+      "framework": "spark",
+      "run_a_median_s": 0.6182153999998263,
+      "run_b_median_s": 0.3482036999994307,
+      "run_b_over_run_a": 0.5632400939858964
+    },
+    {
+      "experiment": "csv_vs_parquet",
+      "task": "aqi_all_parquet_read",
+      "framework": "pandas",
+      "run_a_median_s": 0.01532760000009148,
+      "run_b_median_s": 0.009849300000496441,
+      "run_b_over_run_a": 0.6425859234607935
+    },
+    {
+      "experiment": "csv_vs_parquet",
+      "task": "aqi_all_parquet_read",
+      "framework": "spark",
+      "run_a_median_s": 0.28626339999937045,
+      "run_b_median_s": 0.14205789999869012,
+      "run_b_over_run_a": 0.496248909217883
+    },
+    {
+      "experiment": "csv_vs_parquet",
+      "task": "aqi_all_parquet_write",
+      "framework": "pandas",
+      "run_a_median_s": 0.041686799999297364,
+      "run_b_median_s": 0.01829109999926004,
+      "run_b_over_run_a": 0.4387743842071912
+    },
+    {
+      "experiment": "csv_vs_parquet",
+      "task": "aqi_all_parquet_write",
+      "framework": "spark",
+      "run_a_median_s": 0.5600711000006413,
+      "run_b_median_s": 0.3540863000016543,
+      "run_b_over_run_a": 0.632216695346803
+    },
+    {
+      "experiment": "csv_vs_parquet",
+      "task": "features_all_csv_read",
+      "framework": "pandas",
+      "run_a_median_s": 0.07812159999957657,
+      "run_b_median_s": 0.05511130000013509,
+      "run_b_over_run_a": 0.7054553414220113
+    },
+    {
+      "experiment": "csv_vs_parquet",
+      "task": "features_all_csv_read",
+      "framework": "spark",
+      "run_a_median_s": 0.4749082999987877,
+      "run_b_median_s": 0.1403710000013234,
+      "run_b_over_run_a": 0.2955749562635181
+    },
+    {
+      "experiment": "csv_vs_parquet",
+      "task": "features_all_csv_write",
+      "framework": "pandas",
+      "run_a_median_s": 0.5009322000005341,
+      "run_b_median_s": 0.3257114999996702,
+      "run_b_over_run_a": 0.6502107470817866
+    },
+    {
+      "experiment": "csv_vs_parquet",
+      "task": "features_all_csv_write",
+      "framework": "spark",
+      "run_a_median_s": 0.9139223000001948,
+      "run_b_median_s": 0.44719009999971604,
+      "run_b_over_run_a": 0.4893086644232455
+    },
+    {
+      "experiment": "csv_vs_parquet",
+      "task": "features_all_parquet_read",
+      "framework": "pandas",
+      "run_a_median_s": 0.01565640000080748,
+      "run_b_median_s": 0.012643399999433313,
+      "run_b_over_run_a": 0.8075547379206733
+    },
+    {
+      "experiment": "csv_vs_parquet",
+      "task": "features_all_parquet_read",
+      "framework": "spark",
+      "run_a_median_s": 0.34261590000096476,
+      "run_b_median_s": 0.14161030000104802,
+      "run_b_over_run_a": 0.4133208645618877
+    },
+    {
+      "experiment": "csv_vs_parquet",
+      "task": "features_all_parquet_write",
+      "framework": "pandas",
+      "run_a_median_s": 0.12080229999992298,
+      "run_b_median_s": 0.055218399998921086,
+      "run_b_over_run_a": 0.4570972572455681
+    },
+    {
+      "experiment": "csv_vs_parquet",
+      "task": "features_all_parquet_write",
+      "framework": "spark",
+      "run_a_median_s": 0.6307400000005146,
+      "run_b_median_s": 0.4971826000000874,
+      "run_b_over_run_a": 0.7882528458630843
+    },
+    {
+      "experiment": "csv_vs_parquet",
+      "task": "fires_2019_csv_read",
+      "framework": "pandas",
+      "run_a_median_s": 0.5019070999987889,
+      "run_b_median_s": 0.30193559999861463,
+      "run_b_over_run_a": 0.6015766662781682
+    },
+    {
+      "experiment": "csv_vs_parquet",
+      "task": "fires_2019_csv_read",
+      "framework": "spark",
+      "run_a_median_s": 0.7402051999997639,
+      "run_b_median_s": 0.3476393000000826,
+      "run_b_over_run_a": 0.4696526044402194
+    },
+    {
+      "experiment": "csv_vs_parquet",
+      "task": "fires_2019_csv_write",
+      "framework": "pandas",
+      "run_a_median_s": 2.511404999999286,
+      "run_b_median_s": 2.433291100000133,
+      "run_b_over_run_a": 0.968896334920423
+    },
+    {
+      "experiment": "csv_vs_parquet",
+      "task": "fires_2019_csv_write",
+      "framework": "spark",
+      "run_a_median_s": 1.537676100000681,
+      "run_b_median_s": 1.5327429000008124,
+      "run_b_over_run_a": 0.9967917820925575
+    },
+    {
+      "experiment": "csv_vs_parquet",
+      "task": "fires_2019_parquet_read",
+      "framework": "pandas",
+      "run_a_median_s": 0.08520130000033532,
+      "run_b_median_s": 0.05249560000083875,
+      "run_b_over_run_a": 0.6161361387752551
+    },
+    {
+      "experiment": "csv_vs_parquet",
+      "task": "fires_2019_parquet_read",
+      "framework": "spark",
+      "run_a_median_s": 0.35730230000081065,
+      "run_b_median_s": 0.1573767999998381,
+      "run_b_over_run_a": 0.4404584017496698
+    },
+    {
+      "experiment": "csv_vs_parquet",
+      "task": "fires_2019_parquet_write",
+      "framework": "pandas",
+      "run_a_median_s": 0.2132562999995571,
+      "run_b_median_s": 0.2697833999991417,
+      "run_b_over_run_a": 1.2650664951033195
+    },
+    {
+      "experiment": "csv_vs_parquet",
+      "task": "fires_2019_parquet_write",
+      "framework": "spark",
+      "run_a_median_s": 1.6435794000008173,
+      "run_b_median_s": 1.1087544000001799,
+      "run_b_over_run_a": 0.6745974061244796
+    },
+    {
+      "experiment": "filter",
+      "task": "features_winter_exceedance",
+      "framework": "pandas",
+      "run_a_median_s": 0.005672400000548805,
+      "run_b_median_s": 0.0016876000008778647,
+      "run_b_over_run_a": 0.2975107539515177
+    },
+    {
+      "experiment": "filter",
+      "task": "features_winter_exceedance",
+      "framework": "spark",
+      "run_a_median_s": 0.1742149999990943,
+      "run_b_median_s": 0.12991150000016205,
+      "run_b_over_run_a": 0.7456964096136236
+    },
+    {
+      "experiment": "filter",
+      "task": "fires_2019_frp_ge_1",
+      "framework": "pandas",
+      "run_a_median_s": 0.08202799999889976,
+      "run_b_median_s": 0.04261899999983143,
+      "run_b_over_run_a": 0.5195664894963071
+    },
+    {
+      "experiment": "filter",
+      "task": "fires_2019_frp_ge_1",
+      "framework": "spark",
+      "run_a_median_s": 0.3598003000006429,
+      "run_b_median_s": 0.18487379999896802,
+      "run_b_over_run_a": 0.5138233625670621
+    },
+    {
+      "experiment": "join",
+      "task": "weather_aqi_inner",
+      "framework": "pandas",
+      "run_a_median_s": 0.017305100000157836,
+      "run_b_median_s": 0.01060939999842958,
+      "run_b_over_run_a": 0.6130793811265358
+    },
+    {
+      "experiment": "join",
+      "task": "weather_aqi_inner",
+      "framework": "spark",
+      "run_a_median_s": 0.3597507999984373,
+      "run_b_median_s": 0.16109580000011192,
+      "run_b_over_run_a": 0.4477983092763427
+    },
+    {
+      "experiment": "partitioned",
+      "task": "features_csv_read",
+      "framework": "pandas",
+      "run_a_median_s": 0.0869247999999061,
+      "run_b_median_s": 0.0511304999999993,
+      "run_b_over_run_a": 0.588215330953359
+    },
+    {
+      "experiment": "partitioned",
+      "task": "features_csv_read",
+      "framework": "spark",
+      "run_a_median_s": 0.27076170000145794,
+      "run_b_median_s": 0.143357199998718,
+      "run_b_over_run_a": 0.5294589301143628
+    },
+    {
+      "experiment": "partitioned",
+      "task": "features_read",
+      "framework": "pandas",
+      "run_a_median_s": 0.01744429999962449,
+      "run_b_median_s": 0.00853120000101626,
+      "run_b_over_run_a": 0.4890537310869398
+    },
+    {
+      "experiment": "partitioned",
+      "task": "features_read",
+      "framework": "spark",
+      "run_a_median_s": 0.3415130000012141,
+      "run_b_median_s": 0.20129559999986668,
+      "run_b_over_run_a": 0.5894229502219566
+    },
+    {
+      "experiment": "partitioned",
+      "task": "features_read_unpartitioned",
+      "framework": "pandas",
+      "run_a_median_s": 0.011388900000383728,
+      "run_b_median_s": 0.005795099999886588,
+      "run_b_over_run_a": 0.508837552326505
+    },
+    {
+      "experiment": "partitioned",
+      "task": "features_read_unpartitioned",
+      "framework": "spark",
+      "run_a_median_s": 0.3418245000011666,
+      "run_b_median_s": 0.12636139999995066,
+      "run_b_over_run_a": 0.36966747555988355
+    },
+    {
+      "experiment": "partitioned",
+      "task": "features_write",
+      "framework": "spark",
+      "run_a_median_s": 2.3538735000001907,
+      "run_b_median_s": 1.4014968999999837,
+      "run_b_over_run_a": 0.5954002625883975
+    },
+    {
+      "experiment": "partitioned",
+      "task": "features_write_unpartitioned",
+      "framework": "spark",
+      "run_a_median_s": 1.2039292000008572,
+      "run_b_median_s": 0.44167120000020077,
+      "run_b_over_run_a": 0.3668581175702743
+    },
+    {
+      "experiment": "read",
+      "task": "read_all_columns",
+      "framework": "pandas",
+      "run_a_median_s": 0.05200010000044131,
+      "run_b_median_s": 0.03358049999951618,
+      "run_b_over_run_a": 0.6457776042590532
+    },
+    {
+      "experiment": "read",
+      "task": "read_all_columns",
+      "framework": "spark",
+      "run_a_median_s": 0.44988179999927524,
+      "run_b_median_s": 0.3768793999988702,
+      "run_b_over_run_a": 0.8377298214763909
+    },
+    {
+      "experiment": "scaling",
+      "task": "fires_to_city_day",
+      "framework": "pandas",
+      "run_a_median_s": 0.4624180000009801,
+      "run_b_median_s": 0.33461650000026566,
+      "run_b_over_run_a": 0.723623431612862
+    },
+    {
+      "experiment": "scaling",
+      "task": "fires_to_city_day",
+      "framework": "spark",
+      "run_a_median_s": 7.7878553999998985,
+      "run_b_median_s": 5.273369000000457,
+      "run_b_over_run_a": 0.6771272358241944
+    }
+  ],
+  "note": "Timings vary with cache/JVM/background load; equality is required only for data, outputs, sizes and conclusions."
+}

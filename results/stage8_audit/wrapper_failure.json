@@ -1,0 +1,96 @@
+{
+  "stage": 8,
+  "component": "verifier evidence wrapper",
+  "status": "RECOVERED",
+  "failure": "The wrapper scanned results/stage8_audit recursively and moved duplicate audit copies into nested generated_backups paths before failing. No analytical source, raw data, processed table, model or approved result was intentionally changed.",
+  "canonical_audit_copies_repaired": [
+    "results/stage4_clustering_validation.json.__previous-20261127-221655",
+    "results/stage4_correlation_validation.json.__previous-20261127-221540",
+    "results/stage4_regression_validation.json.__previous-20261127-221545",
+    "results/stage4_validation.json.__previous-20261127-221528"
+  ],
+  "misplaced_duplicate_files_preserved": [
+    {
+      "from": "results/stage8_audit/generated_backups/stage3/results/stage8_audit/generated_backups/stage2/results/stage8_audit/canonical_validation_backup/results/stage4_clustering_validation.json.__previous-20261127-221655",
+      "to": "results/stage8_audit/wrapper_failure_artifacts/001_stage4_clustering_validation.json.__previous-20261127-221655"
+    },
+    {
+      "from": "results/stage8_audit/generated_backups/stage3/results/stage8_audit/generated_backups/stage2/results/stage8_audit/canonical_validation_backup/results/stage4_correlation_validation.json.__previous-20261127-221540",
+      "to": "results/stage8_audit/wrapper_failure_artifacts/002_stage4_correlation_validation.json.__previous-20261127-221540"
+    },
+    {
+      "from": "results/stage8_audit/generated_backups/stage3/results/stage8_audit/generated_backups/stage2/results/stage8_audit/canonical_validation_backup/results/stage4_regression_validation.json.__previous-20261127-221545",
+      "to": "results/stage8_audit/wrapper_failure_artifacts/003_stage4_regression_validation.json.__previous-20261127-221545"
+    },
+    {
+      "from": "results/stage8_audit/generated_backups/stage3/results/stage8_audit/generated_backups/stage2/results/stage8_audit/canonical_validation_backup/results/stage4_validation.json.__previous-20261127-221528",
+      "to": "results/stage8_audit/wrapper_failure_artifacts/004_stage4_validation.json.__previous-20261127-221528"
+    },
+    {
+      "from": "results/stage8_audit/generated_backups/stage3/results/stage8_audit/generated_backups/stage2/results/stage8_audit/fresh_records/stage2/results/stage4_clustering_validation.json.__previous-20261127-221655",
+      "to": "results/stage8_audit/wrapper_failure_artifacts/005_stage4_clustering_validation.json.__previous-20261127-221655"
+    },
+    {
+      "from": "results/stage8_audit/generated_backups/stage3/results/stage8_audit/generated_backups/stage2/results/stage8_audit/fresh_records/stage2/results/stage4_correlation_validation.json.__previous-20261127-221540",
+      "to": "results/stage8_audit/wrapper_failure_artifacts/006_stage4_correlation_validation.json.__previous-20261127-221540"
+    },
+    {
+      "from": "results/stage8_audit/generated_backups/stage3/results/stage8_audit/generated_backups/stage2/results/stage8_audit/fresh_records/stage2/results/stage4_regression_validation.json.__previous-20261127-221545",
+      "to": "results/stage8_audit/wrapper_failure_artifacts/007_stage4_regression_validation.json.__previous-20261127-221545"
+    },
+    {
+      "from": "results/stage8_audit/generated_backups/stage3/results/stage8_audit/generated_backups/stage2/results/stage8_audit/fresh_records/stage2/results/stage4_validation.json.__previous-20261127-221528",
+      "to": "results/stage8_audit/wrapper_failure_artifacts/008_stage4_validation.json.__previous-20261127-221528"
+    },
+    {
+      "from": "results/stage8_audit/generated_backups/stage4/results/stage8_audit/fresh_records/stage4/results/stage4_clustering_validation.json.__previous-20261127-221655",
+      "to": "results/stage8_audit/wrapper_failure_artifacts/009_stage4_clustering_validation.json.__previous-20261127-221655"
+    },
+    {
+      "from": "results/stage8_audit/generated_backups/stage4/results/stage8_audit/fresh_records/stage4/results/stage4_correlation_validation.json.__previous-20261127-221540",
+      "to": "results/stage8_audit/wrapper_failure_artifacts/010_stage4_correlation_validation.json.__previous-20261127-221540"
+    },
+    {
+      "from": "results/stage8_audit/generated_backups/stage4/results/stage8_audit/fresh_records/stage4/results/stage4_regression_validation.json.__previous-20261127-221545",
+      "to": "results/stage8_audit/wrapper_failure_artifacts/011_stage4_regression_validation.json.__previous-20261127-221545"
+    },
+    {
+      "from": "results/stage8_audit/generated_backups/stage4/results/stage8_audit/fresh_records/stage4/results/stage4_validation.json.__previous-20261127-221528",
+      "to": "results/stage8_audit/wrapper_failure_artifacts/012_stage4_validation.json.__previous-20261127-221528"
+    },
+    {
+      "from": "results/stage8_audit/generated_backups/stage4/results/stage8_audit/fresh_records/stage4/results/stage4_validation.json.__previous-20261128-030154",
+      "to": "results/stage8_audit/wrapper_failure_artifacts/013_stage4_validation.json.__previous-20261128-030154"
+    },
+    {
+      "from": "results/stage8_audit/generated_backups/stage4/results/stage8_audit/generated_backups/stage3/results/stage8_audit/fresh_records/stage3/results/stage4_clustering_validation.json.__previous-20261127-221655",
+      "to": "results/stage8_audit/wrapper_failure_artifacts/014_stage4_clustering_validation.json.__previous-20261127-221655"
+    },
+    {
+      "from": "results/stage8_audit/generated_backups/stage4/results/stage8_audit/generated_backups/stage3/results/stage8_audit/fresh_records/stage3/results/stage4_correlation_validation.json.__previous-20261127-221540",
+      "to": "results/stage8_audit/wrapper_failure_artifacts/015_stage4_correlation_validation.json.__previous-20261127-221540"
+    },
+    {
+      "from": "results/stage8_audit/generated_backups/stage4/results/stage8_audit/generated_backups/stage3/results/stage8_audit/fresh_records/stage3/results/stage4_regression_validation.json.__previous-20261127-221545",
+      "to": "results/stage8_audit/wrapper_failure_artifacts/016_stage4_regression_validation.json.__previous-20261127-221545"
+    },
+    {
+      "from": "results/stage8_audit/generated_backups/stage4/results/stage8_audit/generated_backups/stage3/results/stage8_audit/fresh_records/stage3/results/stage4_validation.json.__previous-20261127-221528",
+      "to": "results/stage8_audit/wrapper_failure_artifacts/017_stage4_validation.json.__previous-20261127-221528"
+    }
+  ],
+  "project_restore_exit_code": 0,
+  "integrity_compare_exit_code": 1,
+  "stage4_verifier_exit_code": 0,
+  "stage4_checks": "23/23",
+  "audit_utility_exclusion_fix": {
+    "stage": 8,
+    "adjusted_at": "2026-11-27T21:34:15.311428+00:00",
+    "path": "scripts/stage8_integrity.py",
+    "before_sha256": "dad320a97090f66bc8b2522bdc106a468f24445cc97caae2d0a6b5e0ed714e9f",
+    "after_sha256": "b9dc00194737d9d2295f1b0727bc946a59e8598b1324b7a9cd503f49df52e7a9",
+    "reason": "Correct the Stage 8 audit utility so its own evidence directory is excluded from inventory. This file was created during Stage 8; no pre-existing project file or analytical artifact was rebased.",
+    "pre_existing_files_rebased": 0
+  },
+  "integrity_compare_exit_code_after_fix": 0
+}

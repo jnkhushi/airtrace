@@ -1,0 +1,4 @@
+cluster,label,Delhi,Gurugram,Amritsar,Chandigarh,Jaipur,Lucknow,n_months
+0,monsoon: low pollution,17,12,7,1,9,18,64
+1,"pre-monsoon: warm, dry, high fire",22,17,11,3,15,19,87
+2,"winter: severe pollution, high fire",27,20,19,5,12,25,108

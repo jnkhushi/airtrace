@@ -1,0 +1,81 @@
+{
+  "stage": 8,
+  "compared_at": "2026-11-27T22:13:08.829698+00:00",
+  "baseline": "pre_audit_hashes.json",
+  "baseline_file_count": 5688,
+  "current_file_count": 5689,
+  "status": "PASS",
+  "protected_ok": true,
+  "documentation_changes_allowed": [
+    {
+      "path": "docs/DATA_DICTIONARY.md",
+      "category": "documentation",
+      "before_sha256": "c909f1372beb4a093457514706ad64366a7e05beaecfa68bb023bc8412b190b4",
+      "after_sha256": "0c4edce27c667a10e6a4bd1cced9dfdeae378ac1bebaf68d573690aca315d736"
+    },
+    {
+      "path": "docs/DATASET_CATALOG.md",
+      "category": "documentation",
+      "before_sha256": "1e1833ece9b38ea6d20ed31f762c91893034dedc570b7928cf235518572a83c2",
+      "after_sha256": "b2431cdd5fddd5dcae4cc532a530a669b119c7c917f2757ea279d6dc9ebfa84a"
+    },
+    {
+      "path": "docs/DATASET_METHODOLOGY.md",
+      "category": "documentation",
+      "before_sha256": "d10548ba52c9b28f22cfc5482d1b8ae9cb6dde920ebb84e25b407d62e9584566",
+      "after_sha256": "1a3acc2f49964ad9118f8435e70c0ec14b8d8d15070bf7709dd0844aed08a8ef"
+    },
+    {
+      "path": "docs/DATASET_VIVA_QA.md",
+      "category": "documentation",
+      "before_sha256": "1c09f67938de8ef47ba3f9a18003c685c51f87465a798536919657b0e9dacc1e",
+      "after_sha256": "530c6a3dec7d2603dfdd594e7a5072338b353aaed636d5e24215442ec259e01f"
+    },
+    {
+      "path": "docs/DECISIONS.md",
+      "category": "documentation",
+      "before_sha256": "b8d314c4954f5c97ef2c5c24f327c9eb7ac66622c95ac6be38d265978444ea0c",
+      "after_sha256": "0636e41375ee0ebe830a2bcc0e71223e44ae8bc30954bbc59ae8edde789019be"
+    },
+    {
+      "path": "docs/ENVIRONMENT_SETUP.md",
+      "category": "documentation",
+      "before_sha256": "c32c08c59785764b0ef7e6bff28cb850e0fa37a03dccbc8c618fd29f4b6ceb8e",
+      "after_sha256": "339d4136fbffcc537aa23cb0cb7a4896e7eb1f93569b618020c9b78747a77405"
+    },
+    {
+      "path": "docs/FIRMS_DOWNLOAD.md",
+      "category": "documentation",
+      "before_sha256": "b6d9e56d3f9754cd3fd7d053f2ebab0f3f69a8ce5ec3c8ad7d4d3eea1fd3878d",
+      "after_sha256": "2570aa3a7189283eaebcb77971cc6886c09885abda0a72625e6d4b7e5674315e"
+    },
+    {
+      "path": "docs/LIMITATIONS.md",
+      "category": "documentation",
+      "before_sha256": "f23908920fe2a11edd9725f9d60e5aaf0394d4b4b04d0e1f2a646d51dd3bfb04",
+      "after_sha256": "18df5d8e862068966fdcf4646c274a9a098d93358339bd558d86606e077bbf42"
+    },
+    {
+      "path": "docs/PROGRESS.md",
+      "category": "documentation",
+      "before_sha256": "dcbcbe8c7c152c931aaf7f5004916988a03d6f61914daa77dba34c6bf330c49d",
+      "after_sha256": "93b2b4d07541a5e41ae7a2b728ba5a67dff94b22bac685d9a6bfc5aaf40498d1"
+    },
+    {
+      "path": "README.md",
+      "category": "documentation",
+      "before_sha256": "8c6c229555bb8e2c968f2289345cb834d54aebd1ffe9e052b0a59303e45844b7",
+      "after_sha256": "9e48b6f10787e55f7939ef1b4cfa2d145513edee6f6af59f73215281921eb734"
+    }
+  ],
+  "documentation_missing": [],
+  "documentation_additions_allowed": [
+    {
+      "path": "docs/RESULTS_SUMMARY.md",
+      "category": "documentation"
+    }
+  ],
+  "protected_changes": [],
+  "protected_missing": [],
+  "unexpected_additions": []
+}

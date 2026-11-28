@@ -1,0 +1,97 @@
+{
+  "stage": "stage4_checkpoint2_correlation",
+  "checks": [
+    {
+      "check": "metrics section stage4_analysis.stage4_correlation present",
+      "ok": true,
+      "detail": "sections=['stage4_descriptive', 'stage4_correlation']"
+    },
+    {
+      "check": "Stage 3 verification still all_passed",
+      "ok": true,
+      "detail": "all_passed=True, checks=48"
+    },
+    {
+      "check": "Stage 2 tables unchanged since Stage 3",
+      "ok": true,
+      "detail": {
+        "fires": true,
+        "aqi": true,
+        "weather": true
+      }
+    },
+    {
+      "check": "Stage 3 feature tables unchanged since checkpoint 1",
+      "ok": true,
+      "detail": "5 tables, changed=[]"
+    },
+    {
+      "check": "feature rows / cities",
+      "ok": true,
+      "detail": "13,152 rows, 6 cities"
+    },
+    {
+      "check": "daily grid is contiguous per city (row shift == date shift)",
+      "ok": true,
+      "detail": "bad cities=[]"
+    },
+    {
+      "check": "72 per-city cells match a date-join recomputation (r, n, CI, p)",
+      "ok": true,
+      "detail": "worst |dr|=4.87e-07 at Amritsar|total|0; problems=[]"
+    },
+    {
+      "check": "lag k is fires(t-k), not future fires(t+k)",
+      "ok": true,
+      "detail": "3 cells; mismatches=[]"
+    },
+    {
+      "check": "stored `_lag1..3` columns equal the date-shifted counts",
+      "ok": true,
+      "detail": {
+        "fires_total_300km_lag1": 0,
+        "fires_total_300km_lag2": 0,
+        "fires_total_300km_lag3": 0,
+        "fires_upwind_300km_lag1": 0,
+        "fires_upwind_300km_lag2": 0,
+        "fires_upwind_300km_lag3": 0
+      }
+    },
+    {
+      "check": "12 pooled demeaned values match an independent loop",
+      "ok": true,
+      "detail": "worst |dr|=4.64e-07; problems=[]"
+    },
+    {
+      "check": "correlation_summary.csv matches the per-city table",
+      "ok": true,
+      "detail": "problems at lags []"
+    },
+    {
+      "check": "lag-curve figures are real PNGs recorded in metrics",
+      "ok": true,
+      "detail": "2 figures, bad=[]"
+    },
+    {
+      "check": "metrics records lag direction, completeness and pooling method",
+      "ok": true,
+      "detail": {
+        "lag_direction": "lag k pairs PM2.5 on date t with the fir",
+        "completeness": "pairwise complete observations per cell;"
+      }
+    },
+    {
+      "check": "metrics per-city / pooled / comparison row counts",
+      "ok": true,
+      "detail": "72 / 12 / 6"
+    },
+    {
+      "check": "metrics per-city r equals the CSV",
+      "ok": true,
+      "detail": "0 differences"
+    }
+  ],
+  "passed": 15,
+  "failed": 0,
+  "all_passed": true
+}

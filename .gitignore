@@ -1,0 +1,72 @@
+# Data placeholders and generated datasets
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/benchmark/
+data/_smoke_pq/
+models/
+
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Logs, temporary files and backups
+logs/
+*.log
+*.tmp
+*.part
+*.bak
+*.swp
+*~
+*__previous-*
+results/__pre_stage5_verifier_backup/
+results/stage7_snapshots/
+results/benchmark/determinism/
+results/stage8_audit/canonical_validation_backup/
+results/stage8_audit/fresh_records/
+results/stage8_audit/generated_backups/
+results/stage8_audit/logs/
+results/stage8_audit/tmp/
+results/stage8_audit/wrapper_failure_artifacts/
+results/stage8_audit/pre_audit_hashes.json
+results/release_audit/
+
+# Canonical files with machine-specific path metadata; public copies are sanitized
+results/metrics.json
+results/prescriptive_summary.json
+results/benchmark/config.json
+results/benchmark/environment.json
+results/benchmark/summary.json
+results/benchmark/verification.json
+results/forecasting/evaluation_summary.json
+results/stage8_audit/final_quality_checks.json
+
+# Spark and metastore
+spark-warehouse/
+metastore_db/
+derby.log
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini

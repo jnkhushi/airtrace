@@ -1,0 +1,965 @@
+{
+  "verified_at": "2026-11-27T23:27:43",
+  "runtime_seconds": 15.49131800000032,
+  "checks_total": 189,
+  "checks_passed": 189,
+  "checks_failed": 0,
+  "failures": [],
+  "input_rows": {
+    "fires_all": 1246402,
+    "aqi_all": 8336,
+    "weather_all": 315648,
+    "features_all": 13152,
+    "forecasting_a_operational": 7819
+  },
+  "raw_timing_rows": 344,
+  "aggregated_rows": 70,
+  "notes": "Independent: no imports from src; expected numbers recomputed from Parquet",
+  "checks": [
+    {
+      "check": "earlier_hashes_before_after_equal",
+      "ok": true,
+      "details": "3140 vs 3140 files"
+    },
+    {
+      "check": "earlier_hashes_current_equal_before",
+      "ok": true,
+      "details": "current 3140 files; changed=[]"
+    },
+    {
+      "check": "earlier_artifacts_count",
+      "ok": true,
+      "details": "3140 files hashed"
+    },
+    {
+      "check": "raw_dir_hashed",
+      "ok": true,
+      "details": "raw data present"
+    },
+    {
+      "check": "processed_dir_hashed",
+      "ok": true,
+      "details": "processed Parquet present"
+    },
+    {
+      "check": "input_rows_fires_all",
+      "ok": true,
+      "details": "1246402 on disk, expected 1246402"
+    },
+    {
+      "check": "summary_input_rows_fires_all",
+      "ok": true,
+      "details": "summary=1246402"
+    },
+    {
+      "check": "input_rows_aqi_all",
+      "ok": true,
+      "details": "8336 on disk, expected 8336"
+    },
+    {
+      "check": "summary_input_rows_aqi_all",
+      "ok": true,
+      "details": "summary=8336"
+    },
+    {
+      "check": "input_rows_weather_all",
+      "ok": true,
+      "details": "315648 on disk, expected 315648"
+    },
+    {
+      "check": "summary_input_rows_weather_all",
+      "ok": true,
+      "details": "summary=315648"
+    },
+    {
+      "check": "input_rows_features_all",
+      "ok": true,
+      "details": "13152 on disk, expected 13152"
+    },
+    {
+      "check": "summary_input_rows_features_all",
+      "ok": true,
+      "details": "summary=13152"
+    },
+    {
+      "check": "input_rows_forecasting_a_operational",
+      "ok": true,
+      "details": "7819 on disk, expected 7819"
+    },
+    {
+      "check": "summary_input_rows_forecasting_a_operational",
+      "ok": true,
+      "details": "summary=7819"
+    },
+    {
+      "check": "input_counts_match_summary",
+      "ok": true,
+      "details": "{'fires_all': 1246402, 'aqi_all': 8336, 'weather_all': 315648, 'features_all': 13152, 'forecasting_a_operational': 7819}"
+    },
+    {
+      "check": "repetition_protocol",
+      "ok": true,
+      "details": ""
+    },
+    {
+      "check": "aggregated_statistics",
+      "ok": true,
+      "details": ""
+    },
+    {
+      "check": "aggregated_rows_present",
+      "ok": true,
+      "details": "70 aggregated rows"
+    },
+    {
+      "check": "checkpoint_matches_recomputation_scaling_1y",
+      "ok": true,
+      "details": ""
+    },
+    {
+      "check": "checkpoint_matches_recomputation_scaling_3y",
+      "ok": true,
+      "details": ""
+    },
+    {
+      "check": "checkpoint_matches_recomputation_scaling_5y",
+      "ok": true,
+      "details": ""
+    },
+    {
+      "check": "checkpoint_matches_recomputation_scaling_6y",
+      "ok": true,
+      "details": ""
+    },
+    {
+      "check": "checkpoint_matches_recomputation_agg_fires_by_date",
+      "ok": true,
+      "details": ""
+    },
+    {
+      "check": "checkpoint_matches_recomputation_agg_aqi_city_month",
+      "ok": true,
+      "details": ""
+    },
+    {
+      "check": "checkpoint_matches_recomputation_agg_weather_city_day",
+      "ok": true,
+      "details": ""
+    },
+    {
+      "check": "checkpoint_matches_recomputation_agg_features_city_month",
+      "ok": true,
+      "details": ""
+    },
+    {
+      "check": "checkpoint_matches_recomputation_filter_fires_2019",
+      "ok": true,
+      "details": ""
+    },
+    {
+      "check": "checkpoint_matches_recomputation_filter_features_winter",
+      "ok": true,
+      "details": ""
+    },
+    {
+      "check": "checkpoint_matches_recomputation_join_weather_aqi",
+      "ok": true,
+      "details": ""
+    },
+    {
+      "check": "equivalence_rows",
+      "ok": true,
+      "details": "18 pairs"
+    },
+    {
+      "check": "equivalence_all_pass",
+      "ok": true,
+      "details": "18/18"
+    },
+    {
+      "check": "equivalence_tasks_complete",
+      "ok": true,
+      "details": "missing=[]"
+    },
+    {
+      "check": "format_scalar_fires_2019_csv_pandas",
+      "ok": true,
+      "details": "diff=0.0"
+    },
+    {
+      "check": "format_scalar_fires_2019_csv_spark",
+      "ok": true,
+      "details": "diff=3.026798367500305e-09"
+    },
+    {
+      "check": "format_scalar_fires_2019_parquet_pandas",
+      "ok": true,
+      "details": "diff=0.0"
+    },
+    {
+      "check": "format_scalar_fires_2019_parquet_spark",
+      "ok": true,
+      "details": "diff=5.820766091346741e-09"
+    },
+    {
+      "check": "quality_row_fires_2019",
+      "ok": true,
+      "details": "1 rows"
+    },
+    {
+      "check": "quality_recompute_fires_2019",
+      "ok": true,
+      "details": "{}"
+    },
+    {
+      "check": "rows_preserved_fires_2019",
+      "ok": true,
+      "details": "202466/202466"
+    },
+    {
+      "check": "format_scalar_aqi_all_csv_pandas",
+      "ok": true,
+      "details": "diff=0.0"
+    },
+    {
+      "check": "format_scalar_aqi_all_csv_spark",
+      "ok": true,
+      "details": "diff=3.026798367500305e-09"
+    },
+    {
+      "check": "format_scalar_aqi_all_parquet_pandas",
+      "ok": true,
+      "details": "diff=0.0"
+    },
+    {
+      "check": "format_scalar_aqi_all_parquet_spark",
+      "ok": true,
+      "details": "diff=3.026798367500305e-09"
+    },
+    {
+      "check": "quality_row_aqi_all",
+      "ok": true,
+      "details": "1 rows"
+    },
+    {
+      "check": "quality_recompute_aqi_all",
+      "ok": true,
+      "details": "{}"
+    },
+    {
+      "check": "rows_preserved_aqi_all",
+      "ok": true,
+      "details": "8336/8336"
+    },
+    {
+      "check": "format_scalar_features_all_csv_pandas",
+      "ok": true,
+      "details": "diff=0.0"
+    },
+    {
+      "check": "format_scalar_features_all_csv_spark",
+      "ok": true,
+      "details": "diff=2.7939677238464355e-09"
+    },
+    {
+      "check": "format_scalar_features_all_parquet_pandas",
+      "ok": true,
+      "details": "diff=0.0"
+    },
+    {
+      "check": "format_scalar_features_all_parquet_spark",
+      "ok": true,
+      "details": "diff=3.026798367500305e-09"
+    },
+    {
+      "check": "quality_row_features_all",
+      "ok": true,
+      "details": "1 rows"
+    },
+    {
+      "check": "quality_recompute_features_all",
+      "ok": true,
+      "details": "{}"
+    },
+    {
+      "check": "rows_preserved_features_all",
+      "ok": true,
+      "details": "13152/13152"
+    },
+    {
+      "check": "quality_rows",
+      "ok": true,
+      "details": "3 datasets"
+    },
+    {
+      "check": "parquet_timestamp_microseconds",
+      "ok": true,
+      "details": "nanos would break Spark"
+    },
+    {
+      "check": "format_table_rows",
+      "ok": true,
+      "details": "30 rows"
+    },
+    {
+      "check": "format_table_single_rows",
+      "ok": true,
+      "details": "18 rows"
+    },
+    {
+      "check": "format_bytes_fires_2019_csv_pandas",
+      "ok": true,
+      "details": "table=26396763 disk median=26396763"
+    },
+    {
+      "check": "format_write_rows_fires_2019_csv_pandas",
+      "ok": true,
+      "details": "table=202466"
+    },
+    {
+      "check": "format_read_median_fires_2019_csv_pandas",
+      "ok": true,
+      "details": "table=0.30193559999861463"
+    },
+    {
+      "check": "format_write_median_fires_2019_csv_pandas",
+      "ok": true,
+      "details": "table=2.433291100000133"
+    },
+    {
+      "check": "format_bytes_fires_2019_csv_pandas",
+      "ok": true,
+      "details": "table=26396763 disk median=26396763"
+    },
+    {
+      "check": "format_write_rows_fires_2019_csv_pandas",
+      "ok": true,
+      "details": "table=202466"
+    },
+    {
+      "check": "format_read_median_fires_2019_csv_spark",
+      "ok": true,
+      "details": "table=0.3476393000000826"
+    },
+    {
+      "check": "format_write_median_fires_2019_csv_pandas",
+      "ok": true,
+      "details": "table=2.433291100000133"
+    },
+    {
+      "check": "format_bytes_fires_2019_csv_spark",
+      "ok": true,
+      "details": "table=26396763 disk median=26396763"
+    },
+    {
+      "check": "format_write_rows_fires_2019_csv_spark",
+      "ok": true,
+      "details": "table=202466"
+    },
+    {
+      "check": "format_write_median_fires_2019_csv_spark",
+      "ok": true,
+      "details": "table=1.5327429000008124"
+    },
+    {
+      "check": "format_bytes_fires_2019_parquet_pandas",
+      "ok": true,
+      "details": "table=6128974 disk median=6128974"
+    },
+    {
+      "check": "format_write_rows_fires_2019_parquet_pandas",
+      "ok": true,
+      "details": "table=202466"
+    },
+    {
+      "check": "format_read_median_fires_2019_parquet_pandas",
+      "ok": true,
+      "details": "table=0.05249560000083875"
+    },
+    {
+      "check": "format_write_median_fires_2019_parquet_pandas",
+      "ok": true,
+      "details": "table=0.2697833999991417"
+    },
+    {
+      "check": "format_bytes_fires_2019_parquet_pandas",
+      "ok": true,
+      "details": "table=6128974 disk median=6128974"
+    },
+    {
+      "check": "format_write_rows_fires_2019_parquet_pandas",
+      "ok": true,
+      "details": "table=202466"
+    },
+    {
+      "check": "format_read_median_fires_2019_parquet_spark",
+      "ok": true,
+      "details": "table=0.1573767999998381"
+    },
+    {
+      "check": "format_write_median_fires_2019_parquet_pandas",
+      "ok": true,
+      "details": "table=0.2697833999991417"
+    },
+    {
+      "check": "format_bytes_fires_2019_parquet_spark",
+      "ok": true,
+      "details": "table=5756338 disk median=5756338"
+    },
+    {
+      "check": "format_write_rows_fires_2019_parquet_spark",
+      "ok": true,
+      "details": "table=202466"
+    },
+    {
+      "check": "format_write_median_fires_2019_parquet_spark",
+      "ok": true,
+      "details": "table=1.1087544000001799"
+    },
+    {
+      "check": "format_bytes_aqi_all_csv_pandas",
+      "ok": true,
+      "details": "table=894395 disk median=894395"
+    },
+    {
+      "check": "format_write_rows_aqi_all_csv_pandas",
+      "ok": true,
+      "details": "table=8336"
+    },
+    {
+      "check": "format_read_median_aqi_all_csv_pandas",
+      "ok": true,
+      "details": "table=0.014112199998635333"
+    },
+    {
+      "check": "format_write_median_aqi_all_csv_pandas",
+      "ok": true,
+      "details": "table=0.08772169999974722"
+    },
+    {
+      "check": "format_bytes_aqi_all_csv_pandas",
+      "ok": true,
+      "details": "table=894395 disk median=894395"
+    },
+    {
+      "check": "format_write_rows_aqi_all_csv_pandas",
+      "ok": true,
+      "details": "table=8336"
+    },
+    {
+      "check": "format_read_median_aqi_all_csv_spark",
+      "ok": true,
+      "details": "table=0.10701289999997243"
+    },
+    {
+      "check": "format_write_median_aqi_all_csv_pandas",
+      "ok": true,
+      "details": "table=0.08772169999974722"
+    },
+    {
+      "check": "format_bytes_aqi_all_csv_spark",
+      "ok": true,
+      "details": "table=894395 disk median=894395"
+    },
+    {
+      "check": "format_write_rows_aqi_all_csv_spark",
+      "ok": true,
+      "details": "table=8336"
+    },
+    {
+      "check": "format_write_median_aqi_all_csv_spark",
+      "ok": true,
+      "details": "table=0.3482036999994307"
+    },
+    {
+      "check": "format_bytes_aqi_all_parquet_pandas",
+      "ok": true,
+      "details": "table=355392 disk median=355392"
+    },
+    {
+      "check": "format_write_rows_aqi_all_parquet_pandas",
+      "ok": true,
+      "details": "table=8336"
+    },
+    {
+      "check": "format_read_median_aqi_all_parquet_pandas",
+      "ok": true,
+      "details": "table=0.009849300000496441"
+    },
+    {
+      "check": "format_write_median_aqi_all_parquet_pandas",
+      "ok": true,
+      "details": "table=0.01829109999926004"
+    },
+    {
+      "check": "format_bytes_aqi_all_parquet_pandas",
+      "ok": true,
+      "details": "table=355392 disk median=355392"
+    },
+    {
+      "check": "format_write_rows_aqi_all_parquet_pandas",
+      "ok": true,
+      "details": "table=8336"
+    },
+    {
+      "check": "format_read_median_aqi_all_parquet_spark",
+      "ok": true,
+      "details": "table=0.14205789999869012"
+    },
+    {
+      "check": "format_write_median_aqi_all_parquet_pandas",
+      "ok": true,
+      "details": "table=0.01829109999926004"
+    },
+    {
+      "check": "format_bytes_aqi_all_parquet_spark",
+      "ok": true,
+      "details": "table=344414 disk median=344414"
+    },
+    {
+      "check": "format_write_rows_aqi_all_parquet_spark",
+      "ok": true,
+      "details": "table=8336"
+    },
+    {
+      "check": "format_write_median_aqi_all_parquet_spark",
+      "ok": true,
+      "details": "table=0.3540863000016543"
+    },
+    {
+      "check": "format_bytes_features_all_csv_pandas",
+      "ok": true,
+      "details": "table=4688941 disk median=4688941"
+    },
+    {
+      "check": "format_write_rows_features_all_csv_pandas",
+      "ok": true,
+      "details": "table=13152"
+    },
+    {
+      "check": "format_read_median_features_all_csv_pandas",
+      "ok": true,
+      "details": "table=0.05511130000013509"
+    },
+    {
+      "check": "format_write_median_features_all_csv_pandas",
+      "ok": true,
+      "details": "table=0.3257114999996702"
+    },
+    {
+      "check": "format_bytes_features_all_csv_pandas",
+      "ok": true,
+      "details": "table=4688941 disk median=4688941"
+    },
+    {
+      "check": "format_write_rows_features_all_csv_pandas",
+      "ok": true,
+      "details": "table=13152"
+    },
+    {
+      "check": "format_read_median_features_all_csv_spark",
+      "ok": true,
+      "details": "table=0.1403710000013234"
+    },
+    {
+      "check": "format_write_median_features_all_csv_pandas",
+      "ok": true,
+      "details": "table=0.3257114999996702"
+    },
+    {
+      "check": "format_bytes_features_all_csv_spark",
+      "ok": true,
+      "details": "table=4688934 disk median=4688934"
+    },
+    {
+      "check": "format_write_rows_features_all_csv_spark",
+      "ok": true,
+      "details": "table=13152"
+    },
+    {
+      "check": "format_write_median_features_all_csv_spark",
+      "ok": true,
+      "details": "table=0.44719009999971604"
+    },
+    {
+      "check": "format_bytes_features_all_parquet_pandas",
+      "ok": true,
+      "details": "table=1810634 disk median=1810634"
+    },
+    {
+      "check": "format_write_rows_features_all_parquet_pandas",
+      "ok": true,
+      "details": "table=13152"
+    },
+    {
+      "check": "format_read_median_features_all_parquet_pandas",
+      "ok": true,
+      "details": "table=0.012643399999433313"
+    },
+    {
+      "check": "format_write_median_features_all_parquet_pandas",
+      "ok": true,
+      "details": "table=0.055218399998921086"
+    },
+    {
+      "check": "format_bytes_features_all_parquet_pandas",
+      "ok": true,
+      "details": "table=1810634 disk median=1810634"
+    },
+    {
+      "check": "format_write_rows_features_all_parquet_pandas",
+      "ok": true,
+      "details": "table=13152"
+    },
+    {
+      "check": "format_read_median_features_all_parquet_spark",
+      "ok": true,
+      "details": "table=0.14161030000104802"
+    },
+    {
+      "check": "format_write_median_features_all_parquet_pandas",
+      "ok": true,
+      "details": "table=0.055218399998921086"
+    },
+    {
+      "check": "format_bytes_features_all_parquet_spark",
+      "ok": true,
+      "details": "table=1652934 disk median=1652934"
+    },
+    {
+      "check": "format_write_rows_features_all_parquet_spark",
+      "ok": true,
+      "details": "table=13152"
+    },
+    {
+      "check": "format_write_median_features_all_parquet_spark",
+      "ok": true,
+      "details": "table=0.4971826000000874"
+    },
+    {
+      "check": "format_partition_rows",
+      "ok": true,
+      "details": "12 rows"
+    },
+    {
+      "check": "partition_bytes_partitioned_parquet_pandas_all",
+      "ok": true,
+      "details": "table=2266071 disk=2266071"
+    },
+    {
+      "check": "partition_bytes_unpartitioned_parquet_pandas_all",
+      "ok": true,
+      "details": "table=1652934 disk=1652934"
+    },
+    {
+      "check": "partition_bytes_single_csv_pandas_all",
+      "ok": true,
+      "details": "table=4688941 disk=4688941"
+    },
+    {
+      "check": "partition_bytes_partitioned_parquet_spark_all",
+      "ok": true,
+      "details": "table=2266071 disk=2266071"
+    },
+    {
+      "check": "partition_bytes_unpartitioned_parquet_spark_all",
+      "ok": true,
+      "details": "table=1652934 disk=1652934"
+    },
+    {
+      "check": "partition_bytes_single_csv_spark_all",
+      "ok": true,
+      "details": "table=4688941 disk=4688941"
+    },
+    {
+      "check": "partition_bytes_partitioned_parquet_pandas_Delhi",
+      "ok": true,
+      "details": "table=2266071 disk=2266071"
+    },
+    {
+      "check": "partition_bytes_unpartitioned_parquet_pandas_Delhi",
+      "ok": true,
+      "details": "table=1652934 disk=1652934"
+    },
+    {
+      "check": "partition_bytes_single_csv_pandas_Delhi",
+      "ok": true,
+      "details": "table=4688941 disk=4688941"
+    },
+    {
+      "check": "partition_bytes_partitioned_parquet_spark_Delhi",
+      "ok": true,
+      "details": "table=2266071 disk=2266071"
+    },
+    {
+      "check": "partition_bytes_unpartitioned_parquet_spark_Delhi",
+      "ok": true,
+      "details": "table=1652934 disk=1652934"
+    },
+    {
+      "check": "partition_bytes_single_csv_spark_Delhi",
+      "ok": true,
+      "details": "table=4688941 disk=4688941"
+    },
+    {
+      "check": "partition_median_partitioned_parquet_pandas_all",
+      "ok": true,
+      "details": "rows=1"
+    },
+    {
+      "check": "partition_median_unpartitioned_parquet_pandas_all",
+      "ok": true,
+      "details": "rows=1"
+    },
+    {
+      "check": "partition_median_single_csv_pandas_all",
+      "ok": true,
+      "details": "rows=1"
+    },
+    {
+      "check": "partition_median_partitioned_parquet_spark_all",
+      "ok": true,
+      "details": "rows=1"
+    },
+    {
+      "check": "partition_median_unpartitioned_parquet_spark_all",
+      "ok": true,
+      "details": "rows=1"
+    },
+    {
+      "check": "partition_median_single_csv_spark_all",
+      "ok": true,
+      "details": "rows=1"
+    },
+    {
+      "check": "partition_median_partitioned_parquet_pandas_Delhi",
+      "ok": true,
+      "details": "rows=1"
+    },
+    {
+      "check": "partition_median_unpartitioned_parquet_pandas_Delhi",
+      "ok": true,
+      "details": "rows=1"
+    },
+    {
+      "check": "partition_median_single_csv_pandas_Delhi",
+      "ok": true,
+      "details": "rows=1"
+    },
+    {
+      "check": "partition_median_partitioned_parquet_spark_Delhi",
+      "ok": true,
+      "details": "rows=1"
+    },
+    {
+      "check": "partition_median_unpartitioned_parquet_spark_Delhi",
+      "ok": true,
+      "details": "rows=1"
+    },
+    {
+      "check": "partition_median_single_csv_spark_Delhi",
+      "ok": true,
+      "details": "rows=1"
+    },
+    {
+      "check": "partitioned_city_folders",
+      "ok": true,
+      "details": "['City=Amritsar', 'City=Chandigarh', 'City=Delhi', 'City=Gurugram', 'City=Jaipur', 'City=Lucknow']"
+    },
+    {
+      "check": "checkpoint_matches_recomputation_partition_features_delhi",
+      "ok": true,
+      "details": ""
+    },
+    {
+      "check": "partition_delhi_rows",
+      "ok": true,
+      "details": "2192 rows"
+    },
+    {
+      "check": "benchmark_rows",
+      "ok": true,
+      "details": "4 rows"
+    },
+    {
+      "check": "benchmark_mirror_equal",
+      "ok": true,
+      "details": ""
+    },
+    {
+      "check": "benchmark_arithmetic",
+      "ok": true,
+      "details": ""
+    },
+    {
+      "check": "benchmark_fire_rows",
+      "ok": true,
+      "details": "{1: 166491, 3: 638216, 5: 1057316, 6: 1246260}"
+    },
+    {
+      "check": "summary_scaling_rows",
+      "ok": true,
+      "details": "4"
+    },
+    {
+      "check": "summary_ratios_present",
+      "ok": true,
+      "details": "[0.0634540272, 0.1220137288, 0.1681970595, 0.2054407603]"
+    },
+    {
+      "check": "summary_equivalence",
+      "ok": true,
+      "details": "{'pairs': 18, 'passed': 18, 'failed_tasks': []}"
+    },
+    {
+      "check": "summary_earlier_unchanged",
+      "ok": true,
+      "details": "{'files_hashed': 3140, 'changed_files': [], 'unchanged': True}"
+    },
+    {
+      "check": "summary_caveats",
+      "ok": true,
+      "details": "8 caveats"
+    },
+    {
+      "check": "figures_present",
+      "ok": true,
+      "details": "5 figures"
+    },
+    {
+      "check": "figure_stage6_benchmark_time_vs_size.png",
+      "ok": true,
+      "details": "<PROJECT_ROOT>\\results\\figures\\stage6_benchmark_time_vs_size.png"
+    },
+    {
+      "check": "figure_stage6_benchmark_read_times.png",
+      "ok": true,
+      "details": "<PROJECT_ROOT>\\results\\figures\\stage6_benchmark_read_times.png"
+    },
+    {
+      "check": "figure_stage6_benchmark_operations.png",
+      "ok": true,
+      "details": "<PROJECT_ROOT>\\results\\figures\\stage6_benchmark_operations.png"
+    },
+    {
+      "check": "figure_stage6_benchmark_csv_vs_parquet_size.png",
+      "ok": true,
+      "details": "<PROJECT_ROOT>\\results\\figures\\stage6_benchmark_csv_vs_parquet_size.png"
+    },
+    {
+      "check": "figure_stage6_benchmark_csv_vs_parquet_read.png",
+      "ok": true,
+      "details": "<PROJECT_ROOT>\\results\\figures\\stage6_benchmark_csv_vs_parquet_read.png"
+    },
+    {
+      "check": "python_version",
+      "ok": true,
+      "details": "3.14.6"
+    },
+    {
+      "check": "pandas_version",
+      "ok": true,
+      "details": "3.1.1"
+    },
+    {
+      "check": "numpy_version",
+      "ok": true,
+      "details": "2.5.4"
+    },
+    {
+      "check": "pyarrow_version",
+      "ok": true,
+      "details": "26.0.1"
+    },
+    {
+      "check": "pyspark_version",
+      "ok": true,
+      "details": "4.3.0"
+    },
+    {
+      "check": "spark_master_local",
+      "ok": true,
+      "details": "local[4]"
+    },
+    {
+      "check": "spark_parallelism",
+      "ok": true,
+      "details": "4"
+    },
+    {
+      "check": "java_available",
+      "ok": true,
+      "details": "openjdk version \"25.0.5.0.2\" 2026-10-22 LTS\nOpenJDK Runtime Environment Microsof"
+    },
+    {
+      "check": "cpu_logical",
+      "ok": true,
+      "details": "8"
+    },
+    {
+      "check": "ram_positive",
+      "ok": true,
+      "details": "{'total_phys_bytes': 8316030976, 'avail_phys_bytes': 1120444416}"
+    },
+    {
+      "check": "no_psutil_claim",
+      "ok": true,
+      "details": "memory measured with pandas/JVM counters"
+    },
+    {
+      "check": "config_reps",
+      "ok": true,
+      "details": "3"
+    },
+    {
+      "check": "config_slices",
+      "ok": true,
+      "details": ""
+    },
+    {
+      "check": "memory_rows",
+      "ok": true,
+      "details": "24 rows"
+    },
+    {
+      "check": "memory_positive",
+      "ok": true,
+      "details": "all memory values > 0"
+    },
+    {
+      "check": "memory_frameworks",
+      "ok": true,
+      "details": "['pandas', 'spark']"
+    },
+    {
+      "check": "memory_has_deep_bytes",
+      "ok": true,
+      "details": "deep_bytes"
+    },
+    {
+      "check": "memory_has_jvm_heap_used_bytes",
+      "ok": true,
+      "details": "jvm_heap_used_bytes"
+    },
+    {
+      "check": "producer_log",
+      "ok": true,
+      "details": "<PROJECT_ROOT>\\results\\benchmark\\logs\\benchmark.log"
+    },
+    {
+      "check": "no_cluster_claim",
+      "ok": true,
+      "details": "caveat mentions cluster-scale limit"
+    },
+    {
+      "check": "local_mode_recorded",
+      "ok": true,
+      "details": "local[4] recorded"
+    },
+    {
+      "check": "paths_under_project",
+      "ok": true,
+      "details": "all benchmark paths in project"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# Python 3.10+ (verified on 3.14.6, Windows 11, Java 25)
+pyspark==4.3.0
+pandas==3.1.1
+numpy==2.5.4
+pyarrow==26.0.1
+matplotlib==3.11.2
+plotly==7.1.0
+streamlit==1.67.0
+pydeck==0.9.3
+requests==2.34.2

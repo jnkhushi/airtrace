@@ -1,0 +1,187 @@
+{
+  "stage": 7,
+  "validated_at": "2026-11-27T21:04:42.321106+00:00",
+  "runtime_seconds": 19.929,
+  "python": "3.14.6",
+  "streamlit": "1.67.0",
+  "status": "PASS",
+  "passed": 12,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "dashboard_sources_exist",
+      "status": "PASS",
+      "seconds": 0.001,
+      "detail": {
+        "required_paths": 43,
+        "missing": []
+      }
+    },
+    {
+      "name": "processed_and_result_schemas",
+      "status": "PASS",
+      "seconds": 0.157,
+      "detail": {
+        "fires": 18,
+        "aqi": 18,
+        "weather": 15,
+        "features": 45,
+        "prediction_tables": 6
+      }
+    },
+    {
+      "name": "pm25_missingness_and_aqi_equivalence",
+      "status": "PASS",
+      "seconds": 0.157,
+      "detail": {
+        "feature_rows": 13152,
+        "pm25_null_city_days": 5229,
+        "pm25_zero_city_days": 0,
+        "aqi_equivalence": true
+      }
+    },
+    {
+      "name": "fire_arrow_query_and_city_disk",
+      "status": "PASS",
+      "seconds": 0.407,
+      "detail": {
+        "study_window_rows": 68737,
+        "delhi_disk_rows": 32076,
+        "confidence_classes": [
+          "H",
+          "N"
+        ]
+      }
+    },
+    {
+      "name": "upwind_reconstruction_matches_stage3",
+      "status": "PASS",
+      "seconds": 7.466,
+      "detail": {
+        "city_days_checked": 30,
+        "zero_detection_days_checked": 6,
+        "all_match_stage3": true
+      }
+    },
+    {
+      "name": "stored_predictions_equal_saved_metrics",
+      "status": "PASS",
+      "seconds": 0.143,
+      "detail": {
+        "tables_checked": 6,
+        "test_rows": {
+          "scenario_a_operational": 3011,
+          "scenario_a_after_publication": 3015,
+          "scenario_b_operational": 3011,
+          "scenario_b_after_publication": 3015,
+          "scenario_b_operational_type0": 3011,
+          "scenario_b_after_publication_type0": 3015
+        },
+        "max_mae_delta": 4.4112769614912395e-07
+      }
+    },
+    {
+      "name": "benchmark_tables_equal_saved_results",
+      "status": "PASS",
+      "seconds": 0.012,
+      "detail": {
+        "scaling_slices": 4,
+        "equivalence_pairs": 18,
+        "spark_master": "local[4]"
+      }
+    },
+    {
+      "name": "dashboard_is_read_only_and_spark_free",
+      "status": "PASS",
+      "seconds": 0.056,
+      "detail": {
+        "python_files_checked": 17,
+        "spark_or_model_loading_imports": 0,
+        "project_write_calls": 0
+      }
+    },
+    {
+      "name": "all_eight_pages_apptest",
+      "status": "PASS",
+      "seconds": 2.702,
+      "detail": {
+        "1. Project Overview": {
+          "plots": 2,
+          "tables": 0
+        },
+        "2. Fire Activity Explorer": {
+          "plots": 4,
+          "tables": 0
+        },
+        "3. Air Quality Analysis": {
+          "plots": 6,
+          "tables": 1
+        },
+        "4. Upwind Fire Explorer": {
+          "plots": 2,
+          "tables": 1
+        },
+        "5. Clustering and Seasonal Patterns": {
+          "plots": 6,
+          "tables": 1
+        },
+        "6. Prescriptive Insights": {
+          "plots": 2,
+          "tables": 19
+        },
+        "7. Next-Day PM2.5 Prediction": {
+          "plots": 4,
+          "tables": 2
+        },
+        "8. Spark vs Pandas Benchmark": {
+          "plots": 4,
+          "tables": 4
+        }
+      }
+    },
+    {
+      "name": "filters_and_empty_states_apptest",
+      "status": "PASS",
+      "seconds": 2.68,
+      "detail": {
+        "filter_cases": [
+          "fire_empty_and_city",
+          "aqi_empty_and_missing",
+          "upwind_zero_detection",
+          "cluster_empty",
+          "prescriptive_empty",
+          "prediction_empty_and_scenario_b",
+          "benchmark_task"
+        ]
+      }
+    },
+    {
+      "name": "browser_screenshots_present",
+      "status": "PASS",
+      "seconds": 0.005,
+      "detail": {
+        "screenshots": {
+          "01_overview.png": 211750,
+          "02_fire_activity.png": 249836,
+          "03_air_quality.png": 230837,
+          "04_upwind.png": 202713,
+          "05_clusters.png": 134775,
+          "06_prescriptive.png": 118063,
+          "07_prediction.png": 161560,
+          "08_benchmark.png": 137433
+        }
+      }
+    },
+    {
+      "name": "preserved_stage1_to_stage6_hashes",
+      "status": "PASS",
+      "seconds": 6.143,
+      "detail": {
+        "files_checked": 5292,
+        "changed": [],
+        "missing": [],
+        "captured_at": "2026-11-27T18:30:12+00:00"
+      }
+    }
+  ]
+}

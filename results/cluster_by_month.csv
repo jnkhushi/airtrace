@@ -1,0 +1,4 @@
+cluster,label,Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec,n_months
+0,monsoon: low pollution,0,0,5,1,0,2,19,19,18,0,0,0,64
+1,"pre-monsoon: warm, dry, high fire",0,1,13,24,24,23,0,0,0,2,0,0,87
+2,"winter: severe pollution, high fire",22,20,5,0,0,0,0,0,1,18,21,21,108

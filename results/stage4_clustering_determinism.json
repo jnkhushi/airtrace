@@ -1,0 +1,58 @@
+{
+  "results/city_month_clusters.csv": {
+    "sha256": "5231d148569b4adaa31ec630d9c8df9a90029acabe036876981f188f56177a38",
+    "bytes": 52783
+  },
+  "results/cluster_k_selection.csv": {
+    "sha256": "e368f33b715a9048c9c5aab3d01028e16aef6fbb2c7a54f476c5d7640afeb17b",
+    "bytes": 394
+  },
+  "results/cluster_scaler.csv": {
+    "sha256": "b72d6398733d73b6573d71c2e4744e28b911d7e57eede60ac5b8077dec435350",
+    "bytes": 298
+  },
+  "results/cluster_profiles.csv": {
+    "sha256": "e93463bc08646730df5b39e2eb3c3ba1c1a875260ceea8febfb744f24273e318",
+    "bytes": 743
+  },
+  "results/cluster_by_city.csv": {
+    "sha256": "9583755799a42aebed724a5ea7557d5b5b8e765f2772b0fa5e6c94c9f699e239",
+    "bytes": 239
+  },
+  "results/cluster_by_month.csv": {
+    "sha256": "e892d2b92692b9dd7de47728ad0ac6fcd7135d8cbf4eba2c4e66dd0e87ad3a5e",
+    "bytes": 272
+  },
+  "results/cluster_by_year.csv": {
+    "sha256": "c1355ecafcb6921e7b8a37c5bec8c11324a73a4727ea728e0e15601f8d716f2d",
+    "bytes": 218
+  },
+  "results/cluster_sensitivity.csv": {
+    "sha256": "f94feda91e968add980b2727dd2cd6d3504f11edc161373ea0ff1af653d4b655",
+    "bytes": 847
+  },
+  "results/cluster_anomaly_profiles.csv": {
+    "sha256": "35e18110ea226e2fd17a5f507dcce6b3afcd2587db357f0db918be0e837fc722",
+    "bytes": 641
+  },
+  "results/cluster_excluded_city_months.csv": {
+    "sha256": "9127e9eba557a27a9a4dbacd67f3c80849084d27324e0a7e5157b9b686d3d42a",
+    "bytes": 10202
+  },
+  "results/figures/stage4_cluster_k_selection.png": {
+    "sha256": "1b6ef4410d016c71174c066109ab47501a1111163b43568329210f5bab424b08",
+    "bytes": 88411
+  },
+  "results/figures/stage4_cluster_profiles.png": {
+    "sha256": "ed597202de0044c8f5b2258faaf9f97eb44be21b6ad71d6d82437530c581951c",
+    "bytes": 75786
+  },
+  "results/figures/stage4_cluster_scatter.png": {
+    "sha256": "b548a7114bb7d8f5924d0214596db1fe74a27a725eb0dcf4d82113dcb56d4389",
+    "bytes": 88694
+  },
+  "results/figures/stage4_cluster_composition.png": {
+    "sha256": "0f298d38687be341a7cdec0c1ee9aaed26968267d68cb10ed72c228e8775fff2",
+    "bytes": 64703
+  }
+}

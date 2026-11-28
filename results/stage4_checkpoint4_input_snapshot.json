@@ -1,0 +1,93 @@
+{
+  "files": {
+    "results\\monthly_pm25.csv": {
+      "sha256": "0ba2c6a085785149042ccbf95d364c41bf4fbb5d5ef6a67a978458de2c026016",
+      "bytes": 3142
+    },
+    "results\\monthly_fires.csv": {
+      "sha256": "33c5c2fcd528153ec87c662a42c7a1731ccd1bfa198ffc7ae4ad3ad868285739",
+      "bytes": 2919
+    },
+    "results\\yearly_fires_pm25.csv": {
+      "sha256": "8ae1cea918eef73510f6e81224c2907d72ab8fddf7f6a5200d4262a125a5fdd3",
+      "bytes": 1614
+    },
+    "results\\city_pm25_summary.csv": {
+      "sha256": "c52f0caaeab836d5af049fdd37b01b6fcd0b347dabc801c3dfdc9d85ff19357b",
+      "bytes": 1572
+    },
+    "results\\stage4_validation.json": {
+      "sha256": "fbfbcd4913923ec425dae6bad263dc8b839e412dd762d144a4a93a9761c43508",
+      "bytes": 5046
+    },
+    "results\\figures\\stage4_monthly_fires.png": {
+      "sha256": "72eb214237ec54b1f27133979189e755bcbfb83ca465388f8a405128224ecdad",
+      "bytes": 168782
+    },
+    "results\\figures\\stage4_monthly_pm25_by_city.png": {
+      "sha256": "13a290d2a469c2e6b6752cd781e54307e4083e50515354dcdd56c93085b369d5",
+      "bytes": 124675
+    },
+    "results\\figures\\stage4_pm25_timeseries.png": {
+      "sha256": "15dc7088e3b035121a3b0402df9a4d4cf20272d38e85ef7c220f3355b8ded2af",
+      "bytes": 191520
+    },
+    "results\\figures\\stage4_city_month_pm25_heatmap.png": {
+      "sha256": "7923ab5fa50df7db5dc06a601d1428baa6e98729b73d32e3f23295fb5197b469",
+      "bytes": 73361
+    },
+    "results\\correlation_by_city.csv": {
+      "sha256": "60dcf2f3d7028ba279ba1589b6e75f9dee3abec9849ff02526fc7a4f633eae70",
+      "bytes": 4265
+    },
+    "results\\correlation_pooled.csv": {
+      "sha256": "9ecea04c2ca67573a54c679f9dd93109c09aa9200b6fb53e867ee55e77481cbf",
+      "bytes": 717
+    },
+    "results\\correlation_summary.csv": {
+      "sha256": "3ae95ac03f1374233db2a04a13434cf423b290f8942b586bd0a7ef1826f70f0e",
+      "bytes": 489
+    },
+    "results\\figures\\stage4_lag_curves_by_city.png": {
+      "sha256": "fe1cb75c7fc341543081cd216207336400b3d98bf7428c047b74473e3b78b5e5",
+      "bytes": 105414
+    },
+    "results\\figures\\stage4_lag_curves_pooled.png": {
+      "sha256": "89ad417cfb66d3fa47c4d82bfa70da785d7f54247865e74905bb5373cf033734",
+      "bytes": 41967
+    },
+    "results\\stage4_correlation_validation.json": {
+      "sha256": "97fc392d6c303693e467d1500d1f9e48657be4286cc80e53f2c4047246a225f7",
+      "bytes": 2719
+    },
+    "results\\regression_models.csv": {
+      "sha256": "4d5047659494edf940a1e356f198ad20079c96179e888fb17fb94438d5dadf0d",
+      "bytes": 5428
+    },
+    "results\\regression_coefficients.csv": {
+      "sha256": "efc41a300990edd0baab4f30baa1f280b80cef5aaafa03b835bf2a23c579a361",
+      "bytes": 47934
+    },
+    "results\\regression_comparison.csv": {
+      "sha256": "43f1e6950d0e5e7b34122fe50aa24f02cfe8142ac5017da61c0cd0ad2ada2a7b",
+      "bytes": 828
+    },
+    "results\\figures\\stage4_regression_r2_by_spec.png": {
+      "sha256": "2a9fd643c960c5ed9005a071c4da13efa25ae4ee0daaece23876ed7457b09634",
+      "bytes": 65343
+    },
+    "results\\figures\\stage4_regression_residuals.png": {
+      "sha256": "e0add439974dc07e02b710bb98f87e435e85d9703bd7541af6cff9093bdc180a",
+      "bytes": 163966
+    },
+    "results\\stage4_regression_validation.json": {
+      "sha256": "4d17cefc231ebb126bd42a652c76f240572fd75cd4603ec598945120b769b1ac",
+      "bytes": 4527
+    }
+  },
+  "metrics_sections": {
+    "stage4_descriptive": "008427bba312f0cc3c0e9abf23171afb1fa20406d65bd5dbdbcd41eea78ba3bc",
+    "stage4_correlation": "1d4162701c41cd13f0d954661f0c620db56f6af5de3a245a2cff45bdfe424870",
+    "stage4_regression": "da666a72e89cd53096e73d18697b0be069a1950edbf164a18e0635ebbc47f0d2"
+  }
+}

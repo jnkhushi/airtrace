@@ -1,0 +1,94 @@
+{
+  "created_at": "2026-11-27T23:14:01",
+  "project_root": "<PROJECT_ROOT>",
+  "protocol": {
+    "reps": 3,
+    "warmups": 1,
+    "cold_definition": "first read in this process; OS page cache is not purged (no admin)",
+    "cache_rule": "scalability reads from Parquet in both frameworks; only pure-compute and write tasks use in-memory/cached inputs",
+    "spark_master": "local[4]",
+    "spark_shuffle_partitions": 8,
+    "spark_driver_memory": "4g",
+    "radius_km": 300.0,
+    "earth_radius_km": 6371.0088,
+    "pm25_standard_24h_ugm3": 60.0,
+    "cities": {
+      "Delhi": [
+        28.6139,
+        77.209
+      ],
+      "Gurugram": [
+        28.4595,
+        77.0266
+      ],
+      "Amritsar": [
+        31.634,
+        74.8723
+      ],
+      "Chandigarh": [
+        30.7333,
+        76.7794
+      ],
+      "Jaipur": [
+        26.9124,
+        75.7873
+      ],
+      "Lucknow": [
+        26.8467,
+        80.9462
+      ]
+    },
+    "format_parquet_timestamp_precision": "microseconds; Spark 4.3 cannot read TIMESTAMP(NANOS)",
+    "equivalence_atol": 1e-06,
+    "equivalence_rtol": 1e-09
+  },
+  "slices": [
+    {
+      "years": 1,
+      "start": "2015-01-01",
+      "end": "2015-12-31"
+    },
+    {
+      "years": 3,
+      "start": "2015-01-01",
+      "end": "2017-12-31"
+    },
+    {
+      "years": 5,
+      "start": "2015-01-01",
+      "end": "2019-12-31"
+    },
+    {
+      "years": 6,
+      "start": "2015-01-01",
+      "end": "2020-12-31"
+    }
+  ],
+  "datasets": {
+    "fires_all": "<PROJECT_ROOT>\\data\\processed\\fires",
+    "aqi_all": "<PROJECT_ROOT>\\data\\processed\\aqi",
+    "weather_all": "<PROJECT_ROOT>\\data\\processed\\weather",
+    "features_all": "<PROJECT_ROOT>\\data\\processed\\features\\city_daily_features_all_types",
+    "forecasting_a_operational": "<PROJECT_ROOT>\\data\\processed\\forecasting\\scenario_a_operational"
+  },
+  "format_datasets": [
+    "fires_2019",
+    "aqi_all",
+    "features_all"
+  ],
+  "paths": {
+    "benchmark_data": "<PROJECT_ROOT>\\data\\benchmark",
+    "benchmark_results": "<PROJECT_ROOT>\\results\\benchmark",
+    "checkpoints": "<PROJECT_ROOT>\\data\\benchmark\\checkpoints",
+    "formats": "<PROJECT_ROOT>\\data\\benchmark\\formats",
+    "spark_formats": "<PROJECT_ROOT>\\data\\benchmark\\formats_spark",
+    "benchmark_csv": "<PROJECT_ROOT>\\results\\benchmark.csv",
+    "figures": "<PROJECT_ROOT>\\results\\figures"
+  },
+  "known_limits": [
+    "local[4] single machine; no cluster or distributed-memory claim",
+    "Spark write sizes exclude _SUCCESS and .crc files; single-table writes are coalesced(1)",
+    "CSV reads use an explicit schema derived from Parquet; CSV alone does not store dtypes",
+    "timings are wall-clock and vary with OS cache, background load and JVM warm-up"
+  ]
+}

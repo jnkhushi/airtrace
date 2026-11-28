@@ -1,0 +1,287 @@
+{
+  "checks": [
+    {
+      "check": "haversine 1 degree of longitude on the equator",
+      "ok": true,
+      "detail": "111.19508023 km (expected 111.19508023 = 2*pi*R/360)"
+    },
+    {
+      "check": "haversine is symmetric (Delhi <-> Amritsar)",
+      "ok": true,
+      "detail": "404.050590 km"
+    },
+    {
+      "check": "Spark haversine matches the Python reference (4 city pairs)",
+      "ok": true,
+      "detail": "max |diff| within 1e-6 km; mismatches=[]"
+    },
+    {
+      "check": "Spark bearing matches the Python reference (4 city pairs)",
+      "ok": true,
+      "detail": "mismatches=[]"
+    },
+    {
+      "check": "cardinal bearings (N=0, E=90, S=180, W=270)",
+      "ok": true,
+      "detail": {
+        "north": 0.0,
+        "east": 90.0,
+        "south": 180.0,
+        "west": 270.0,
+        "dateline_east": 90.0
+      }
+    },
+    {
+      "check": "circular difference uses the short arc (350/10 = 20, not 340)",
+      "ok": true,
+      "detail": {
+        "350.0/10.0": 20.0,
+        "10.0/350.0": 20.0,
+        "0.0/180.0": 180.0,
+        "359.0/1.0": 2.0,
+        "0.0/45.0": 45.0,
+        "0.0/45.0001": 45.0001,
+        "315.0/0.0": 45.0,
+        "200.0/0.0": 160.0
+      }
+    },
+    {
+      "check": "upwind flag matches at and around the 45 degree boundary",
+      "ok": true,
+      "detail": {
+        "350.0/10.0": true,
+        "10.0/350.0": true,
+        "0.0/180.0": false,
+        "359.0/1.0": true,
+        "0.0/45.0": true,
+        "0.0/45.0001": false,
+        "315.0/0.0": true,
+        "200.0/0.0": false
+      }
+    },
+    {
+      "check": "unknown wind direction -> null upwind flag",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "300 km boundary is inclusive within 1e-3 km",
+      "ok": true,
+      "detail": {
+        "exactly_300": 300.0,
+        "outside_300": 300.011119508
+      }
+    },
+    {
+      "check": "circular mean of 350 and 10 is 0 with R=cos(10 deg)",
+      "ok": true,
+      "detail": "mean=360.000000000 (=0 within 1e-9), R=0.984807753"
+    },
+    {
+      "check": "circular mean of four cardinals has R=0 (direction undefined)",
+      "ok": true,
+      "detail": "mean=135.000000, R=4.330e-17"
+    },
+    {
+      "check": "raw AQI/weather hashes unchanged",
+      "ok": true,
+      "detail": "12 files, mismatches=[]"
+    },
+    {
+      "check": "fire corpus hash unchanged",
+      "ok": true,
+      "detail": "439 files, 4a501c24f7ee1e974b3ebf84fb3bf46be6eda035520d6c54bd1d39960863a851"
+    },
+    {
+      "check": "Stage 2 Parquet inventory unchanged (files, bytes, SHA-256)",
+      "ok": true,
+      "detail": {
+        "fires": 1024,
+        "aqi": 136,
+        "weather": 434
+      }
+    },
+    {
+      "check": "Stage 2 row counts unchanged",
+      "ok": true,
+      "detail": {
+        "fires": 1246402,
+        "aqi": 8336,
+        "weather": 315648
+      }
+    },
+    {
+      "check": "Stage 2 validation still all_passed",
+      "ok": true,
+      "detail": "10 checks"
+    },
+    {
+      "check": "fire_city_daily_all_types: 13,152 rows, unique keys, six cities",
+      "ok": true,
+      "detail": "rows=13152, dupes=0, cities=6"
+    },
+    {
+      "check": "fire_city_daily_type0: 13,152 rows, unique keys, six cities",
+      "ok": true,
+      "detail": "rows=13152, dupes=0, cities=6"
+    },
+    {
+      "check": "city_weather_daily: 13,152 rows, unique keys, six cities",
+      "ok": true,
+      "detail": "rows=13152, dupes=0, cities=6"
+    },
+    {
+      "check": "city_daily_features_all_types: 13,152 rows, unique keys, six cities",
+      "ok": true,
+      "detail": "rows=13152, dupes=0, cities=6"
+    },
+    {
+      "check": "city_daily_features_type0: 13,152 rows, unique keys, six cities",
+      "ok": true,
+      "detail": "rows=13152, dupes=0, cities=6"
+    },
+    {
+      "check": "every city has 2,192 feature dates",
+      "ok": true,
+      "detail": {
+        "Delhi": 2192,
+        "Chandigarh": 2192,
+        "Lucknow": 2192,
+        "Jaipur": 2192,
+        "Gurugram": 2192,
+        "Amritsar": 2192
+      }
+    },
+    {
+      "check": "in-window detections = Stage 2 total minus the 142 on 2021-01-01",
+      "ok": true,
+      "detail": "1,246,260 detections"
+    },
+    {
+      "check": "Variant A counts reconcile with the pair table",
+      "ok": true,
+      "detail": "2,570,821 vs 2,570,821"
+    },
+    {
+      "check": "Variant B counts reconcile with type == 0 pairs",
+      "ok": true,
+      "detail": "2,536,625 vs 2,536,625"
+    },
+    {
+      "check": "Variant A upwind counts reconcile",
+      "ok": true,
+      "detail": "930,089 vs 930,089"
+    },
+    {
+      "check": "Variant A total FRP reconciles",
+      "ok": true,
+      "detail": "15371320.80 MW vs 15371320.80 MW"
+    },
+    {
+      "check": "Variant A upwind FRP reconciles",
+      "ok": true,
+      "detail": "5821338.74 MW vs 5821338.74 MW"
+    },
+    {
+      "check": "no negative distances, bearings in [0, 360), all pairs <= 300 km",
+      "ok": true,
+      "detail": "bad=0, beyond radius=0"
+    },
+    {
+      "check": "every in-window pair has a wind direction",
+      "ok": true,
+      "detail": "0 unmatched of 2,570,821"
+    },
+    {
+      "check": "Variant B is a subset of Variant A on every city-day",
+      "ok": true,
+      "detail": "0 violating city-days"
+    },
+    {
+      "check": "Variant A: upwind <= matched <= total and counts sum",
+      "ok": true,
+      "detail": "0 violating city-days"
+    },
+    {
+      "check": "Variant A: upwind + non-upwind FRP = total FRP",
+      "ok": true,
+      "detail": "0 violating city-days"
+    },
+    {
+      "check": "Variant A: zero-fire days have null mean/max FRP",
+      "ok": true,
+      "detail": "0 violating city-days"
+    },
+    {
+      "check": "Variant B: upwind <= matched <= total and counts sum",
+      "ok": true,
+      "detail": "0 violating city-days"
+    },
+    {
+      "check": "Variant B: upwind + non-upwind FRP = total FRP",
+      "ok": true,
+      "detail": "0 violating city-days"
+    },
+    {
+      "check": "Variant B: zero-fire days have null mean/max FRP",
+      "ok": true,
+      "detail": "0 violating city-days"
+    },
+    {
+      "check": "no fire table claims unknown wind inside the window",
+      "ok": true,
+      "detail": "0 unknown-wind city-days"
+    },
+    {
+      "check": "weather daily: every city-day has 24 hours and a valid direction",
+      "ok": true,
+      "detail": "13,152 city-days"
+    },
+    {
+      "check": "no duplicate (City, hour) weather rows",
+      "ok": true,
+      "detail": "0 duplicates"
+    },
+    {
+      "check": "UTC/IST offsets are exactly +19,800 s (fires) and -19,800 s (weather)",
+      "ok": true,
+      "detail": "fire mismatches=0, weather mismatches=0"
+    },
+    {
+      "check": "three sample city-days match a Python recomputation of the 24 hours",
+      "ok": true,
+      "detail": "samples=[('Delhi', '2019-11-04'), ('Amritsar', '2018-10-20'), ('Chandigarh', '2020-01-15')], bad=[]"
+    },
+    {
+      "check": "AQI rows joined once each (8,336)",
+      "ok": true,
+      "detail": "8336 joined"
+    },
+    {
+      "check": "PM2.5 nulls inside joined AQI rows = 413",
+      "ok": true,
+      "detail": "413"
+    },
+    {
+      "check": "no PM2.5 value where no AQI row exists",
+      "ok": true,
+      "detail": "0 rows"
+    },
+    {
+      "check": "every lag column equals the earlier calendar day (no future leak)",
+      "ok": true,
+      "detail": "0 mismatching cells"
+    },
+    {
+      "check": "first day of each city has null fire lags",
+      "ok": true,
+      "detail": "0 first-days with a lag value"
+    },
+    {
+      "check": "2015-01-01 is flagged as an incomplete fire day",
+      "ok": true,
+      "detail": "only 2015-01-01 flagged"
+    }
+  ],
+  "all_passed": true
+}

@@ -1,0 +1,102 @@
+{
+  "stage": 8,
+  "completed_on": "2026-11-28",
+  "root": "<PROJECT_ROOT>",
+  "checks": [
+    {
+      "name": "python_syntax_and_dependency_imports",
+      "command": "python -B - <<'PY' ... PY",
+      "exit_code": 0,
+      "status": "PASS",
+      "evidence": "results/stage8_audit/logs/final_syntax_dependencies.log",
+      "result": "52 Python files parsed; 0 syntax errors; 9 pinned packages imported at exact required versions"
+    },
+    {
+      "name": "required_documents_and_local_links",
+      "command": "python -B - <<'PY' ... PY",
+      "exit_code": 0,
+      "status": "PASS",
+      "evidence": "results/stage8_audit/logs/final_documentation_links.log",
+      "result": "9 required documents present; 39 local Markdown links resolved; 0 broken links"
+    },
+    {
+      "name": "credential_scan",
+      "command": "python -B - <<'PY' ... PY",
+      "exit_code": 0,
+      "status": "PASS",
+      "evidence": "results/stage8_audit/logs/final_secret_scan.log",
+      "result": "678 text files scanned; 0 potential exposed credentials after excluding documented fake placeholders"
+    },
+    {
+      "name": "dependencies_readme_commands_and_artifacts",
+      "command": "python -B - <<'PY' ... PY",
+      "exit_code": 0,
+      "status": "PASS",
+      "evidence": "results/stage8_audit/logs/final_reproducibility.log",
+      "result": "9 pinned versions matched; 24 README Python commands resolved; key data/model/result/dashboard/screenshot artifacts present"
+    },
+    {
+      "name": "directory_inventory",
+      "command": "python -B - <<'PY' ... PY",
+      "exit_code": 0,
+      "status": "PASS",
+      "evidence": "results/stage8_audit/logs/final_directory_structure.log",
+      "result": "Summarized root and stage directory inventory recorded"
+    },
+    {
+      "name": "protected_artifact_integrity",
+      "command": "python -B scripts/stage8_integrity.py compare",
+      "exit_code": 0,
+      "status": "PASS",
+      "evidence": "results/stage8_audit/post_documentation_integrity.json",
+      "result": "5688 baseline files; 5689 current files; 10 documentation modifications; 1 documentation addition; 0 protected changes; 0 protected missing; 0 unexpected additions"
+    }
+  ],
+  "fresh_verifier_exit_codes": {
+    "stage2": 0,
+    "stage3": 0,
+    "stage4_descriptive": 0,
+    "stage4_correlation": 0,
+    "stage4_regression": 0,
+    "stage4_clustering": 1,
+    "stage4_prescriptive": 1,
+    "stage4_forecasting": 0,
+    "stage5": 0,
+    "stage6": 1,
+    "stage7": 0,
+    "environment": 0
+  },
+  "known_nonzero_verifiers": [
+    {
+      "check": "stage4_clustering",
+      "passed": 29,
+      "total": 30,
+      "failed_check": "no Stage 5 / forecasting section was created",
+      "classification": "obsolete exact-section guard; analytical checks passed"
+    },
+    {
+      "check": "stage4_prescriptive",
+      "passed": 38,
+      "total": 39,
+      "failed_check": "all five Stage 4 sections present, no Stage 5 section",
+      "classification": "obsolete exact-section guard; analytical checks passed"
+    },
+    {
+      "check": "stage6",
+      "passed": 188,
+      "total": 189,
+      "failed_check": "earlier_hashes_current_equal_before",
+      "classification": "forward-looking hash guard; 299 changed paths all later Stage 7/8 evidence; zero protected analytical changes"
+    }
+  ],
+  "wrapper_incident": {
+    "harness_exit_code": 1,
+    "verifier_exit_code": 0,
+    "recovery_status": "PASS",
+    "canonical_copies_restored": 36,
+    "mistaken_duplicates_retained": 17,
+    "evidence": "results/stage8_audit/wrapper_failure.json"
+  },
+  "dashboard_launch": "python -m streamlit run app/dashboard.py --server.port 8501",
+  "all_eight_stages_complete": true
+}

@@ -1,0 +1,47 @@
+{
+ "method": "two consecutive producer runs on identical code; sha256 + bytes of every published output; validation JSON compared across two verifier runs",
+ "files": {
+  "results/prescriptive_city_priority.csv": {
+   "sha256": "95500526f27dc67498612a144fb03ef703dff110f256ead791de28fa63a18e7a",
+   "bytes": 1187
+  },
+  "results/prescriptive_month_priority.csv": {
+   "sha256": "7cf8eacca01d3da0210fde2cc1ab20269530299bb65f362b829f372a519e03f2",
+   "bytes": 44332
+  },
+  "results/prescriptive_high_risk_periods.csv": {
+   "sha256": "4ed350d3c1bf41419b38a97e025e83d060e41259112aae414e70b4cae9496bf0",
+   "bytes": 1592
+  },
+  "results/prescriptive_recommendations.csv": {
+   "sha256": "f16d0bc3cdfed4814197779fbba8dd5c35682baaa854a695daefdef21e865d81",
+   "bytes": 12919
+  },
+  "results/prescriptive_summary.json": {
+   "sha256": "a01b81ccffbb1276b83df1b4eb98bc90bf066a5640027398484b16470ea6d6db",
+   "bytes": 57007
+  },
+  "results/figures/stage4_prescriptive_city_priority.png": {
+   "sha256": "6bd2a1ad4da652570d53d128baa34fe00f69f46012b50fdfc9d3827f490d96e3",
+   "bytes": 92316
+  },
+  "results/figures/stage4_prescriptive_month_risk.png": {
+   "sha256": "0fd0e4ed305ac490c74c18edf83db7648d85fa3d9fea0f171f770fb72da791e9",
+   "bytes": 143848
+  },
+  "results/figures/stage4_prescriptive_fire_pm.png": {
+   "sha256": "5a463d66fccea807b27df22c7202be0976c69ed4e087e87f8a6d785ab04b99fc",
+   "bytes": 120661
+  },
+  "results/figures/stage4_prescriptive_heatmap.png": {
+   "sha256": "8e8fa7c1993d530d782ec9015bcf22fc5345f970fdb501b0399499b8067911ad",
+   "bytes": 126134
+  }
+ },
+ "validation_json": {
+  "sha256": "1c75fbcbb319001fa8874ce78effe9274760d76db9dce8a27e9697e249dc2f7b",
+  "bytes": 7337,
+  "identical_on_rerun": true
+ },
+ "all_identical": true
+}

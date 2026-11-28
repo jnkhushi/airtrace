@@ -1,0 +1,8 @@
+k,n_clusters_observed,wss_scaled,silhouette,min_cluster_size,max_cluster_size,min_share_ok,chosen
+2,2,1323.636692,0.377785,110,149,True,False
+3,3,876.86918,0.495761,64,108,True,True
+4,4,738.06477,0.438532,49,75,True,False
+5,5,650.209848,0.446568,15,78,True,False
+6,6,567.180047,0.427507,31,56,True,False
+7,7,532.587702,0.411058,14,67,True,False
+8,8,468.483188,0.411339,8,49,False,False

@@ -1,0 +1,87 @@
+{
+  "checks": [
+    {
+      "check": "haversine 1 degree of longitude on the equator",
+      "ok": true,
+      "detail": "111.19508023 km (expected 111.19508023 = 2*pi*R/360)"
+    },
+    {
+      "check": "haversine is symmetric (Delhi <-> Amritsar)",
+      "ok": true,
+      "detail": "404.050590 km"
+    },
+    {
+      "check": "Spark haversine matches the Python reference (4 city pairs)",
+      "ok": true,
+      "detail": "max |diff| within 1e-6 km; mismatches=[]"
+    },
+    {
+      "check": "Spark bearing matches the Python reference (4 city pairs)",
+      "ok": true,
+      "detail": "mismatches=[]"
+    },
+    {
+      "check": "cardinal bearings (N=0, E=90, S=180, W=270)",
+      "ok": true,
+      "detail": {
+        "north": 0.0,
+        "east": 90.0,
+        "south": 180.0,
+        "west": 270.0,
+        "dateline_east": 90.0
+      }
+    },
+    {
+      "check": "circular difference uses the short arc (350/10 = 20, not 340)",
+      "ok": true,
+      "detail": {
+        "350.0/10.0": 20.0,
+        "10.0/350.0": 20.0,
+        "0.0/180.0": 180.0,
+        "359.0/1.0": 2.0,
+        "0.0/45.0": 45.0,
+        "0.0/45.0001": 45.0001,
+        "315.0/0.0": 45.0,
+        "200.0/0.0": 160.0
+      }
+    },
+    {
+      "check": "upwind flag matches at and around the 45 degree boundary",
+      "ok": true,
+      "detail": {
+        "350.0/10.0": true,
+        "10.0/350.0": true,
+        "0.0/180.0": false,
+        "359.0/1.0": true,
+        "0.0/45.0": true,
+        "0.0/45.0001": false,
+        "315.0/0.0": true,
+        "200.0/0.0": false
+      }
+    },
+    {
+      "check": "unknown wind direction -> null upwind flag",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "300 km boundary is inclusive within 1e-3 km",
+      "ok": true,
+      "detail": {
+        "exactly_300": 300.0,
+        "outside_300": 300.011119508
+      }
+    },
+    {
+      "check": "circular mean of 350 and 10 is 0 with R=cos(10 deg)",
+      "ok": true,
+      "detail": "mean=360.000000000 (=0 within 1e-9), R=0.984807753"
+    },
+    {
+      "check": "circular mean of four cardinals has R=0 (direction undefined)",
+      "ok": true,
+      "detail": "mean=135.000000, R=4.330e-17"
+    }
+  ],
+  "all_passed": true
+}

@@ -1,0 +1,6 @@
+variant,detail,n_months,k_scan_best,k_scan_best_silhouette,k_refit,refit_silhouette,min_cluster_size,ari_vs_primary,max_center_shift_z,note
+primary,>= 20 PM2.5 days; K chosen by the silhouette rule,259,3,0.495761,3,0.495761,64,1.0,0.0,reference partition
+coverage_10_days,>= 10 PM2.5 days (sparse months included),268,3,0.494375,3,0.494375,61,0.9473,0.1743,ARI on 259 shared city-months at K=3
+winsorize_p5_p95,every feature clipped at its 5th/95th percentile,259,3,0.506567,3,0.506567,67,0.9706,0.0979,ARI on 259 shared city-months at K=3
+seasonal_anomaly,each feature minus the all-city mean for that calendar month,259,2,0.349437,3,0.347355,42,0.0023,1.9544,ARI on 259 shared city-months at K=3
+exclude_chandigarh,Chandigarh dropped (nine analysable months),250,3,0.503411,3,0.503411,61,0.9396,0.1194,ARI on 250 shared city-months at K=3

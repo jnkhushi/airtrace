@@ -1,0 +1,674 @@
+{
+  "stage": "stage5_forecasting",
+  "generated_at": "2026-11-27T22:27:55",
+  "checks_total": 128,
+  "checks_passed": 128,
+  "all_passed": true,
+  "checks": [
+    {
+      "check": "scenario_a_operational: rows and unique city-days",
+      "ok": true,
+      "detail": "pred=7819, data=7819, unique=True"
+    },
+    {
+      "check": "scenario_a_operational: target/persistence equal the dataset row",
+      "ok": true,
+      "detail": "merged=7819"
+    },
+    {
+      "check": "scenario_a_operational: target_date = prediction_date + 1 day",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "scenario_a_operational: split follows target year <= 2018 / 2019-2020",
+      "ok": true,
+      "detail": "train max 2018-12-31, test min 2019-01-01"
+    },
+    {
+      "check": "scenario_a_operational: per-city train/test counts equal the summary",
+      "ok": true,
+      "detail": "train total 4808"
+    },
+    {
+      "check": "scenario_a_operational: no null predictions / target / persistence",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "scenario_a_operational: issue and fire variant columns are constant",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "scenario_a_operational: operational rows never contain day-t pollutants",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "scenario_a_after_publication: rows and unique city-days",
+      "ok": true,
+      "detail": "pred=7857, data=7857, unique=True"
+    },
+    {
+      "check": "scenario_a_after_publication: target/persistence equal the dataset row",
+      "ok": true,
+      "detail": "merged=7857"
+    },
+    {
+      "check": "scenario_a_after_publication: target_date = prediction_date + 1 day",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "scenario_a_after_publication: split follows target year <= 2018 / 2019-2020",
+      "ok": true,
+      "detail": "train max 2018-12-31, test min 2019-01-01"
+    },
+    {
+      "check": "scenario_a_after_publication: per-city train/test counts equal the summary",
+      "ok": true,
+      "detail": "train total 4842"
+    },
+    {
+      "check": "scenario_a_after_publication: no null predictions / target / persistence",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "scenario_a_after_publication: issue and fire variant columns are constant",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "scenario_b_operational: rows and unique city-days",
+      "ok": true,
+      "detail": "pred=7819, data=7819, unique=True"
+    },
+    {
+      "check": "scenario_b_operational: target/persistence equal the dataset row",
+      "ok": true,
+      "detail": "merged=7819"
+    },
+    {
+      "check": "scenario_b_operational: target_date = prediction_date + 1 day",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "scenario_b_operational: split follows target year <= 2018 / 2019-2020",
+      "ok": true,
+      "detail": "train max 2018-12-31, test min 2019-01-01"
+    },
+    {
+      "check": "scenario_b_operational: per-city train/test counts equal the summary",
+      "ok": true,
+      "detail": "train total 4808"
+    },
+    {
+      "check": "scenario_b_operational: no null predictions / target / persistence",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "scenario_b_operational: issue and fire variant columns are constant",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "scenario_b_operational: operational rows never contain day-t pollutants",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "scenario_b_after_publication: rows and unique city-days",
+      "ok": true,
+      "detail": "pred=7857, data=7857, unique=True"
+    },
+    {
+      "check": "scenario_b_after_publication: target/persistence equal the dataset row",
+      "ok": true,
+      "detail": "merged=7857"
+    },
+    {
+      "check": "scenario_b_after_publication: target_date = prediction_date + 1 day",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "scenario_b_after_publication: split follows target year <= 2018 / 2019-2020",
+      "ok": true,
+      "detail": "train max 2018-12-31, test min 2019-01-01"
+    },
+    {
+      "check": "scenario_b_after_publication: per-city train/test counts equal the summary",
+      "ok": true,
+      "detail": "train total 4842"
+    },
+    {
+      "check": "scenario_b_after_publication: no null predictions / target / persistence",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "scenario_b_after_publication: issue and fire variant columns are constant",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "scenario_b_operational_type0: rows and unique city-days",
+      "ok": true,
+      "detail": "pred=7819, data=7819, unique=True"
+    },
+    {
+      "check": "scenario_b_operational_type0: target/persistence equal the dataset row",
+      "ok": true,
+      "detail": "merged=7819"
+    },
+    {
+      "check": "scenario_b_operational_type0: target_date = prediction_date + 1 day",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "scenario_b_operational_type0: split follows target year <= 2018 / 2019-2020",
+      "ok": true,
+      "detail": "train max 2018-12-31, test min 2019-01-01"
+    },
+    {
+      "check": "scenario_b_operational_type0: per-city train/test counts equal the summary",
+      "ok": true,
+      "detail": "train total 4808"
+    },
+    {
+      "check": "scenario_b_operational_type0: no null predictions / target / persistence",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "scenario_b_operational_type0: issue and fire variant columns are constant",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "scenario_b_operational_type0: operational rows never contain day-t pollutants",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "scenario_b_after_publication_type0: rows and unique city-days",
+      "ok": true,
+      "detail": "pred=7857, data=7857, unique=True"
+    },
+    {
+      "check": "scenario_b_after_publication_type0: target/persistence equal the dataset row",
+      "ok": true,
+      "detail": "merged=7857"
+    },
+    {
+      "check": "scenario_b_after_publication_type0: target_date = prediction_date + 1 day",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "scenario_b_after_publication_type0: split follows target year <= 2018 / 2019-2020",
+      "ok": true,
+      "detail": "train max 2018-12-31, test min 2019-01-01"
+    },
+    {
+      "check": "scenario_b_after_publication_type0: per-city train/test counts equal the summary",
+      "ok": true,
+      "detail": "train total 4842"
+    },
+    {
+      "check": "scenario_b_after_publication_type0: no null predictions / target / persistence",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "scenario_b_after_publication_type0: issue and fire variant columns are constant",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "scenario_a_operational: target equals measured PM2.5 on day t+1",
+      "ok": true,
+      "detail": "n=7819"
+    },
+    {
+      "check": "scenario_a_operational: persistence equals PM2.5(t-1)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "scenario_a_after_publication: target equals measured PM2.5 on day t+1",
+      "ok": true,
+      "detail": "n=7857"
+    },
+    {
+      "check": "scenario_a_after_publication: persistence equals PM2.5(t)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "scenario_b_operational: target equals measured PM2.5 on day t+1",
+      "ok": true,
+      "detail": "n=7819"
+    },
+    {
+      "check": "scenario_b_operational: persistence equals PM2.5(t-1)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "scenario_b_after_publication: target equals measured PM2.5 on day t+1",
+      "ok": true,
+      "detail": "n=7857"
+    },
+    {
+      "check": "scenario_b_after_publication: persistence equals PM2.5(t)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "scenario_b_operational_type0: target equals measured PM2.5 on day t+1",
+      "ok": true,
+      "detail": "n=7819"
+    },
+    {
+      "check": "scenario_b_operational_type0: persistence equals PM2.5(t-1)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "scenario_b_after_publication_type0: target equals measured PM2.5 on day t+1",
+      "ok": true,
+      "detail": "n=7857"
+    },
+    {
+      "check": "scenario_b_after_publication_type0: persistence equals PM2.5(t)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "scenario_a_operational/train: persistence matches the published dataset and the comparison table",
+      "ok": true,
+      "detail": "mae 36.9223 vs published 36.9223"
+    },
+    {
+      "check": "scenario_a_operational/test: persistence matches the published dataset and the comparison table",
+      "ok": true,
+      "detail": "mae 23.6400 vs published 23.64"
+    },
+    {
+      "check": "scenario_a_after_publication/train: persistence matches the published dataset and the comparison table",
+      "ok": true,
+      "detail": "mae 29.0574 vs published 29.0574"
+    },
+    {
+      "check": "scenario_a_after_publication/test: persistence matches the published dataset and the comparison table",
+      "ok": true,
+      "detail": "mae 17.2381 vs published 17.2381"
+    },
+    {
+      "check": "scenario_b_operational/train: persistence matches the published dataset and the comparison table",
+      "ok": true,
+      "detail": "mae 36.9223 vs published 36.9223"
+    },
+    {
+      "check": "scenario_b_operational/test: persistence matches the published dataset and the comparison table",
+      "ok": true,
+      "detail": "mae 23.6400 vs published 23.64"
+    },
+    {
+      "check": "scenario_b_after_publication/train: persistence matches the published dataset and the comparison table",
+      "ok": true,
+      "detail": "mae 29.0574 vs published 29.0574"
+    },
+    {
+      "check": "scenario_b_after_publication/test: persistence matches the published dataset and the comparison table",
+      "ok": true,
+      "detail": "mae 17.2381 vs published 17.2381"
+    },
+    {
+      "check": "scenario_b_operational_type0/train: persistence matches the published dataset and the comparison table",
+      "ok": true,
+      "detail": "mae 36.9223 vs published 36.9223"
+    },
+    {
+      "check": "scenario_b_operational_type0/test: persistence matches the published dataset and the comparison table",
+      "ok": true,
+      "detail": "mae 23.6400 vs published 23.64"
+    },
+    {
+      "check": "scenario_b_after_publication_type0/train: persistence matches the published dataset and the comparison table",
+      "ok": true,
+      "detail": "mae 29.0574 vs published 29.0574"
+    },
+    {
+      "check": "scenario_b_after_publication_type0/test: persistence matches the published dataset and the comparison table",
+      "ok": true,
+      "detail": "mae 17.2381 vs published 17.2381"
+    },
+    {
+      "check": "scenario_a_operational: approved predictor set matches scenario/issue time",
+      "ok": true,
+      "detail": "20 predictors"
+    },
+    {
+      "check": "scenario_a_operational: missing indicators = columns null in training",
+      "ok": true,
+      "detail": "7 indicators"
+    },
+    {
+      "check": "scenario_a_operational: imputation medians fitted on training rows only",
+      "ok": true,
+      "detail": "7 columns"
+    },
+    {
+      "check": "scenario_a_operational: scaler mean and std are training statistics",
+      "ok": true,
+      "detail": "7 columns"
+    },
+    {
+      "check": "scenario_a_operational: full-data medians would differ (train-only rule bites)",
+      "ok": true,
+      "detail": "7 columns differ"
+    },
+    {
+      "check": "scenario_a_operational: feature and scaled feature lists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "scenario_a_after_publication: approved predictor set matches scenario/issue time",
+      "ok": true,
+      "detail": "23 predictors"
+    },
+    {
+      "check": "scenario_a_after_publication: missing indicators = columns null in training",
+      "ok": true,
+      "detail": "10 indicators"
+    },
+    {
+      "check": "scenario_a_after_publication: imputation medians fitted on training rows only",
+      "ok": true,
+      "detail": "10 columns"
+    },
+    {
+      "check": "scenario_a_after_publication: scaler mean and std are training statistics",
+      "ok": true,
+      "detail": "10 columns"
+    },
+    {
+      "check": "scenario_a_after_publication: full-data medians would differ (train-only rule bites)",
+      "ok": true,
+      "detail": "10 columns differ"
+    },
+    {
+      "check": "scenario_a_after_publication: feature and scaled feature lists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "scenario_b_operational: approved predictor set matches scenario/issue time",
+      "ok": true,
+      "detail": "31 predictors"
+    },
+    {
+      "check": "scenario_b_operational: missing indicators = columns null in training",
+      "ok": true,
+      "detail": "12 indicators"
+    },
+    {
+      "check": "scenario_b_operational: imputation medians fitted on training rows only",
+      "ok": true,
+      "detail": "12 columns"
+    },
+    {
+      "check": "scenario_b_operational: scaler mean and std are training statistics",
+      "ok": true,
+      "detail": "12 columns"
+    },
+    {
+      "check": "scenario_b_operational: full-data medians would differ (train-only rule bites)",
+      "ok": true,
+      "detail": "12 columns differ"
+    },
+    {
+      "check": "scenario_b_operational: feature and scaled feature lists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "scenario_b_after_publication: approved predictor set matches scenario/issue time",
+      "ok": true,
+      "detail": "34 predictors"
+    },
+    {
+      "check": "scenario_b_after_publication: missing indicators = columns null in training",
+      "ok": true,
+      "detail": "17 indicators"
+    },
+    {
+      "check": "scenario_b_after_publication: imputation medians fitted on training rows only",
+      "ok": true,
+      "detail": "17 columns"
+    },
+    {
+      "check": "scenario_b_after_publication: scaler mean and std are training statistics",
+      "ok": true,
+      "detail": "17 columns"
+    },
+    {
+      "check": "scenario_b_after_publication: full-data medians would differ (train-only rule bites)",
+      "ok": true,
+      "detail": "17 columns differ"
+    },
+    {
+      "check": "scenario_b_after_publication: feature and scaled feature lists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "scenario_b_operational_type0: approved predictor set matches scenario/issue time",
+      "ok": true,
+      "detail": "31 predictors"
+    },
+    {
+      "check": "scenario_b_operational_type0: missing indicators = columns null in training",
+      "ok": true,
+      "detail": "12 indicators"
+    },
+    {
+      "check": "scenario_b_operational_type0: imputation medians fitted on training rows only",
+      "ok": true,
+      "detail": "12 columns"
+    },
+    {
+      "check": "scenario_b_operational_type0: scaler mean and std are training statistics",
+      "ok": true,
+      "detail": "12 columns"
+    },
+    {
+      "check": "scenario_b_operational_type0: full-data medians would differ (train-only rule bites)",
+      "ok": true,
+      "detail": "12 columns differ"
+    },
+    {
+      "check": "scenario_b_operational_type0: feature and scaled feature lists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "scenario_b_after_publication_type0: approved predictor set matches scenario/issue time",
+      "ok": true,
+      "detail": "34 predictors"
+    },
+    {
+      "check": "scenario_b_after_publication_type0: missing indicators = columns null in training",
+      "ok": true,
+      "detail": "17 indicators"
+    },
+    {
+      "check": "scenario_b_after_publication_type0: imputation medians fitted on training rows only",
+      "ok": true,
+      "detail": "17 columns"
+    },
+    {
+      "check": "scenario_b_after_publication_type0: scaler mean and std are training statistics",
+      "ok": true,
+      "detail": "17 columns"
+    },
+    {
+      "check": "scenario_b_after_publication_type0: full-data medians would differ (train-only rule bites)",
+      "ok": true,
+      "detail": "17 columns differ"
+    },
+    {
+      "check": "scenario_b_after_publication_type0: feature and scaled feature lists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "MAE/RMSE/R2/bias/residual percentiles recomputed for all table x split x model",
+      "ok": true,
+      "detail": "0 mismatches: []"
+    },
+    {
+      "check": "per-city metrics and city coverage recomputed (Chandigarh has 0 training rows)",
+      "ok": true,
+      "detail": "0 mismatches: []"
+    },
+    {
+      "check": "Chandigarh is reported as test-only, never as a trained city model",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "PM2.5-band metrics recomputed from test targets",
+      "ok": true,
+      "detail": "0 mismatches: []"
+    },
+    {
+      "check": "fire-scenario MAE deltas recomputed per city",
+      "ok": true,
+      "detail": "0 mismatches: []"
+    },
+    {
+      "check": "issue-time deltas recomputed on common test rows",
+      "ok": true,
+      "detail": "0 mismatches: []"
+    },
+    {
+      "check": "test_common keys are identical across all six tables",
+      "ok": true,
+      "detail": "3009 common test rows"
+    },
+    {
+      "check": "issue-time test sets differ only where the issue-time input is missing (D34)",
+      "ok": true,
+      "detail": "op-only 2 lack PM2.5(t); pub-only 6 lack PM2.5(t-1)"
+    },
+    {
+      "check": "summary fire-scenario effects recomputed",
+      "ok": true,
+      "detail": "0 mismatches: []"
+    },
+    {
+      "check": "summary issue-time effects recomputed",
+      "ok": true,
+      "detail": "0 mismatches: []"
+    },
+    {
+      "check": "verdicts recomputed (best model, improvement, tree-vs-persistence)",
+      "ok": true,
+      "detail": "0 mismatches: []"
+    },
+    {
+      "check": "no negative R2 exists; none is hidden",
+      "ok": true,
+      "detail": "test R2 values: 0.528..0.774"
+    },
+    {
+      "check": "tree importances: one row per feature, ranks permuted, sum to 1",
+      "ok": true,
+      "detail": "0 mismatches: []"
+    },
+    {
+      "check": "linear coefficients: one row per feature, per-unit = standardized / training std",
+      "ok": true,
+      "detail": "0 mismatches: []"
+    },
+    {
+      "check": "18 model artifacts exist, inventory and hashes match, reload probe succeeded",
+      "ok": true,
+      "detail": "0 mismatches: []"
+    },
+    {
+      "check": "all 15 Stage 5 figures exist and are non-trivial",
+      "ok": true,
+      "detail": "15 figures, missing=[]"
+    },
+    {
+      "check": "raw, Stage 2, Stage 3 and forecasting tables unchanged since the Stage 5 input snapshot",
+      "ok": true,
+      "detail": "0 changed: []"
+    },
+    {
+      "check": "earlier result files unchanged since the checkpoint-6 snapshot",
+      "ok": true,
+      "detail": "44 files, changed=[]"
+    },
+    {
+      "check": "checkpoint 1-4 outputs unchanged since the checkpoint-5 snapshot",
+      "ok": true,
+      "detail": "48 files, changed=[]"
+    },
+    {
+      "check": "earlier stage4_analysis metrics sections unchanged",
+      "ok": true,
+      "detail": "4 sections, changed=[]"
+    },
+    {
+      "check": "metrics.json has exactly the four expected stage sections",
+      "ok": true,
+      "detail": [
+        "stage2_etl",
+        "stage3_features",
+        "stage4_analysis",
+        "stage5_models"
+      ]
+    },
+    {
+      "check": "stage5 metrics section mirrors the evaluation summary",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "two independent producer runs produced identical result files and figures",
+      "ok": true,
+      "detail": "28 files, changed=[]"
+    }
+  ],
+  "counts": {
+    "tables": 6,
+    "models": 4,
+    "predictions_rows": {
+      "scenario_a_operational": 7819,
+      "scenario_a_after_publication": 7857,
+      "scenario_b_operational": 7819,
+      "scenario_b_after_publication": 7857,
+      "scenario_b_operational_type0": 7819,
+      "scenario_b_after_publication_type0": 7857
+    },
+    "test_rows": {
+      "scenario_a_operational": 3011,
+      "scenario_a_after_publication": 3015,
+      "scenario_b_operational": 3011,
+      "scenario_b_after_publication": 3015,
+      "scenario_b_operational_type0": 3011,
+      "scenario_b_after_publication_type0": 3015
+    }
+  }
+}

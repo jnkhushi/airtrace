@@ -1,0 +1,7 @@
+City,analysed_months,pm25_days,pm25_mean_ugm3,exceed_days,exceed_share_pct,fire_total_mean_analysed,fire_upwind_mean_analysed,fire_total_mean_all_days,fire_upwind_mean_all_days,n_high_pm_months,n_high_fire_total_months,n_high_fire_upwind_months,n_combined_months,excluded_months,pm25_score,fire_total_score,fire_upwind_score,combined_score,combined_score_upwind,pollution_rank,fire_total_rank,fire_upwind_rank,combined_rank
+Delhi,66,2006,117.2277,1456,72.5823,194.7211,89.747,202.0374,98.3403,25,19,17,10,6,100.0,61.5656,81.1433,80.7828,90.5716,1,4,3,1
+Gurugram,49,1450,115.6569,1053,72.6207,198.4715,99.3764,191.8668,95.5333,18,15,14,7,23,97.9147,63.0992,90.5798,80.507,94.2473,2,3,2,2
+Amritsar,37,1078,55.6332,314,29.128,288.7123,62.4147,321.6953,55.8225,2,10,13,2,35,18.2299,100.0,54.3584,59.115,36.2942,4,1,4,3
+Lucknow,62,1878,109.3874,1255,66.8264,112.486,25.3879,104.2646,23.8371,20,15,17,7,10,89.5916,27.9385,18.0732,58.765,53.8324,3,5,5,4
+Chandigarh,9,274,41.9013,56,20.438,272.062,108.9891,309.6734,144.0269,0,3,3,0,63,0.0,93.1915,100.0,46.5958,50.0,6,2,1,5
+Jaipur,36,1089,54.628,361,33.1497,44.1624,6.9453,43.2824,6.7505,0,3,1,0,36,16.8954,0.0,0.0,8.4477,8.4477,5,6,6,6

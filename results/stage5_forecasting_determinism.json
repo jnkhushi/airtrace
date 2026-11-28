@@ -1,0 +1,38 @@
+{
+ "identical": true,
+ "runs": [
+  "2026-11-27T22:08:37"
+ ],
+ "scope": "12 result CSV files and 15 stage5 PNG figures; evaluation_summary.json is excluded because it records wall-clock fit times",
+ "files": {
+  "results/forecasting\\predictions_scenario_a_after_publication.csv": "4af53df9fc5f94d1aa3752b5e590d56ef8dfe524b2451cb5cfdef7bed6a265b9",
+  "results/forecasting\\predictions_scenario_a_operational.csv": "ceefbc47343fe5a93940d44b9495b25b5fad64e685bac427fb1b947ac965eaae",
+  "results/forecasting\\predictions_scenario_b_after_publication.csv": "be9dfcb02275add6f8da1917170faa60c5bd6980f0cd3afea5a1a39cb005ed57",
+  "results/forecasting\\predictions_scenario_b_after_publication_type0.csv": "e31c00709bf3717434a1bffa47ba87060fdd433588eb8796ddcf15177cc48f05",
+  "results/forecasting\\predictions_scenario_b_operational.csv": "9045ae8fcb8b4db70c9bb71b85a464ce5a9bcf5b20edf7158179c8926aef5f56",
+  "results/forecasting\\predictions_scenario_b_operational_type0.csv": "b804283409e14fa3413cd5dbc2505913f749cd2859492d41b99b0ad58b3a1cb2",
+  "results/forecasting/model_comparison.csv": "800129ace3c455bce72ba99e34aca90ff2b208106c9f8cd162c7ae3cf48fbcd3",
+  "results/forecasting/per_city_metrics.csv": "a235d19fcbfd212c73087064cc16e709227cc7bd282ce83e326f8d768fb46d51",
+  "results/forecasting/metrics_by_pm25_band.csv": "928a9584467babae59f9dc4f2ab37c9080b58ec27b04481dda4816084b66ac2b",
+  "results/forecasting/feature_importance.csv": "ee15ca6ffbb891321444d1c1a6552863b97c3bda1e845c02486f12738b8b13f4",
+  "results/forecasting/linear_coefficients.csv": "d7b27b25002854ce3930e61f1dd92b579c398ea50a69889f52ee9435e1bde95a",
+  "results/forecasting/fire_scenario_by_city.csv": "fb57e29a708fc7b5ac0d86ab4650fc5926dbaaccdb3c70900c91f2d8bc06d82b",
+  "results/forecasting/issue_time_by_city.csv": "81c29fafefc1f886016c755a5cd6bed7036de6abbf3b09c8a2048a19ebcca7cb",
+  "results/figures\\stage5_actual_vs_pred_scenario_a_after_publication.png": "cbe9a63782cd0fea51f669e190ca9524a6efb7a4c8fe33a31cdb518298b3ca56",
+  "results/figures\\stage5_actual_vs_pred_scenario_a_operational.png": "6b9b85593bf2e6822fd21e7bf61f64c327b98574fe31acb62df4a2cfa230eeb3",
+  "results/figures\\stage5_actual_vs_pred_scenario_b_after_publication.png": "9b4bc15d998555a6ecbfa770977021c7819cfe793d11fb2dc3c147a206a7d215",
+  "results/figures\\stage5_actual_vs_pred_scenario_b_after_publication_type0.png": "9acc28f27b06bb477875e121243e7d3ab9eb27bd2eaabf204dffc93625998f7d",
+  "results/figures\\stage5_actual_vs_pred_scenario_b_operational.png": "659b68806117bcafe1a014eb2cf3af34b257e7afe806d24764dc755040e464da",
+  "results/figures\\stage5_actual_vs_pred_scenario_b_operational_type0.png": "a5a34446b7a4ceb9b5c8697e47bb58881990c67dd77c81025529731265d75cd2",
+  "results/figures\\stage5_fire_effect_after_publication.png": "9d845aeaa11b69468ea3ea02381984acb3210f4ab9806f062ad3d94d68f37448",
+  "results/figures\\stage5_fire_effect_operational.png": "f38af3948b50f84fc5b6ed737552d6664fe4542d3c76519feadb32869a7551c2",
+  "results/figures\\stage5_model_comparison.png": "130088085e2e2af2055d4ddc9a5069184ebf325a6c0a2ea2acb419d0adf30087",
+  "results/figures\\stage5_residuals_scenario_a_after_publication.png": "d0360dcedc28953a05ac79dd994cdb8da5759252135f7cec72ebc779155ea8f5",
+  "results/figures\\stage5_residuals_scenario_a_operational.png": "4d19e015c13b851ad899e8f9041e7fb300872575f97997025a53c348e5da4978",
+  "results/figures\\stage5_residuals_scenario_b_after_publication.png": "0ae41b9a309f5fa226956cd76b7d23b2c2fa1c3ec97d47c53a59b23ae0b87fdc",
+  "results/figures\\stage5_residuals_scenario_b_after_publication_type0.png": "345c33427406af720e5ce95952756645d0cf433ffc53d786ce3c551aadb93a2e",
+  "results/figures\\stage5_residuals_scenario_b_operational.png": "1135fa5e63be29a793c7b6a85e5dcd329a2073e4b0237c2e9eabbb21620a98ab",
+  "results/figures\\stage5_residuals_scenario_b_operational_type0.png": "3bb6a15e35a3dcd8501986dfb309d4d0f5f7bbc2b2a41b82e308fa39bc5a390c"
+ },
+ "different": []
+}

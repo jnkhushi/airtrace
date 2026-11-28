@@ -1,0 +1,266 @@
+[
+  {
+    "label": "stage2",
+    "command": [
+      "python",
+      "-B",
+      "scripts/verify_stage2.py"
+    ],
+    "exit_code": 0,
+    "seconds": 31.124,
+    "log": "results/stage8_audit/logs/stage2.log",
+    "fresh_primary_record": "results/stage8_audit/fresh_records/stage2/results/stage2_validation.json",
+    "fresh_status": true,
+    "fresh_passed": 10,
+    "fresh_total": 10,
+    "fresh_failed_checks": [],
+    "generated_backups_archived": [
+      "results/stage8_audit/canonical_validation_backup/results/stage4_clustering_validation.json.__previous-20261127-221655",
+      "results/stage8_audit/canonical_validation_backup/results/stage4_correlation_validation.json.__previous-20261127-221540",
+      "results/stage8_audit/canonical_validation_backup/results/stage4_regression_validation.json.__previous-20261127-221545",
+      "results/stage8_audit/canonical_validation_backup/results/stage4_validation.json.__previous-20261127-221528",
+      "results/stage8_audit/fresh_records/stage2/results/stage4_clustering_validation.json.__previous-20261127-221655",
+      "results/stage8_audit/fresh_records/stage2/results/stage4_correlation_validation.json.__previous-20261127-221540",
+      "results/stage8_audit/fresh_records/stage2/results/stage4_regression_validation.json.__previous-20261127-221545",
+      "results/stage8_audit/fresh_records/stage2/results/stage4_validation.json.__previous-20261127-221528"
+    ],
+    "canonical_restore_exit_code": 0
+  },
+  {
+    "label": "stage3",
+    "command": [
+      "python",
+      "-B",
+      "scripts/verify_stage3.py"
+    ],
+    "exit_code": 0,
+    "seconds": 93.806,
+    "log": "results/stage8_audit/logs/stage3.log",
+    "fresh_primary_record": "results/stage8_audit/fresh_records/stage3/results/stage3_validation.json",
+    "fresh_status": true,
+    "fresh_passed": 48,
+    "fresh_total": 48,
+    "fresh_failed_checks": [],
+    "generated_backups_archived": [
+      "results/stage8_audit/fresh_records/stage3/results/stage4_clustering_validation.json.__previous-20261127-221655",
+      "results/stage8_audit/fresh_records/stage3/results/stage4_correlation_validation.json.__previous-20261127-221540",
+      "results/stage8_audit/fresh_records/stage3/results/stage4_regression_validation.json.__previous-20261127-221545",
+      "results/stage8_audit/fresh_records/stage3/results/stage4_validation.json.__previous-20261127-221528",
+      "results/stage8_audit/generated_backups/stage2/results/stage8_audit/canonical_validation_backup/results/stage4_clustering_validation.json.__previous-20261127-221655",
+      "results/stage8_audit/generated_backups/stage2/results/stage8_audit/canonical_validation_backup/results/stage4_correlation_validation.json.__previous-20261127-221540",
+      "results/stage8_audit/generated_backups/stage2/results/stage8_audit/canonical_validation_backup/results/stage4_regression_validation.json.__previous-20261127-221545",
+      "results/stage8_audit/generated_backups/stage2/results/stage8_audit/canonical_validation_backup/results/stage4_validation.json.__previous-20261127-221528",
+      "results/stage8_audit/generated_backups/stage2/results/stage8_audit/fresh_records/stage2/results/stage4_clustering_validation.json.__previous-20261127-221655",
+      "results/stage8_audit/generated_backups/stage2/results/stage8_audit/fresh_records/stage2/results/stage4_correlation_validation.json.__previous-20261127-221540",
+      "results/stage8_audit/generated_backups/stage2/results/stage8_audit/fresh_records/stage2/results/stage4_regression_validation.json.__previous-20261127-221545",
+      "results/stage8_audit/generated_backups/stage2/results/stage8_audit/fresh_records/stage2/results/stage4_validation.json.__previous-20261127-221528"
+    ],
+    "canonical_restore_exit_code": 0
+  },
+  {
+    "label": "stage4",
+    "command": [
+      "python",
+      "-B",
+      "scripts/verify_stage4.py"
+    ],
+    "exit_code": 0,
+    "harness_exit_code": 1,
+    "seconds": null,
+    "log": "results/stage8_audit/logs/stage4.log",
+    "fresh_primary_record": "results/stage8_audit/fresh_records/stage4/results/stage4_validation.json",
+    "fresh_status": true,
+    "fresh_passed": 23,
+    "fresh_total": 23,
+    "fresh_failed_checks": [],
+    "generated_backups_archived": [
+      "results/stage4_validation.json.__previous-20261128-030154"
+    ],
+    "canonical_restore_exit_code": 0,
+    "note": "Verifier passed; the first wrapper failed while archiving audit-directory copies. Recovery repaired audit copies, restored canonical records and passed the integrity comparison."
+  },
+  {
+    "label": "stage4_correlation",
+    "command": [
+      "python",
+      "-B",
+      "scripts/verify_stage4_correlation.py"
+    ],
+    "exit_code": 0,
+    "seconds": 5.241,
+    "log": "results/stage8_audit/logs/stage4_correlation.log",
+    "fresh_primary_record": "results/stage8_audit/fresh_records/stage4_correlation/results/stage4_correlation_validation.json",
+    "fresh_status": true,
+    "fresh_passed": 15,
+    "fresh_total": 15,
+    "fresh_failed_checks": [],
+    "generated_backups_archived": [
+      "results/stage4_correlation_validation.json.__previous-20261128-030509"
+    ],
+    "canonical_restore_exit_code": 0,
+    "harness_error": null
+  },
+  {
+    "label": "stage4_regression",
+    "command": [
+      "python",
+      "-B",
+      "scripts/verify_stage4_regression.py"
+    ],
+    "exit_code": 0,
+    "seconds": 3.929,
+    "log": "results/stage8_audit/logs/stage4_regression.log",
+    "fresh_primary_record": "results/stage8_audit/fresh_records/stage4_regression/results/stage4_regression_validation.json",
+    "fresh_status": true,
+    "fresh_passed": 25,
+    "fresh_total": 25,
+    "fresh_failed_checks": [],
+    "generated_backups_archived": [
+      "results/stage4_regression_validation.json.__previous-20261128-030513"
+    ],
+    "canonical_restore_exit_code": 0,
+    "harness_error": null
+  },
+  {
+    "label": "stage4_clustering",
+    "command": [
+      "python",
+      "-B",
+      "scripts/verify_stage4_clustering.py"
+    ],
+    "exit_code": 1,
+    "seconds": 74.619,
+    "log": "results/stage8_audit/logs/stage4_clustering.log",
+    "fresh_primary_record": "results/stage8_audit/fresh_records/stage4_clustering/results/stage4_clustering_validation.json",
+    "fresh_status": false,
+    "fresh_passed": 29,
+    "fresh_total": 30,
+    "fresh_failed_checks": [
+      "no Stage 5 / forecasting section was created"
+    ],
+    "generated_backups_archived": [
+      "results/stage4_clustering_validation.json.__previous-20261128-030654"
+    ],
+    "canonical_restore_exit_code": 0,
+    "harness_error": null
+  },
+  {
+    "label": "stage4_prescriptive",
+    "command": [
+      "python",
+      "-B",
+      "scripts/verify_stage4_prescriptive.py"
+    ],
+    "exit_code": 1,
+    "seconds": 5.096,
+    "log": "results/stage8_audit/logs/stage4_prescriptive.log",
+    "fresh_primary_record": "results/stage8_audit/fresh_records/stage4_prescriptive/results/stage4_prescriptive_validation.json",
+    "fresh_status": false,
+    "fresh_passed": 38,
+    "fresh_total": 39,
+    "fresh_failed_checks": [
+      "all five Stage 4 sections present, no Stage 5 section"
+    ],
+    "generated_backups_archived": [],
+    "canonical_restore_exit_code": 0,
+    "harness_error": null
+  },
+  {
+    "label": "stage4_forecasting",
+    "command": [
+      "python",
+      "-B",
+      "scripts/verify_stage4_forecasting.py"
+    ],
+    "exit_code": 0,
+    "seconds": 10.199,
+    "log": "results/stage8_audit/logs/stage4_forecasting.log",
+    "fresh_primary_record": "results/stage8_audit/fresh_records/stage4_forecasting/results/stage4_forecasting_validation.json",
+    "fresh_status": true,
+    "fresh_passed": 213,
+    "fresh_total": 213,
+    "fresh_failed_checks": [],
+    "generated_backups_archived": [],
+    "canonical_restore_exit_code": 0,
+    "harness_error": null
+  },
+  {
+    "label": "stage5",
+    "command": [
+      "python",
+      "-B",
+      "scripts/verify_stage5_forecasting.py"
+    ],
+    "exit_code": 0,
+    "seconds": 6.176,
+    "log": "results/stage8_audit/logs/stage5.log",
+    "fresh_primary_record": "results/stage8_audit/fresh_records/stage5/results/stage5_forecasting_validation.json",
+    "fresh_status": true,
+    "fresh_passed": 128,
+    "fresh_total": 128,
+    "fresh_failed_checks": [],
+    "generated_backups_archived": [],
+    "canonical_restore_exit_code": 0,
+    "harness_error": null
+  },
+  {
+    "label": "stage6",
+    "command": [
+      "python",
+      "-B",
+      "scripts/verify_stage6_benchmark.py"
+    ],
+    "exit_code": 1,
+    "seconds": 12.694,
+    "log": "results/stage8_audit/logs/stage6.log",
+    "fresh_primary_record": "results/stage8_audit/fresh_records/stage6/results/benchmark/verification.json",
+    "fresh_status": null,
+    "fresh_passed": 188,
+    "fresh_total": 189,
+    "fresh_failed_checks": [
+      "earlier_hashes_current_equal_before"
+    ],
+    "generated_backups_archived": [
+      "results/benchmark/verification.json.__previous-20261128-030924"
+    ],
+    "canonical_restore_exit_code": 0,
+    "harness_error": null
+  },
+  {
+    "label": "stage7",
+    "command": [
+      "python",
+      "-B",
+      "scripts/verify_stage7_dashboard.py",
+      "--require-screenshots"
+    ],
+    "exit_code": 0,
+    "seconds": 24.023,
+    "log": "results/stage8_audit/logs/stage7.log",
+    "fresh_primary_record": "results/stage8_audit/fresh_records/stage7/results/stage7_validation.json",
+    "fresh_status": "PASS",
+    "fresh_passed": 12,
+    "fresh_total": 12,
+    "fresh_failed_checks": [],
+    "generated_backups_archived": [],
+    "canonical_restore_exit_code": 0,
+    "harness_error": null
+  },
+  {
+    "label": "environment",
+    "command": [
+      "python",
+      "-B",
+      "scripts/verify_env.py"
+    ],
+    "exit_code": 0,
+    "seconds": 20.502,
+    "log": "results/stage8_audit/logs/environment.log",
+    "fresh_status": "PASS",
+    "fresh_passed": null,
+    "fresh_total": null,
+    "fresh_failed_checks": [],
+    "canonical_restore_exit_code": null,
+    "harness_error": null
+  }
+]

@@ -1,0 +1,1071 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "name": "raw AQI/weather/fires hashes unchanged",
+      "ok": true,
+      "detail": "aqi:6, weather:6, fires:440"
+    },
+    {
+      "name": "Stage 2 processed Parquet hashes unchanged",
+      "ok": true,
+      "detail": "fires/aqi/weather inventories"
+    },
+    {
+      "name": "Stage 3 feature Parquet hashes unchanged",
+      "ok": true,
+      "detail": "5 tables"
+    },
+    {
+      "name": "earlier checkpoint result files unchanged",
+      "ok": true,
+      "detail": "44 files"
+    },
+    {
+      "name": "six table directories exist",
+      "ok": true,
+      "detail": "['scenario_a_after_publication', 'scenario_a_operational', 'scenario_b_after_publication', 'scenario_b_after_publication_type0', 'scenario_b_operational', 'scenario_b_operational_type0']"
+    },
+    {
+      "name": "scenario_a_operational: hive partitions are exactly the six cities",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "name": "scenario_a_after_publication: hive partitions are exactly the six cities",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "name": "scenario_b_operational: hive partitions are exactly the six cities",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "name": "scenario_b_after_publication: hive partitions are exactly the six cities",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "name": "scenario_b_operational_type0: hive partitions are exactly the six cities",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "name": "scenario_b_after_publication_type0: hive partitions are exactly the six cities",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "name": "scenario_a_operational: schema columns exactly as specified",
+      "ok": true,
+      "detail": "extra set(), missing set()"
+    },
+    {
+      "name": "scenario_a_operational: dates are date32",
+      "ok": true,
+      "detail": "date32[day]"
+    },
+    {
+      "name": "scenario_a_operational: scenario, issue variant and fire variant constants",
+      "ok": true,
+      "detail": "<ArrowStringArray>\n['A']\nLength: 1, dtype: str <ArrowStringArray>\n['operational']\nLength: 1, dtype: str <ArrowStringArray>\n['none']\nLength: 1, dtype: str"
+    },
+    {
+      "name": "scenario_a_operational: eligible row set matches independent derivation",
+      "ok": true,
+      "detail": "got 7819, expected 7819, only_got 0, only_expected 0"
+    },
+    {
+      "name": "scenario_a_operational: row count matches summary",
+      "ok": true,
+      "detail": "7819 vs 7819"
+    },
+    {
+      "name": "scenario_a_operational: split counts match the summary",
+      "ok": true,
+      "detail": "{'train': 4808, 'test': 3011}"
+    },
+    {
+      "name": "scenario_a_operational: prediction date range matches the summary",
+      "ok": true,
+      "detail": "['2015-01-02', '2020-06-30']"
+    },
+    {
+      "name": "scenario_a_operational: six-city coverage with expected counts",
+      "ok": true,
+      "detail": "{'Amritsar': 1065, 'Chandigarh': 284, 'Delhi': 2003, 'Gurugram': 1477, 'Jaipur': 1095, 'Lucknow': 1895}"
+    },
+    {
+      "name": "scenario_a_operational: no duplicate (City, prediction_date)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_a_operational: every target date is prediction date + 1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_a_operational: every prediction date inside the feature window",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_a_operational: target equals observed PM2.5 at t+1 (raw AQI)",
+      "ok": true,
+      "detail": "0 null targets"
+    },
+    {
+      "name": "scenario_a_operational: target comes from the next calendar day, not interpolation",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_a_operational: no null target and no zero target",
+      "ok": true,
+      "detail": "min 2.85"
+    },
+    {
+      "name": "scenario_a_operational: predictor values == independent date-based recomputation",
+      "ok": true,
+      "detail": "13 columns"
+    },
+    {
+      "name": "scenario_a_operational: predictor values == independent date-based recomputation",
+      "ok": true,
+      "detail": "7 columns"
+    },
+    {
+      "name": "scenario_a_operational: wind direction uses sin/cos of the daily vector mean",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_a_operational: sin^2 + cos^2 == 1 where direction exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_a_operational: split follows the target-date year boundary (2018/2019)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_a_operational: train target dates all precede test target dates",
+      "ok": true,
+      "detail": "2018-12-31 < 2019-01-01"
+    },
+    {
+      "name": "scenario_a_operational: no random split - test block follows train block per city",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_a_operational: persistence value follows the issue-time assumption",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_a_operational: persistence statistics reproduce (n/MAE/RMSE/bias)",
+      "ok": true,
+      "detail": "{'n': 7819, 'mae': 31.8074, 'rmse': 59.9895, 'bias': 0.1593}"
+    },
+    {
+      "name": "scenario_a_operational: per-split persistence statistics reproduce",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_a_operational: common_row marks rows eligible under both issue times",
+      "ok": true,
+      "detail": "7795 flagged"
+    },
+    {
+      "name": "scenario_a_operational: missingness report matches recomputed null counts",
+      "ok": true,
+      "detail": "22 columns"
+    },
+    {
+      "name": "scenario_a_operational: data-quality null counts agree with the tables",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_a_operational: no day-t pollutant column exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_a_operational: target column not among predictors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_a_operational: dictionary predictor offsets are all <= 0",
+      "ok": true,
+      "detail": "max 0"
+    },
+    {
+      "name": "scenario_a_operational: dictionary predictors equal the table's predictor list",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_a_operational: no learned transformation (features equal raw units)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_a_after_publication: schema columns exactly as specified",
+      "ok": true,
+      "detail": "extra set(), missing set()"
+    },
+    {
+      "name": "scenario_a_after_publication: dates are date32",
+      "ok": true,
+      "detail": "date32[day]"
+    },
+    {
+      "name": "scenario_a_after_publication: scenario, issue variant and fire variant constants",
+      "ok": true,
+      "detail": "<ArrowStringArray>\n['A']\nLength: 1, dtype: str <ArrowStringArray>\n['after_publication']\nLength: 1, dtype: str <ArrowStringArray>\n['none']\nLength: 1, dtype: str"
+    },
+    {
+      "name": "scenario_a_after_publication: eligible row set matches independent derivation",
+      "ok": true,
+      "detail": "got 7857, expected 7857, only_got 0, only_expected 0"
+    },
+    {
+      "name": "scenario_a_after_publication: row count matches summary",
+      "ok": true,
+      "detail": "7857 vs 7857"
+    },
+    {
+      "name": "scenario_a_after_publication: split counts match the summary",
+      "ok": true,
+      "detail": "{'train': 4842, 'test': 3015}"
+    },
+    {
+      "name": "scenario_a_after_publication: prediction date range matches the summary",
+      "ok": true,
+      "detail": "['2015-01-01', '2020-06-30']"
+    },
+    {
+      "name": "scenario_a_after_publication: six-city coverage with expected counts",
+      "ok": true,
+      "detail": "{'Amritsar': 1074, 'Chandigarh': 286, 'Delhi': 2005, 'Gurugram': 1494, 'Jaipur': 1098, 'Lucknow': 1900}"
+    },
+    {
+      "name": "scenario_a_after_publication: no duplicate (City, prediction_date)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_a_after_publication: every target date is prediction date + 1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_a_after_publication: every prediction date inside the feature window",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_a_after_publication: target equals observed PM2.5 at t+1 (raw AQI)",
+      "ok": true,
+      "detail": "0 null targets"
+    },
+    {
+      "name": "scenario_a_after_publication: target comes from the next calendar day, not interpolation",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_a_after_publication: no null target and no zero target",
+      "ok": true,
+      "detail": "min 2.85"
+    },
+    {
+      "name": "scenario_a_after_publication: predictor values == independent date-based recomputation",
+      "ok": true,
+      "detail": "16 columns"
+    },
+    {
+      "name": "scenario_a_after_publication: predictor values == independent date-based recomputation",
+      "ok": true,
+      "detail": "7 columns"
+    },
+    {
+      "name": "scenario_a_after_publication: wind direction uses sin/cos of the daily vector mean",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_a_after_publication: sin^2 + cos^2 == 1 where direction exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_a_after_publication: split follows the target-date year boundary (2018/2019)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_a_after_publication: train target dates all precede test target dates",
+      "ok": true,
+      "detail": "2018-12-31 < 2019-01-01"
+    },
+    {
+      "name": "scenario_a_after_publication: no random split - test block follows train block per city",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_a_after_publication: persistence value follows the issue-time assumption",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_a_after_publication: persistence statistics reproduce (n/MAE/RMSE/bias)",
+      "ok": true,
+      "detail": "{'n': 7857, 'mae': 24.522, 'rmse': 50.531, 'bias': 0.0006}"
+    },
+    {
+      "name": "scenario_a_after_publication: per-split persistence statistics reproduce",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_a_after_publication: common_row marks rows eligible under both issue times",
+      "ok": true,
+      "detail": "7795 flagged"
+    },
+    {
+      "name": "scenario_a_after_publication: missingness report matches recomputed null counts",
+      "ok": true,
+      "detail": "25 columns"
+    },
+    {
+      "name": "scenario_a_after_publication: data-quality null counts agree with the tables",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_a_after_publication: target column not among predictors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_a_after_publication: dictionary predictor offsets are all <= 0",
+      "ok": true,
+      "detail": "max 0"
+    },
+    {
+      "name": "scenario_a_after_publication: dictionary predictors equal the table's predictor list",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_a_after_publication: no learned transformation (features equal raw units)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_operational: schema columns exactly as specified",
+      "ok": true,
+      "detail": "extra set(), missing set()"
+    },
+    {
+      "name": "scenario_b_operational: dates are date32",
+      "ok": true,
+      "detail": "date32[day]"
+    },
+    {
+      "name": "scenario_b_operational: scenario, issue variant and fire variant constants",
+      "ok": true,
+      "detail": "<ArrowStringArray>\n['B']\nLength: 1, dtype: str <ArrowStringArray>\n['operational']\nLength: 1, dtype: str <ArrowStringArray>\n['all_types']\nLength: 1, dtype: str"
+    },
+    {
+      "name": "scenario_b_operational: eligible row set matches independent derivation",
+      "ok": true,
+      "detail": "got 7819, expected 7819, only_got 0, only_expected 0"
+    },
+    {
+      "name": "scenario_b_operational: row count matches summary",
+      "ok": true,
+      "detail": "7819 vs 7819"
+    },
+    {
+      "name": "scenario_b_operational: split counts match the summary",
+      "ok": true,
+      "detail": "{'train': 4808, 'test': 3011}"
+    },
+    {
+      "name": "scenario_b_operational: prediction date range matches the summary",
+      "ok": true,
+      "detail": "['2015-01-02', '2020-06-30']"
+    },
+    {
+      "name": "scenario_b_operational: six-city coverage with expected counts",
+      "ok": true,
+      "detail": "{'Amritsar': 1065, 'Chandigarh': 284, 'Delhi': 2003, 'Gurugram': 1477, 'Jaipur': 1095, 'Lucknow': 1895}"
+    },
+    {
+      "name": "scenario_b_operational: no duplicate (City, prediction_date)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_operational: every target date is prediction date + 1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_operational: every prediction date inside the feature window",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_operational: target equals observed PM2.5 at t+1 (raw AQI)",
+      "ok": true,
+      "detail": "0 null targets"
+    },
+    {
+      "name": "scenario_b_operational: target comes from the next calendar day, not interpolation",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_operational: no null target and no zero target",
+      "ok": true,
+      "detail": "min 2.85"
+    },
+    {
+      "name": "scenario_b_operational: predictor values == independent date-based recomputation",
+      "ok": true,
+      "detail": "24 columns"
+    },
+    {
+      "name": "scenario_b_operational: predictor values == independent date-based recomputation",
+      "ok": true,
+      "detail": "7 columns"
+    },
+    {
+      "name": "scenario_b_operational: wind direction uses sin/cos of the daily vector mean",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_operational: sin^2 + cos^2 == 1 where direction exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_operational: split follows the target-date year boundary (2018/2019)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_operational: train target dates all precede test target dates",
+      "ok": true,
+      "detail": "2018-12-31 < 2019-01-01"
+    },
+    {
+      "name": "scenario_b_operational: no random split - test block follows train block per city",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_operational: persistence value follows the issue-time assumption",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_operational: persistence statistics reproduce (n/MAE/RMSE/bias)",
+      "ok": true,
+      "detail": "{'n': 7819, 'mae': 31.8074, 'rmse': 59.9895, 'bias': 0.1593}"
+    },
+    {
+      "name": "scenario_b_operational: per-split persistence statistics reproduce",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_operational: common_row marks rows eligible under both issue times",
+      "ok": true,
+      "detail": "7795 flagged"
+    },
+    {
+      "name": "scenario_b_operational: missingness report matches recomputed null counts",
+      "ok": true,
+      "detail": "33 columns"
+    },
+    {
+      "name": "scenario_b_operational: data-quality null counts agree with the tables",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_operational: no day-t pollutant column exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_operational: target column not among predictors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_operational: dictionary predictor offsets are all <= 0",
+      "ok": true,
+      "detail": "max 0"
+    },
+    {
+      "name": "scenario_b_operational: dictionary predictors equal the table's predictor list",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_operational: no learned transformation (features equal raw units)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_after_publication: schema columns exactly as specified",
+      "ok": true,
+      "detail": "extra set(), missing set()"
+    },
+    {
+      "name": "scenario_b_after_publication: dates are date32",
+      "ok": true,
+      "detail": "date32[day]"
+    },
+    {
+      "name": "scenario_b_after_publication: scenario, issue variant and fire variant constants",
+      "ok": true,
+      "detail": "<ArrowStringArray>\n['B']\nLength: 1, dtype: str <ArrowStringArray>\n['after_publication']\nLength: 1, dtype: str <ArrowStringArray>\n['all_types']\nLength: 1, dtype: str"
+    },
+    {
+      "name": "scenario_b_after_publication: eligible row set matches independent derivation",
+      "ok": true,
+      "detail": "got 7857, expected 7857, only_got 0, only_expected 0"
+    },
+    {
+      "name": "scenario_b_after_publication: row count matches summary",
+      "ok": true,
+      "detail": "7857 vs 7857"
+    },
+    {
+      "name": "scenario_b_after_publication: split counts match the summary",
+      "ok": true,
+      "detail": "{'train': 4842, 'test': 3015}"
+    },
+    {
+      "name": "scenario_b_after_publication: prediction date range matches the summary",
+      "ok": true,
+      "detail": "['2015-01-01', '2020-06-30']"
+    },
+    {
+      "name": "scenario_b_after_publication: six-city coverage with expected counts",
+      "ok": true,
+      "detail": "{'Amritsar': 1074, 'Chandigarh': 286, 'Delhi': 2005, 'Gurugram': 1494, 'Jaipur': 1098, 'Lucknow': 1900}"
+    },
+    {
+      "name": "scenario_b_after_publication: no duplicate (City, prediction_date)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_after_publication: every target date is prediction date + 1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_after_publication: every prediction date inside the feature window",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_after_publication: target equals observed PM2.5 at t+1 (raw AQI)",
+      "ok": true,
+      "detail": "0 null targets"
+    },
+    {
+      "name": "scenario_b_after_publication: target comes from the next calendar day, not interpolation",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_after_publication: no null target and no zero target",
+      "ok": true,
+      "detail": "min 2.85"
+    },
+    {
+      "name": "scenario_b_after_publication: predictor values == independent date-based recomputation",
+      "ok": true,
+      "detail": "27 columns"
+    },
+    {
+      "name": "scenario_b_after_publication: predictor values == independent date-based recomputation",
+      "ok": true,
+      "detail": "7 columns"
+    },
+    {
+      "name": "scenario_b_after_publication: wind direction uses sin/cos of the daily vector mean",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_after_publication: sin^2 + cos^2 == 1 where direction exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_after_publication: split follows the target-date year boundary (2018/2019)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_after_publication: train target dates all precede test target dates",
+      "ok": true,
+      "detail": "2018-12-31 < 2019-01-01"
+    },
+    {
+      "name": "scenario_b_after_publication: no random split - test block follows train block per city",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_after_publication: persistence value follows the issue-time assumption",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_after_publication: persistence statistics reproduce (n/MAE/RMSE/bias)",
+      "ok": true,
+      "detail": "{'n': 7857, 'mae': 24.522, 'rmse': 50.531, 'bias': 0.0006}"
+    },
+    {
+      "name": "scenario_b_after_publication: per-split persistence statistics reproduce",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_after_publication: common_row marks rows eligible under both issue times",
+      "ok": true,
+      "detail": "7795 flagged"
+    },
+    {
+      "name": "scenario_b_after_publication: missingness report matches recomputed null counts",
+      "ok": true,
+      "detail": "36 columns"
+    },
+    {
+      "name": "scenario_b_after_publication: data-quality null counts agree with the tables",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_after_publication: target column not among predictors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_after_publication: dictionary predictor offsets are all <= 0",
+      "ok": true,
+      "detail": "max 0"
+    },
+    {
+      "name": "scenario_b_after_publication: dictionary predictors equal the table's predictor list",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_after_publication: no learned transformation (features equal raw units)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_operational_type0: schema columns exactly as specified",
+      "ok": true,
+      "detail": "extra set(), missing set()"
+    },
+    {
+      "name": "scenario_b_operational_type0: dates are date32",
+      "ok": true,
+      "detail": "date32[day]"
+    },
+    {
+      "name": "scenario_b_operational_type0: scenario, issue variant and fire variant constants",
+      "ok": true,
+      "detail": "<ArrowStringArray>\n['B']\nLength: 1, dtype: str <ArrowStringArray>\n['operational']\nLength: 1, dtype: str <ArrowStringArray>\n['type0']\nLength: 1, dtype: str"
+    },
+    {
+      "name": "scenario_b_operational_type0: eligible row set matches independent derivation",
+      "ok": true,
+      "detail": "got 7819, expected 7819, only_got 0, only_expected 0"
+    },
+    {
+      "name": "scenario_b_operational_type0: row count matches summary",
+      "ok": true,
+      "detail": "7819 vs 7819"
+    },
+    {
+      "name": "scenario_b_operational_type0: split counts match the summary",
+      "ok": true,
+      "detail": "{'train': 4808, 'test': 3011}"
+    },
+    {
+      "name": "scenario_b_operational_type0: prediction date range matches the summary",
+      "ok": true,
+      "detail": "['2015-01-02', '2020-06-30']"
+    },
+    {
+      "name": "scenario_b_operational_type0: six-city coverage with expected counts",
+      "ok": true,
+      "detail": "{'Amritsar': 1065, 'Chandigarh': 284, 'Delhi': 2003, 'Gurugram': 1477, 'Jaipur': 1095, 'Lucknow': 1895}"
+    },
+    {
+      "name": "scenario_b_operational_type0: no duplicate (City, prediction_date)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_operational_type0: every target date is prediction date + 1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_operational_type0: every prediction date inside the feature window",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_operational_type0: target equals observed PM2.5 at t+1 (raw AQI)",
+      "ok": true,
+      "detail": "0 null targets"
+    },
+    {
+      "name": "scenario_b_operational_type0: target comes from the next calendar day, not interpolation",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_operational_type0: no null target and no zero target",
+      "ok": true,
+      "detail": "min 2.85"
+    },
+    {
+      "name": "scenario_b_operational_type0: predictor values == independent date-based recomputation",
+      "ok": true,
+      "detail": "24 columns"
+    },
+    {
+      "name": "scenario_b_operational_type0: predictor values == independent date-based recomputation",
+      "ok": true,
+      "detail": "7 columns"
+    },
+    {
+      "name": "scenario_b_operational_type0: wind direction uses sin/cos of the daily vector mean",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_operational_type0: sin^2 + cos^2 == 1 where direction exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_operational_type0: split follows the target-date year boundary (2018/2019)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_operational_type0: train target dates all precede test target dates",
+      "ok": true,
+      "detail": "2018-12-31 < 2019-01-01"
+    },
+    {
+      "name": "scenario_b_operational_type0: no random split - test block follows train block per city",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_operational_type0: persistence value follows the issue-time assumption",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_operational_type0: persistence statistics reproduce (n/MAE/RMSE/bias)",
+      "ok": true,
+      "detail": "{'n': 7819, 'mae': 31.8074, 'rmse': 59.9895, 'bias': 0.1593}"
+    },
+    {
+      "name": "scenario_b_operational_type0: per-split persistence statistics reproduce",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_operational_type0: common_row marks rows eligible under both issue times",
+      "ok": true,
+      "detail": "7795 flagged"
+    },
+    {
+      "name": "scenario_b_operational_type0: missingness report matches recomputed null counts",
+      "ok": true,
+      "detail": "33 columns"
+    },
+    {
+      "name": "scenario_b_operational_type0: data-quality null counts agree with the tables",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_operational_type0: no day-t pollutant column exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_operational_type0: target column not among predictors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_operational_type0: dictionary predictor offsets are all <= 0",
+      "ok": true,
+      "detail": "max 0"
+    },
+    {
+      "name": "scenario_b_operational_type0: dictionary predictors equal the table's predictor list",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_operational_type0: no learned transformation (features equal raw units)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_after_publication_type0: schema columns exactly as specified",
+      "ok": true,
+      "detail": "extra set(), missing set()"
+    },
+    {
+      "name": "scenario_b_after_publication_type0: dates are date32",
+      "ok": true,
+      "detail": "date32[day]"
+    },
+    {
+      "name": "scenario_b_after_publication_type0: scenario, issue variant and fire variant constants",
+      "ok": true,
+      "detail": "<ArrowStringArray>\n['B']\nLength: 1, dtype: str <ArrowStringArray>\n['after_publication']\nLength: 1, dtype: str <ArrowStringArray>\n['type0']\nLength: 1, dtype: str"
+    },
+    {
+      "name": "scenario_b_after_publication_type0: eligible row set matches independent derivation",
+      "ok": true,
+      "detail": "got 7857, expected 7857, only_got 0, only_expected 0"
+    },
+    {
+      "name": "scenario_b_after_publication_type0: row count matches summary",
+      "ok": true,
+      "detail": "7857 vs 7857"
+    },
+    {
+      "name": "scenario_b_after_publication_type0: split counts match the summary",
+      "ok": true,
+      "detail": "{'train': 4842, 'test': 3015}"
+    },
+    {
+      "name": "scenario_b_after_publication_type0: prediction date range matches the summary",
+      "ok": true,
+      "detail": "['2015-01-01', '2020-06-30']"
+    },
+    {
+      "name": "scenario_b_after_publication_type0: six-city coverage with expected counts",
+      "ok": true,
+      "detail": "{'Amritsar': 1074, 'Chandigarh': 286, 'Delhi': 2005, 'Gurugram': 1494, 'Jaipur': 1098, 'Lucknow': 1900}"
+    },
+    {
+      "name": "scenario_b_after_publication_type0: no duplicate (City, prediction_date)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_after_publication_type0: every target date is prediction date + 1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_after_publication_type0: every prediction date inside the feature window",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_after_publication_type0: target equals observed PM2.5 at t+1 (raw AQI)",
+      "ok": true,
+      "detail": "0 null targets"
+    },
+    {
+      "name": "scenario_b_after_publication_type0: target comes from the next calendar day, not interpolation",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_after_publication_type0: no null target and no zero target",
+      "ok": true,
+      "detail": "min 2.85"
+    },
+    {
+      "name": "scenario_b_after_publication_type0: predictor values == independent date-based recomputation",
+      "ok": true,
+      "detail": "27 columns"
+    },
+    {
+      "name": "scenario_b_after_publication_type0: predictor values == independent date-based recomputation",
+      "ok": true,
+      "detail": "7 columns"
+    },
+    {
+      "name": "scenario_b_after_publication_type0: wind direction uses sin/cos of the daily vector mean",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_after_publication_type0: sin^2 + cos^2 == 1 where direction exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_after_publication_type0: split follows the target-date year boundary (2018/2019)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_after_publication_type0: train target dates all precede test target dates",
+      "ok": true,
+      "detail": "2018-12-31 < 2019-01-01"
+    },
+    {
+      "name": "scenario_b_after_publication_type0: no random split - test block follows train block per city",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_after_publication_type0: persistence value follows the issue-time assumption",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_after_publication_type0: persistence statistics reproduce (n/MAE/RMSE/bias)",
+      "ok": true,
+      "detail": "{'n': 7857, 'mae': 24.522, 'rmse': 50.531, 'bias': 0.0006}"
+    },
+    {
+      "name": "scenario_b_after_publication_type0: per-split persistence statistics reproduce",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_after_publication_type0: common_row marks rows eligible under both issue times",
+      "ok": true,
+      "detail": "7795 flagged"
+    },
+    {
+      "name": "scenario_b_after_publication_type0: missingness report matches recomputed null counts",
+      "ok": true,
+      "detail": "36 columns"
+    },
+    {
+      "name": "scenario_b_after_publication_type0: data-quality null counts agree with the tables",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_after_publication_type0: target column not among predictors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_after_publication_type0: dictionary predictor offsets are all <= 0",
+      "ok": true,
+      "detail": "max 0"
+    },
+    {
+      "name": "scenario_b_after_publication_type0: dictionary predictors equal the table's predictor list",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scenario_b_after_publication_type0: no learned transformation (features equal raw units)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Scenario A and B have identical rows within each issue variant",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "all-types and type0 B tables have identical rows (same sample)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "common_row sets identical across all six tables",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "operational/published samples differ only where PM2.5 history allows",
+      "ok": true,
+      "detail": "op 7819, pub 7857, common 7795"
+    },
+    {
+      "name": "feature dictionary has one predictor/target/baseline row per table column",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "dictionary covers all six tables",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "type0 dictionary rows name the provisional type == 0 filter",
+      "ok": true,
+      "detail": "22 rows"
+    },
+    {
+      "name": "data-quality report agrees with summary rows",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "summary file inventory matches the files on disk",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "content hashes match the summary table contents",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "metrics has the new section and all earlier Stage 4 sections",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "metrics table rows equal the summary",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "inputs snapshot recorded raw, processed and prior-result hashes",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "n_checks": 213
+}
